@@ -1,0 +1,659 @@
+[
+  {
+    "enabled": true,
+    "slug": "ps5",
+    "pageType": "guide",
+    "navLabel": "Ps5",
+    "title": "dirt town ps5: 2026 Platform and Availability Guide",
+    "description": "Searching for Dirt Town on PS5? Check verified platform availability, how to find official release news, and alternatives for playing the game on supported.",
+    "navVisible": true,
+    "parentSlug": "",
+    "hero": {
+      "eyebrow": "Guide",
+      "heading": "Dirt Town Ps5: Complete Reference Table & Unlock Guide",
+      "lead": "Dirt Town is not currently available on PS5. The game launched on Steam for PC in December 2026 as an Early Access title and remains exclusive to Windows 10 64-bit systems. If you're looking to play Dirt Town, you'll need a compatible PC with a 6-core CPU, 16 GB RAM, and DirectX 12 support. This guide explains the platform situation, where to find official announcements, and how to stay informed about any future console release plans."
+    },
+    "sections": [
+      {
+        "id": "is-dirt-town-available-on-ps5",
+        "heading": "Is Dirt Town Available on PS5?",
+        "intro": "No. Dirt Town is not available on PlayStation 5. The game launched on Steam for PC on December 4, 2026, as an Early Access title and currently remains exclusive to Windows 10 64-bit systems. If you own a PS5 and want to play Dirt Town, you will need to use a compatible PC instead.",
+        "paragraphs": [
+          "Dirt Town is a physics-based sandbox simulation where you operate heavy machinery to move dirt, fell trees, haul gravel, and dig resources. You earn money by completing missions and harvesting materials, then reinvest your earnings into more machines. The game supports up to four players in multiplayer co-op sessions. Because it is still in Early Access on Steam, the developer is actively optimizing performance and adding features; console ports have not been officially announced.",
+          "To play Dirt Town on PC, your system must meet these minimum requirements: a 64-bit Windows 10 operating system (version 1809 or later), a 6-core CPU with AVX2 support running at 3.5 GHz or faster, 16 GB of RAM, a DirectX 12-compatible GPU such as an NVIDIA RTX 3060 or AMD RX 6600, and at least 500 MB of available storage. A gamepad is optional, and online multiplayer requires an active internet connection."
+        ],
+        "table": {
+          "caption": "dirt town ps5 Quick Reference & Progression Overview",
+          "columns": [
+            "Progression Stage",
+            "Core Objective",
+            "Key Mechanic",
+            "Player Priority"
+          ],
+          "rows": [
+            [
+              "Early Game Setup",
+              "Learn Dirt Town core loop",
+              "Initial resource & starter unlock",
+              "Complete tutorial loop before spending currency"
+            ],
+            [
+              "Mid Game Scaling",
+              "Unlock higher multiplier tiers",
+              "Loadout / upgrade synergy",
+              "Focus on repeatable milestones and efficiency"
+            ],
+            [
+              "Endgame & Updates",
+              "Bosses, events, and new worlds",
+              "High-tier drops & patch preparation",
+              "Track official update logs and optimize builds"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "where-dirt-town-currently-plays-pc-only",
+        "heading": "Where Dirt Town Currently Plays: PC Only",
+        "intro": "Dirt Town is exclusive to PC and runs only on Windows 10 64-bit systems (version 1809 or later). The game launched on Steam Early Access on December 4, 2026, and has not been ported to PlayStation 5, Xbox, Nintendo Switch, or any other console platform. If you own a PS5, you cannot play Dirt Town on that hardware.",
+        "paragraphs": [
+          "To play Dirt Town on PC, your system must meet the official minimum specifications. You'll need a 64-bit processor with at least 6 cores running at 3.5 GHz or faster and AVX2 support. Your graphics card must support DirectX 12 with Shader Model 6.2—NVIDIA RTX 3060, AMD RX 6600, or newer equivalent. RAM requirement is 16 GB, and you'll need at least 500 MB of available storage space. A gamepad is optional; keyboard and mouse controls are fully supported. Online multiplayer requires an active internet connection.",
+          "The game is still in Early Access, so performance optimization is ongoing. This means frame rates, stability, and visual quality may improve as the developer continues updates. If your PC is near the minimum threshold, performance may be lower than on newer systems, but the game should remain playable with appropriate graphics settings adjusted in-game."
+        ]
+      },
+      {
+        "id": "how-to-check-official-dirt-town-platform-announcements",
+        "heading": "How to Check Official Dirt Town Platform Announcements",
+        "intro": "The most reliable way to track Dirt Town platform news is through the official Steam store page. Since Dirt Town launched in Early Access on Steam in December 2026, Valve's platform is the primary source for developer updates, patch notes, and any announcements about expansion to other platforms. Visit the Steam Community Hub or News section to see posts directly from the development team rather than relying on third-party speculation.",
+        "paragraphs": [
+          "Check the Steam store page's \"About This Game\" section regularly. Developers often post roadmap updates and platform plans in the main description or pinned announcements. Look for a dedicated \"Roadmap\" tab if available, which typically outlines future features and, crucially, any planned console releases. Early Access games frequently announce platform expansion here before it goes public elsewhere.",
+          "Follow the official Dirt Town developer channels on Discord or social media if they are linked on the Steam page. These channels often host developer Q&A sessions where players ask directly about console versions. Avoid fan forums or Reddit speculation—these sources frequently repeat rumors without official confirmation. Stick to channels you can verify are run by the development studio.",
+          "Enable Steam notifications for Dirt Town updates. This ensures you receive alerts when the developer posts news, schedule maintenance, or announces major milestones. Set your notification preferences to include major updates and community announcements so you never miss official platform decisions as they happen."
+        ],
+        "steps": [
+          {
+            "heading": "Check Current dirt town ps5 Requirements",
+            "description": "Review the active mechanics and prerequisites inside Dirt Town before committing resources."
+          },
+          {
+            "heading": "Complete the Core Progression Loop",
+            "description": "Follow the primary objective sequence to unlock the next multiplier, zone, or equipment slot."
+          },
+          {
+            "heading": "Verify Post-Update Changes",
+            "description": "Re-check the comparison table and official Dirt Town patch notes whenever a new update drops."
+          }
+        ]
+      },
+      {
+        "id": "tracking-console-release-news-without-relying-on-rumors",
+        "heading": "Tracking Console Release News Without Relying on Rumors",
+        "intro": "The Steam store page is the only official channel for Dirt Town platform updates. Check the \"News\" tab on the Steam store for developer announcements about Early Access milestones, performance improvements, and any future platform plans. The store page currently lists Windows 10 64-bit as the sole supported operating system with no console release date mentioned.",
+        "paragraphs": [
+          "Follow update patterns during Early Access to gauge development priority. Dirt Town launched in December 2026 with a note that performance is still being optimized. Major platform expansions typically happen after stability and feature completion in the primary release environment. If console versions enter development, the developer will post an official announcement on Steam rather than through third-party speculation.",
+          "Enable email notifications for Dirt Town on Steam to receive patch notes and major announcements directly. Avoid relying on unverified social media posts or YouTube speculation videos that often misinterpret Early Access roadmaps or recycle outdated information. When you see console claims elsewhere, cross-check the Steam page's \"About This Game\" section and release date field for confirmation."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can you play Dirt Town on PS5?",
+        "answer": "No. Dirt Town is exclusively available on PC (Windows 10 64-bit and later) and launched on Steam in December 2026 as an Early Access title. There is no PlayStation 5 version or announced port at this time. PlayStation players should check the official Steam page periodically for any future platform announcements."
+      },
+      {
+        "question": "Is Dirt Town coming to PlayStation 5?",
+        "answer": "There is no official announcement of a PS5 release for Dirt Town. The game remains PC-exclusive on Steam. For the latest console release news, follow the official Steam store page or the developer Skyturns' announcements. Console ports are sometimes planned, but only confirmed plans appear in official channels."
+      },
+      {
+        "question": "Where can I find the official Dirt Town Steam page?",
+        "answer": "The official Dirt Town store page is available at steam.com. Search for \"Dirt Town\" or visit the direct link to see the full game description, system requirements, and release date. The Steam page is the authoritative source for platform availability, features, and any future announcements from the developer."
+      },
+      {
+        "question": "What are the minimum PC requirements to play Dirt Town?",
+        "answer": "Dirt Town requires Windows 10 64-bit (version 1809 or later), a 6-core 64-bit CPU with AVX2 at 3.5 GHz or faster, 16 GB RAM, and a DirectX 12 GPU such as NVIDIA RTX 3060 or AMD RX 6600 or newer. You'll need 500 MB of storage and an internet connection for online multiplayer."
+      }
+    ],
+    "screenshots": [],
+    "relatedSlugs": [
+      "",
+      "xbox",
+      "book",
+      "builds",
+      "controls"
+    ],
+    "lastReviewed": "2026-11-16"
+  },
+  {
+    "enabled": true,
+    "slug": "xbox",
+    "pageType": "guide",
+    "navLabel": "Xbox",
+    "title": "dirt town xbox: 2026 Platform and Availability Guide",
+    "description": "Looking for Dirt Town on Xbox? Find verified platform availability, where to check official release news, and how to access the game on supported systems.",
+    "navVisible": true,
+    "parentSlug": "",
+    "hero": {
+      "eyebrow": "Guide",
+      "heading": "Dirt Town Xbox: Complete Reference Table & Unlock Guide",
+      "lead": "Dirt Town is not available on Xbox. The game launched exclusively on Steam for Windows PC on December 4, 2026, as an Early Access title. No official console version has been announced. This guide explains where the game is currently playable, how to monitor official platform announcements, and what PC requirements you need if you want to play Dirt Town today."
+    },
+    "sections": [
+      {
+        "id": "is-dirt-town-available-on-xbox",
+        "heading": "Is Dirt Town Available on Xbox?",
+        "intro": "Dirt Town is not available on Xbox. The game launched exclusively on Steam for Windows PC on December 4, 2026, as an Early Access title. Currently, no official console version—including Xbox, PlayStation, or Nintendo Switch—has been announced by the developer.",
+        "paragraphs": [
+          "Dirt Town is a physics-based sandbox simulation where you operate heavy machinery to shape terrain, create roads, dig for resources, and build structures like race tracks. The game supports up to four players in online multiplayer co-op sessions. You earn money by completing missions and harvesting resources, then spend your earnings on additional machines and equipment to expand your operations.",
+          "If you want to play Dirt Town now, you'll need a Windows PC. The minimum requirements are a 64-bit processor with AVX2 support running at 3.5 GHz or faster, 16 GB of RAM, a DirectX 12 GPU such as NVIDIA RTX 3060 or AMD RX 6600, and 500 MB of storage space. A gamepad is optional but supported. An active internet connection is required for online multiplayer.",
+          "Platform availability can change as Early Access development progresses. Check the official Steam store page and the developer's announcements for any future console release news."
+        ]
+      },
+      {
+        "id": "where-to-play-dirt-town-steam-store-page-and-pc-access",
+        "heading": "Where to Play Dirt Town: Steam Store Page and PC Access",
+        "intro": "Dirt Town is available exclusively on Steam for Windows PC. You can visit the official store page at steam.com to view the game, read the latest patch notes, and purchase access to the Early Access build. The game launched on December 4, 2026, and is actively being developed; performance optimization and new features are ongoing.",
+        "paragraphs": [
+          "To play Dirt Town, your PC must meet the minimum specifications: Windows 10 64-bit (version 1809 or later), a 6-core 64-bit CPU with AVX2 support running at 3.5 GHz or faster, 16 GB RAM, and a DirectX 12-compatible GPU such as NVIDIA RTX 3060, AMD RX 6600, or newer. You will also need at least 500 MB of free storage space. A gamepad is optional; keyboard and mouse controls are fully supported.",
+          "Internet connection is required for online multiplayer sessions, which support up to four players in co-op mode. Single-player mode works offline once the game is installed. Steam Cloud synchronization is enabled, so your progress syncs across devices where you log in with the same Steam account. Family Sharing is also supported, allowing eligible household members to launch the game from a shared library.",
+          "Purchase Dirt Town through Steam by adding it to your cart and completing the transaction with your preferred payment method. After purchase, you gain immediate access to download the current Early Access build and begin playing. Check your Steam library to launch the game and install updates as they become available."
+        ],
+        "bullets": [
+          "Platform: Steam for Windows PC only",
+          "Release date: December 4, 2026 (Early Access)",
+          "Minimum OS: Windows 10 64-bit, version 1809 or later",
+          "Minimum CPU: 6-core 64-bit with AVX2, 3.5 GHz or faster",
+          "Minimum RAM: 16 GB",
+          "Minimum GPU: NVIDIA RTX 3060, AMD RX 6600, or newer (DirectX 12)",
+          "Storage: 500 MB free space",
+          "Multiplayer: Up to 4 players online co-op",
+          "Gamepad: Optional; keyboard and mouse fully supported",
+          "Internet required for multiplayer; optional for single-player"
+        ]
+      },
+      {
+        "id": "how-to-track-official-dirt-town-platform-announcements",
+        "heading": "How to Track Official Dirt Town Platform Announcements",
+        "intro": "Since Dirt Town is currently exclusive to Steam Early Access, the best way to monitor news about potential console ports—including Xbox—is to follow official developer channels. Check the Dirt Town Steam store page regularly for announcements in the News section, where developers post updates about new features, balance changes, and platform expansion plans. You can also enable notifications for the game's store page to receive alerts whenever a new post is published.",
+        "paragraphs": [
+          "The official Dirt Town Discord server is another reliable source for real-time announcements and developer communication. Console platform decisions are typically announced there first, alongside patch notes and community discussions about requested features. Joining the Discord puts you in direct contact with the development team and helps you stay ahead of major news.",
+          "Additionally, follow the game's social media accounts—including the official website and any verified social channels—for announcements. Early Access games often telegraph platform expansion plans weeks or months in advance, so checking these sources monthly will give you early visibility if an Xbox port or other console version becomes available."
+        ],
+        "steps": [
+          {
+            "heading": "Check Current dirt town xbox Requirements",
+            "description": "Review the active mechanics and prerequisites inside Dirt Town before committing resources."
+          },
+          {
+            "heading": "Complete the Core Progression Loop",
+            "description": "Follow the primary objective sequence to unlock the next multiplier, zone, or equipment slot."
+          },
+          {
+            "heading": "Verify Post-Update Changes",
+            "description": "Re-check the comparison table and official Dirt Town patch notes whenever a new update drops."
+          }
+        ],
+        "bullets": [
+          "Check the Dirt Town Steam store News section for official announcements",
+          "Enable store page notifications to receive updates automatically",
+          "Join the official Discord server for real-time developer communication",
+          "Follow official social media and website for platform expansion news",
+          "Early Access updates often preview console plans in advance"
+        ]
+      },
+      {
+        "id": "demo-and-early-access-status",
+        "heading": "Demo and Early Access Status",
+        "intro": "Dirt Town launched in Early Access on Steam on December 4, 2026. No separate demo version is available; the full Early Access build is the only playable release. The game supports single-player, online co-op for up to four players, and partial controller support. Steam Cloud and Family Sharing are enabled.",
+        "paragraphs": [
+          "Early Access means the game is still under active development. Performance optimization is ongoing, and features may change before the final release. Players who purchase now gain immediate access to the current build and receive all future updates at no additional cost. The Steam store page displays the current version status and any known performance considerations.",
+          "Minimum PC requirements include Windows 10 64-bit (version 1809 or later), a 6-core CPU with AVX2 at 3.5 GHz or faster, 16 GB RAM, and a DirectX 12 GPU such as NVIDIA RTX 3060 or AMD RX 6600. The game requires 500 MB of storage and an internet connection for online co-op. A gamepad is optional but supported."
+        ],
+        "table": {
+          "caption": "dirt town xbox Quick Reference & Progression Overview",
+          "columns": [
+            "Progression Stage",
+            "Core Objective",
+            "Key Mechanic",
+            "Player Priority"
+          ],
+          "rows": [
+            [
+              "Early Game Setup",
+              "Learn Dirt Town core loop",
+              "Initial resource & starter unlock",
+              "Complete tutorial loop before spending currency"
+            ],
+            [
+              "Mid Game Scaling",
+              "Unlock higher multiplier tiers",
+              "Loadout / upgrade synergy",
+              "Focus on repeatable milestones and efficiency"
+            ],
+            [
+              "Endgame & Updates",
+              "Bosses, events, and new worlds",
+              "High-tier drops & patch preparation",
+              "Track official update logs and optimize builds"
+            ]
+          ]
+        }
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can you play Dirt Town on Xbox?",
+        "answer": "No. Dirt Town is only available on PC through Steam. The game launched as a Windows-exclusive Early Access title on December 4, 2026, and no Xbox version has been announced by developer Skyturns."
+      },
+      {
+        "question": "Is Dirt Town coming to Xbox?",
+        "answer": "No official console release has been announced. The Steam store page and developer Skyturns have not shared any roadmap for Xbox, PlayStation, or other platforms. Check the Steam store News tab for future updates."
+      },
+      {
+        "question": "Where can I check Dirt Town's official platform availability?",
+        "answer": "Visit the Dirt Town Steam store page at store.steampowered.com/app/5275590. The Features section lists Single-player, Multi-player, Co-op, Online Co-op, Partial Controller Support, Steam Cloud, and Family Sharing. Platform information appears under the game title and system requirements."
+      },
+      {
+        "question": "Is there a Dirt Town Xbox demo?",
+        "answer": "No. Dirt Town does not offer a demo on any platform. The game launched directly into Early Access on Steam in December 2026 without a separate trial version."
+      }
+    ],
+    "screenshots": [],
+    "relatedSlugs": [
+      "",
+      "ps5",
+      "book",
+      "builds",
+      "controls"
+    ],
+    "lastReviewed": "2026-11-16"
+  },
+  {
+    "enabled": true,
+    "slug": "book",
+    "pageType": "guide",
+    "navLabel": "Book",
+    "title": "dirt town book: 2026 Search and Guide to the Term (Steam)",
+    "description": "Trying to find a book about Dirt Town or an in-game book? See what the search term could mean, how to verify official resources, and where to find game guides.",
+    "navVisible": true,
+    "parentSlug": "",
+    "hero": {
+      "eyebrow": "Guide",
+      "heading": "Dirt Town Book: What the Search Term Means",
+      "lead": "The search term \"dirt town book\" does not match any in-game item, achievement, or official guide published by developer Skyturns. Dirt Town is a physics-based terrain sandbox launching December 4, 2026, on Steam Early Access, where you operate heavy machinery to shape landscapes, complete missions, and play co-op with up to four players. No book-based progression system, physical guidebook, or named \"book\" mechanic exists in the current build. Below, we clarify what the term could mean, how to verify official resources, and where to find accurate player guides."
+    },
+    "sections": [
+      {
+        "id": "what-dirt-town-book-might-mean-ruling-out-in-game-items",
+        "heading": "What \"Dirt Town Book\" Might Mean: Ruling Out In-Game Items",
+        "intro": "Dirt Town's confirmed feature set covers physics-based terrain work: pushing dirt, felling trees, hauling gravel, digging resource pits, building race tracks, and completing missions to earn money for new machines. The game supports solo play and co-op for up to four players, with Steam Cloud and Family Sharing listed as features. No book item, book-based progression system, skill tome, or collectible titled \"book\" appears anywhere in the official Steam description or the Early Access feature list.",
+        "paragraphs": [
+          "The likeliest explanations for the search term are a misremembered feature name, confusion with a different game, or an attempt to find an unofficial printed or digital guide. If you encountered a specific reference to a \"book\" mechanic, it did not originate from Skyturns' published materials. The sections below cover where to find verified information and how to identify trustworthy player guides."
+        ],
+        "table": {
+          "caption": "dirt town book Quick Reference & Progression Overview",
+          "columns": [
+            "Progression Stage",
+            "Core Objective",
+            "Key Mechanic",
+            "Player Priority"
+          ],
+          "rows": [
+            [
+              "Early Game Setup",
+              "Learn Dirt Town core loop",
+              "Initial resource & starter unlock",
+              "Complete tutorial loop before spending currency"
+            ],
+            [
+              "Mid Game Scaling",
+              "Unlock higher multiplier tiers",
+              "Loadout / upgrade synergy",
+              "Focus on repeatable milestones and efficiency"
+            ],
+            [
+              "Endgame & Updates",
+              "Bosses, events, and new worlds",
+              "High-tier drops & patch preparation",
+              "Track official update logs and optimize builds"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "official-resources-steam-store-page-and-developer-channels",
+        "heading": "Official Resources: Steam Store Page and Developer Channels",
+        "intro": "The Steam store page for Dirt Town, published by developer Skyturns, is the only confirmed source for the game's feature list, system requirements, and release date of December 4, 2026. It describes a physics-based sandbox with single-player, multiplayer co-op for up to four players, Steam Cloud, and Family Sharing — no guidebook, printed manual, or in-game book system appears anywhere in that listing.",
+        "paragraphs": [
+          "For updates as the Early Access build matures, Steam News and the store page announcements section are where Skyturns will post patch notes and feature additions. No official printed book, PDF guide, or companion publication has been announced through those channels."
+        ],
+        "steps": [
+          {
+            "heading": "Check Current dirt town book Requirements",
+            "description": "Review the active mechanics and prerequisites inside Dirt Town before committing resources."
+          },
+          {
+            "heading": "Complete the Core Progression Loop",
+            "description": "Follow the primary objective sequence to unlock the next multiplier, zone, or equipment slot."
+          },
+          {
+            "heading": "Verify Post-Update Changes",
+            "description": "Re-check the comparison table and official Dirt Town patch notes whenever a new update drops."
+          }
+        ]
+      },
+      {
+        "id": "finding-player-guides-and-walkthroughs-for-dirt-town",
+        "heading": "Finding Player Guides and Walkthroughs for Dirt Town",
+        "intro": "Third-party player communities have begun publishing early walkthroughs and reference documents for Dirt Town. One example, titled \"Dirt Town Official Mechanics & Early-Bird Reference,\" covers physics-based road creation, tree felling, rock moving, gravel hauling, resource pit digging, and dirt-bike track building. It also describes the multiplayer structure (up to four players in co-op) and the earn-and-upgrade loop where you complete missions, harvest resources, and buy additional machines.",
+        "paragraphs": [
+          "These guides are player-written interpretations, not developer-endorsed manuals. Verify any mechanical claims by testing them in the Early Access build or cross-referencing the official Steam store page. If a guide contradicts the Steam feature list or developer announcements, trust the official source. Community walkthroughs are most useful for mission strategies, building tips, and co-op tactics once you have confirmed the game's core systems yourself."
+        ]
+      },
+      {
+        "id": "verifying-steam-and-developer-sources-to-avoid-misinformation",
+        "heading": "Verifying Steam and Developer Sources to Avoid Misinformation",
+        "intro": "The official Steam store page for Dirt Town is your most reliable source for confirmed features, system requirements, and release status. Dirt Town launches December 4, 2026, on Steam Early Access as an indie physics-based sandbox where you operate heavy machinery to shape terrain, complete missions, and play cooperatively with up to four players. The Steam page lists all verified gameplay mechanics—pushing dirt, felling trees, moving rocks, hauling gravel, digging for resources, and building structures like race tracks—but contains no reference to any book system or book-related progression.",
+        "paragraphs": [
+          "When you search for \"Dirt Town book\" or similar terms online, results may surface unverified third-party pages, fan wikis, or outdated forum posts that do not reflect the actual game. To verify whether a feature exists, cross-check against the official Steam store listing, which displays the current build's features, genres (Indie, Simulation, Early Access), and supported gameplay modes (Single-player, Multi-player, Co-op, Online Co-op). Developer Skyturns posts patch notes and updates directly through Steam—if a book mechanic were added, it would appear there first.",
+          "Early Access titles change frequently as developers add content and fix systems. Rather than relying on generic search results or outdated guides, bookmark the official Steam page and check the \"News\" section for the latest patch notes. This approach protects you from misinformation and ensures you learn about confirmed changes as soon as they roll out. If you are looking for player-written walkthroughs or community tips, prioritize guides that cite in-game mechanics you can verify yourself during gameplay."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Is there a book in Dirt Town?",
+        "answer": "No. Dirt Town does not feature any in-game book item, collectible, or mechanic. The game's progression revolves around driving heavy machinery, completing terrain-shaping missions, and earning money to buy more vehicles—no book-based unlocks or story elements are listed in the official Steam Early Access description."
+      },
+      {
+        "question": "Is there an official Dirt Town guidebook or published book?",
+        "answer": "No official guidebook or physical book about Dirt Town has been released by developer Skyturns. The game launches in Steam Early Access on December 4, 2026, with official documentation limited to the Steam store page, system requirements, and any news posted directly by the developer on that platform."
+      },
+      {
+        "question": "Where can I find a reliable Dirt Town guide?",
+        "answer": "Check the official Steam store page first for the most accurate feature list, release notes, and system requirements. Third-party player guides exist, including one titled \"Dirt Town Official Mechanics & Early-Bird Reference,\" but such community resources are not verified by the developer and should be cross-checked against the Steam listing to confirm accuracy."
+      }
+    ],
+    "screenshots": [],
+    "relatedSlugs": [
+      "",
+      "ps5",
+      "xbox",
+      "builds",
+      "controls"
+    ],
+    "lastReviewed": "2026-11-16"
+  },
+  {
+    "enabled": true,
+    "slug": "builds",
+    "pageType": "guide",
+    "navLabel": "Builds",
+    "title": "Dirt Town builds: 2026 PC Setup and Gameplay Guide",
+    "description": "Find practical Dirt Town build guidance for PC setup and gameplay planning, with clear distinctions between confirmed game systems and community strategy.",
+    "navVisible": true,
+    "parentSlug": "",
+    "hero": {
+      "eyebrow": "Guide",
+      "heading": "Dirt Town Builds: PC Setup and Gameplay Guide",
+      "lead": "Dirt Town builds refers to how players configure their machine choices, terrain workflow, and project order to get the most out of the game's physics-based sandbox. Developed by Skyturns and launching on Steam Early Access on December 4, 2026, Dirt Town has you operating heavy machinery to push dirt, fell trees, move rocks, and haul gravel — earning money to buy more equipment. This guide covers what a build means in this context, which machine roles suit which tasks, and how to structure early progression on PC."
+    },
+    "sections": [
+      {
+        "id": "what-players-mean-by-dirt-town-builds",
+        "heading": "What Players Mean by Dirt Town Builds",
+        "intro": "In Dirt Town, a 'build' has nothing to do with a character loadout or skill tree. The game has no RPG progression of that kind. Instead, players use the term to describe the combination of machines they choose, the order they tackle tasks, and the scope of the project they set out to complete — a road corridor, a resource pit, a race track, or some mix of all three.",
+        "paragraphs": [
+          "Because the sandbox gives you multiple machine-driven activities at once — felling trees, pushing dirt, moving rocks, hauling gravel, digging ditches — the meaningful decisions are about sequencing and equipment selection rather than stat allocation. Which machine do you deploy first? Do you clear the terrain before you grade it, or dig the resource pit to fund the next purchase? Those choices, repeated across a session, are what players mean when they talk about their build.",
+          "The earn-and-reinvest loop reinforces this: completing missions and harvesting resources pays for additional machines, so your 'build' evolves as your fleet grows. This guide walks through the PC requirements, task sequencing, machine roles, and early progression to help you shape a build that matches your preferred project type."
+        ],
+        "table": {
+          "caption": "Dirt Town builds Quick Reference & Progression Overview",
+          "columns": [
+            "Progression Stage",
+            "Core Objective",
+            "Key Mechanic",
+            "Player Priority"
+          ],
+          "rows": [
+            [
+              "Early Game Setup",
+              "Learn Dirt Town core loop",
+              "Initial resource & starter unlock",
+              "Complete tutorial loop before spending currency"
+            ],
+            [
+              "Mid Game Scaling",
+              "Unlock higher multiplier tiers",
+              "Loadout / upgrade synergy",
+              "Focus on repeatable milestones and efficiency"
+            ],
+            [
+              "Endgame & Updates",
+              "Bosses, events, and new worlds",
+              "High-tier drops & patch preparation",
+              "Track official update logs and optimize builds"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pc-setup-requirements-for-running-dirt-town",
+        "heading": "PC Setup Requirements for Running Dirt Town",
+        "intro": "Dirt Town requires a 64-bit processor and Windows 10 64-bit version 1809 or later. The minimum CPU is a 6-core 64-bit processor with AVX2 running at 3.5 GHz or faster, paired with 16 GB of RAM. For graphics, you need a DirectX 12 GPU with Shader Model 6.2 — specifically an NVIDIA RTX 3060, AMD RX 6600, or newer equivalent. The game also requires DirectX Version 12 and 500 MB of available storage space.",
+        "paragraphs": [
+          "A gamepad is optional; keyboard and mouse are fully supported with partial controller compatibility noted on Steam. Online co-op for up to four players requires an active internet connection. Because Dirt Town launches in Early Access on December 4, 2026, performance optimization is still ongoing, so frame rates and load times may improve after release. For a full platform overview, including whether console versions are planned, see the Dirt Town homepage."
+        ],
+        "steps": [
+          {
+            "heading": "Check Current Dirt Town builds Requirements",
+            "description": "Review the active mechanics and prerequisites inside Dirt Town before committing resources."
+          },
+          {
+            "heading": "Complete the Core Progression Loop",
+            "description": "Follow the primary objective sequence to unlock the next multiplier, zone, or equipment slot."
+          },
+          {
+            "heading": "Verify Post-Update Changes",
+            "description": "Re-check the comparison table and official Dirt Town patch notes whenever a new update drops."
+          }
+        ]
+      },
+      {
+        "id": "planning-a-road-building-workflow",
+        "heading": "Planning a Road-Building Workflow",
+        "intro": "Road construction in Dirt Town follows a four-step sequence: felling trees to clear the path, moving rocks out of the way, hauling gravel to establish a stable base, and pushing dirt to shape the final grade. Each step requires different machinery and earns money when completed as part of missions or resource harvesting contracts.",
+        "paragraphs": [
+          "Start by identifying the route and clearing vegetation with a felling machine. Once trees are down, use a machine capable of moving heavy objects to relocate rocks beyond the road corridor. Haul gravel next to create a foundation layer that prevents erosion and supports vehicle traffic. Finally, use dirt-pushing equipment to sculpt slopes, smooth surfaces, and tie the road into surrounding terrain.",
+          "This sequence forms the practical core of any terrain project. Whether you are building a short access road to a resource pit or a longer track for the dirt bike, ordering tasks by material type and machine capability keeps progress efficient and prevents rework."
+        ]
+      },
+      {
+        "id": "machine-roles-for-terrain-and-hauling-tasks",
+        "heading": "Machine Roles for Terrain and Hauling Tasks",
+        "intro": "In Dirt Town, machines are not interchangeable; each is suited to specific tasks that form the backbone of your build strategy. The core activities—felling trees, moving rocks, hauling gravel, and pushing dirt—each demand the right equipment. Your progression depends on earning money from missions and resource harvesting, then reinvesting those earnings into more specialized or powerful machines. This cycle of task completion, payment, and equipment upgrade is how you execute your build.",
+        "paragraphs": [
+          "Digging and resource extraction require machines capable of breaking ground and scooping material. These tasks feed your income stream and unlock new project possibilities, such as creating resource pits or supply routes. Similarly, pushing dirt to shape terrain and create roads is foundational; without the right pusher or dozer, you'll move slowly and earn less per job. Felling trees and moving rocks are gating tasks—you cannot progress through certain terrain without addressing them first, which means your machine roster must eventually include equipment for each activity type.",
+          "Hauling gravel and moving extracted materials between points is where larger payouts emerge, especially in multiplayer where coordinated machine roles let teams divide labor. One player might focus on digging and resource prep while another handles long-haul transport. This specialization is central to efficient builds: rather than one player doing everything slowly, a well-coordinated team assigns machines to their strongest role. As you earn and reinvest, your build evolves from a single all-purpose machine to a fleet where each vehicle handles what it does best."
+        ]
+      },
+      {
+        "id": "beginner-progression-missions-resources-and-first-projects",
+        "heading": "Beginner Progression: Missions, Resources, and First Projects",
+        "intro": "Dirt Town's progression loop is straightforward: complete missions and harvest resources to earn money, then use that cash to buy more machines. Each new piece of equipment unlocks different workflows — a gravel hauler opens up road surfacing, while a digger lets you excavate resource pits or drainage ditches. Start by tackling smaller missions that match your starting fleet, then reinvest earnings into the machine that best fits your next planned project.",
+        "paragraphs": [
+          "Your first major project choice shapes your early-game focus. Building a road requires clearing trees, moving rocks, hauling gravel, and shaping dirt into a stable grade — a full-cycle introduction to every core task. Digging a resource pit prioritizes excavation depth and material extraction, turning raw terrain into cash flow. Constructing a race track for the dirt bike emphasizes smooth curves, banked turns, and compacted surfaces. Pick the project that interests you most; all three teach the same physics and machine-handling fundamentals, and you can pivot once you have the equipment budget to support a second route."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What does builds mean in Dirt Town?",
+        "answer": "In Dirt Town, a build describes your combination of machine choices and task order rather than a character loadout. Because the game is a physics sandbox, your 'build' is effectively how you equip yourself with heavy machinery and sequence terrain work — pushing dirt, hauling gravel, felling trees — to complete missions and fund the next machine purchase."
+      },
+      {
+        "question": "What PC setup do I need to run Dirt Town?",
+        "answer": "The minimum requirements are Windows 10 64-bit (version 1809 or later), a 6-core 64-bit CPU with AVX2 running at 3.5 GHz or faster, 16 GB RAM, a DirectX 12 GPU with Shader Model 6.2 (NVIDIA RTX 3060 or AMD RX 6600 at minimum), and 500 MB of storage. Skyturns notes the Early Access build is still being optimised, so performance may improve after launch."
+      },
+      {
+        "question": "Which machines are useful for road-building tasks?",
+        "answer": "Dirt Town's confirmed activities — pushing dirt, felling trees, moving rocks, hauling gravel, and digging ditches — each point to distinct machine roles. Heavy pushers handle bulk grading, haulers move loose material between sites, and cutting equipment clears vegetation before grading begins. The game funds further machine purchases through mission payouts, so early task selection shapes which equipment you can access next."
+      },
+      {
+        "question": "Can you create or save custom builds in Dirt Town?",
+        "answer": "No confirmed custom-build or loadout save system has been announced for Dirt Town ahead of its December 4, 2026 Early Access launch. The sandbox structure lets you choose which machines to buy and which projects to tackle, but official materials do not describe a formal saved-build feature. Check the Steam store page after launch for any updates."
+      },
+      {
+        "question": "Where can I find updated Dirt Town build advice?",
+        "answer": "The Steam store page at store.steampowered.com is the primary official source for feature and patch updates. Early-bird player guides are beginning to appear, though the game has not yet launched — treat pre-release strategy documents as provisional until you can verify them against the live Early Access build on or after December 4, 2026."
+      }
+    ],
+    "screenshots": [],
+    "relatedSlugs": [
+      "",
+      "ps5",
+      "xbox",
+      "book",
+      "controls"
+    ],
+    "lastReviewed": "2026-11-16"
+  },
+  {
+    "enabled": true,
+    "slug": "controls",
+    "pageType": "guide",
+    "navLabel": "Controls",
+    "title": "Dirt Town controls: 2026 Grading and Input Guide (Steam)",
+    "description": "Learn Dirt Town control basics for precise grading, machine roles, slope and drainage planning, and practice. Check current in-game bindings before each.",
+    "navVisible": true,
+    "parentSlug": "",
+    "hero": {
+      "eyebrow": "Guide",
+      "heading": "Dirt Town Controls: Grading and Input Guide",
+      "lead": "Dirt Town controls let you operate heavy machinery with enough precision to push dirt, fell trees, haul gravel, and shape terrain to your exact specification. The game ships with partial controller support alongside keyboard and mouse, and since bindings can change between Early Access builds, checking the in-game settings before each session is the safest habit. This guide covers grading fundamentals, machine roles, slope planning, and where to adjust your input setup."
+    },
+    "sections": [
+      {
+        "id": "what-grade-control-means-in-dirt-town",
+        "heading": "What Grade Control Means in Dirt Town",
+        "intro": "Grade control is the practice of moving material to a target elevation or slope with enough accuracy that subsequent work—laying a road surface, digging a drainage ditch, or leveling a building pad—needs minimal correction. In Dirt Town, the game's physics engine makes every blade pass, bucket load, and gravel dump behave with real weight and momentum, so small input choices accumulate into measurable terrain changes rather than snapping to a grid.",
+        "paragraphs": [
+          "Because the terrain responds continuously, controlling grade means managing both direction and depth on each pass: too steep an angle tears up more material than you intended, while too shallow a pass skims the surface and leaves high spots. The confirmed activities—pushing dirt, felling trees, moving rocks, hauling gravel, and digging ditches—each interact with this terrain layer differently, which is why matching the right machine to the right task is the foundation of precise grading before any keybind discussion begins."
+        ],
+        "table": {
+          "caption": "Dirt Town controls Quick Reference & Progression Overview",
+          "columns": [
+            "Progression Stage",
+            "Core Objective",
+            "Key Mechanic",
+            "Player Priority"
+          ],
+          "rows": [
+            [
+              "Early Game Setup",
+              "Learn Dirt Town core loop",
+              "Initial resource & starter unlock",
+              "Complete tutorial loop before spending currency"
+            ],
+            [
+              "Mid Game Scaling",
+              "Unlock higher multiplier tiers",
+              "Loadout / upgrade synergy",
+              "Focus on repeatable milestones and efficiency"
+            ],
+            [
+              "Endgame & Updates",
+              "Bosses, events, and new worlds",
+              "High-tier drops & patch preparation",
+              "Track official update logs and optimize builds"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "step-by-step-precision-grading-workflow",
+        "heading": "Step-by-Step Precision Grading Workflow",
+        "intro": "Before any blade work begins, clear the site. Fell trees and move rocks out of the intended grading path so your machine can take consistent passes without obstacles deflecting the blade or interrupting momentum.",
+        "paragraphs": [
+          "With the area clear, run your first rough-grading passes to redistribute bulk material. Push dirt from high spots toward low areas, working in overlapping strips rather than one long diagonal sweep. Hauling gravel into depressions at this stage builds a stable base before you refine the surface.",
+          "Fine passes come last. Slow down and reduce blade depth to shave off high points and feather material into the finished grade. Digging ditches along the edges is easier once the main surface is settled, since you have a clear reference line to work against. Because Early Access builds can adjust how the physics respond to blade angle and speed, verify your current bindings before each session so your inputs behave exactly as you expect during the final passes."
+        ],
+        "steps": [
+          {
+            "heading": "Check Current Dirt Town controls Requirements",
+            "description": "Review the active mechanics and prerequisites inside Dirt Town before committing resources."
+          },
+          {
+            "heading": "Complete the Core Progression Loop",
+            "description": "Follow the primary objective sequence to unlock the next multiplier, zone, or equipment slot."
+          },
+          {
+            "heading": "Verify Post-Update Changes",
+            "description": "Re-check the comparison table and official Dirt Town patch notes whenever a new update drops."
+          }
+        ],
+        "bullets": [
+          "Clear first: fell trees and move rocks before any grading pass",
+          "Rough grade: push dirt in overlapping strips, haul gravel into low spots",
+          "Fine pass: shallow blade depth to shave high points and feather the surface",
+          "Ditch last: dig drainage channels once the main grade is established"
+        ]
+      },
+      {
+        "id": "grading-roles-by-machine",
+        "heading": "Grading Roles by Machine",
+        "intro": "Not every machine in Dirt Town is suited to every task on a job site. The game's physics-based activities break down into distinct categories—pushing dirt, felling trees, moving rocks, hauling gravel, and digging ditches—and each calls for a different piece of equipment with its own input behavior. A machine built for bulk earth pushing handles differently under load than one optimized for hauling, so the inputs you rely on most will shift depending on which vehicle you have selected.",
+        "paragraphs": [
+          "Understanding which machine fits which role lets you plan your input workflow before you start a pass rather than correcting mistakes mid-grade. For a full breakdown of available machines and their confirmed specifications, see the Dirt Town builds page."
+        ]
+      },
+      {
+        "id": "slope-and-drainage-considerations",
+        "heading": "Slope and Drainage Considerations",
+        "intro": "Shaping terrain in Dirt Town requires more than moving a blade back and forth; the angle and direction of each pass directly affect whether water will flow where you intend and whether slopes remain stable for driving or building. Before you start grading, decide your target slope angle and the direction water should drain. Consistent blade angle across multiple passes prevents washouts and uneven surfaces that can trap vehicles or create unexpected runoff.",
+        "paragraphs": [
+          "When digging ditches for drainage, maintain a steady pass direction parallel to the slope contour. Multiple shallow passes at the same angle are more controllable than one deep gouge, and they let you correct course if the terrain isn't draining as expected. Pay attention to where runoff collects naturally; if water pools in a low spot during gameplay, that's where your next drainage ditch should route it toward.",
+          "The physics engine responds to blade geometry, so small adjustments to angle and depth compound across a job site. Test your pass pattern on a small section first—grade a short test ditch, then observe how water behaves in the next rain cycle or when you refill a mission objective. This habit saves time when tackling larger projects and helps you avoid reworking the same area multiple times. For detailed machine-by-machine grading capabilities, see the Dirt Town Builds guide, which explains which vehicles are best suited to different terrain tasks."
+        ]
+      },
+      {
+        "id": "keyboard-controller-and-vehicle-input-settings",
+        "heading": "Keyboard, Controller, and Vehicle Input Settings",
+        "intro": "Dirt Town ships with keyboard and mouse as the primary input method, supplemented by partial controller support. 'Partial' means that gamepads work for core vehicle movement and attachment control, but certain menu interactions or advanced binding customization may still require a mouse. Because the game remains in Early Access and bindings can shift between updates, always open the in-game settings screen at the start of each session to confirm your current key assignments and detect any newly supported controller functions.",
+        "paragraphs": [
+          "Vehicle input settings let you rebind throttle, steering, blade lift, and attachment angle to suit your preferred hand position or controller layout. If you switch between machines frequently—say, from a dozer to a hauler—consider grouping shared controls (forward, reverse, turn) on consistent keys or sticks, then mapping equipment-specific actions (blade tilt, bucket raise) to context-sensitive buttons. The Settings menu also surfaces deadzone and sensitivity sliders for analog sticks, which help smooth steering on loose dirt or reduce oversteering when fine-tuning a slope."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What does grade control mean in Dirt Town?",
+        "answer": "Grade control refers to managing the elevation and slope of terrain as you work. In Dirt Town, that means using your machine's blade or bucket to push dirt to a target level across a surface, rather than just moving material from one spot to another. Achieving a consistent grade requires deliberate input pressure and repeated passes rather than a single push."
+      },
+      {
+        "question": "Which machines are used for grading in Dirt Town?",
+        "answer": "Dirt Town assigns different machines to different terrain tasks. Pushing and leveling dirt is handled by one class of equipment, while hauling gravel and felling trees call for separate vehicles. Matching the right machine to the task is the foundation of an efficient grading run. The Dirt Town Builds page covers machine roles and PC setup in more detail."
+      },
+      {
+        "question": "How should I account for slopes and drainage when grading?",
+        "answer": "Drainage planning starts before you make your first cut. Confirm where water needs to exit the site, then grade toward that point with a consistent slope. Dirt Town's physics engine responds to the actual shape you create, so a ditch dug at the wrong angle will collect material rather than channel it. Plan your pass direction to run along, not across, your intended drainage line."
+      },
+      {
+        "question": "Can I use a controller to play Dirt Town?",
+        "answer": "Dirt Town officially lists Partial Controller Support on Steam. That means a gamepad works for core vehicle inputs, but some functions may require a keyboard. The Steam listing notes that a gamepad is optional rather than fully featured, so check the in-game input screen to see exactly which actions map to your controller before starting a session."
+      },
+      {
+        "question": "Where can I change or check Dirt Town's control bindings?",
+        "answer": "Bindings are managed through the in-game settings menu. Because Dirt Town is in Early Access and builds are still being updated, specific key assignments can shift between patches. Opening the input or controls section of the settings screen before each session ensures you are working from the current layout rather than an outdated one."
+      }
+    ],
+    "screenshots": [],
+    "relatedSlugs": [
+      "",
+      "ps5",
+      "xbox",
+      "book",
+      "builds"
+    ],
+    "lastReviewed": "2026-11-16"
+  }
+]

@@ -1,0 +1,179 @@
+{
+  "enabled": true,
+  "slug": "",
+  "pageType": "home",
+  "title": "Dirt Town Wiki & Guide: All Verified Game Facts | Steam Wiki",
+  "description": "Find verified Dirt Town details, Steam access, demo information, gameplay basics, guides, updates, and community resources in one clear starting point.",
+  "navVisible": true,
+  "hero": {
+    "eyebrow": "Dirt Town Wiki & Guide",
+    "heading": "Dirt Town: Verified Game Guide and Player Hub",
+    "lead": "Dirt Town is an upcoming physics-driven sandbox simulation on Steam where you operate heavy machinery to shape terrain, build roads, and complete missions. Releasing December 4, 2026, it supports single-player and online co-op for up to four players with partial controller support. This guide covers verified game facts, Early Access details, system requirements, and beginner resources in one clear hub.",
+    "supportingText": "",
+    "primaryLink": {
+      "label": "Open Ps5",
+      "slug": "ps5"
+    },
+    "secondaryLink": {
+      "label": "Open official game page",
+      "url": "https://store.steampowered.com/app/5275590/"
+    }
+  },
+  "sections": [
+    {
+      "id": "platform-release-date-and-steam-early-access-status",
+      "heading": "Platform, Release Date, and Steam Early Access Status",
+      "intro": "Dirt Town is launching on Steam December 4, 2026, as an Early Access title. The game is available exclusively on PC (Windows 10 64-bit, version 1809 or later) and requires a 64-bit processor. During Early Access, the developer continues optimizing performance and adding features based on player feedback.",
+      "paragraphs": [
+        "Steam Early Access means the game is playable now but still under active development. You can purchase it immediately on Steam, add it to your wishlist, or join the community to stay updated on patches and improvements. Online play requires a stable internet connection for multiplayer sessions with up to four players.",
+        "Dirt Town supports Steam Cloud for automatic save synchronization, Steam Family Sharing for household access, and partial controller support for gamepad players who prefer it over keyboard and mouse. Single-player sandbox mode is always available offline, while co-op multiplayer requires online connectivity."
+      ],
+      "table": {
+        "caption": "Dirt Town Quick Reference & Progression Overview",
+        "columns": [
+          "Progression Stage",
+          "Core Objective",
+          "Key Mechanic",
+          "Player Priority"
+        ],
+        "rows": [
+          [
+            "Early Game Setup",
+            "Learn Dirt Town core loop",
+            "Initial resource & starter unlock",
+            "Complete tutorial loop before spending currency"
+          ],
+          [
+            "Mid Game Scaling",
+            "Unlock higher multiplier tiers",
+            "Loadout / upgrade synergy",
+            "Focus on repeatable milestones and efficiency"
+          ],
+          [
+            "Endgame & Updates",
+            "Bosses, events, and new worlds",
+            "High-tier drops & patch preparation",
+            "Track official update logs and optimize builds"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "core-gameplay-terrain-shaping-missions-and-multiplayer-sandbox",
+      "heading": "Core Gameplay: Terrain Shaping, Missions, and Multiplayer Sandbox",
+      "intro": "Dirt Town's core loop centers on operating heavy machinery to physically manipulate terrain. You drive vehicles that push dirt, fell trees, move rocks, and haul gravel to reshape the landscape. This physics-based system lets you create roads, dig pits for resource extraction, build race tracks, and design custom sandbox layouts. Every action directly changes the terrain, making your gameplay decisions visible and permanent within each session.",
+      "paragraphs": [
+        "Earning money is central to progression. You complete missions and harvest resources—both activities generate income you use to purchase additional machinery. As you unlock more vehicles and tools, your terrain-manipulation options expand, enabling more complex projects and higher-value contracts. The sandbox structure means you choose mission order and pacing; there is no forced sequence.",
+        "Multiplayer transforms the experience into collaborative sandbox play. Up to four players can join the same session online, sharing the same terrain and working toward shared or individual objectives. Co-op players pool resources, coordinate large excavation or construction projects, or tackle missions together. Since the physics system applies to all players simultaneously, coordination and timing matter—multiple machines interacting in real time create emergent gameplay moments unique to group sessions."
+      ]
+    },
+    {
+      "id": "pc-system-requirements-and-hardware-recommendations",
+      "heading": "PC System Requirements and Hardware Recommendations",
+      "intro": "Dirt Town requires a 64-bit processor and operating system. The minimum OS is Windows 10 64-bit, version 1809 or later. You'll need at least a 6-core 64-bit CPU with AVX2 support running at 3.5 GHz or faster, paired with 16 GB of RAM. For graphics, a DirectX 12 compatible GPU with Shader Model 6.2 is required; verified options include NVIDIA RTX 3060, AMD RX 6600, or newer equivalents. DirectX Version 12 is mandatory.",
+      "paragraphs": [
+        "Storage requirements are minimal at 500 MB of available space on your drive. Online multiplayer play requires a stable internet connection, and a gamepad is optional—keyboard and mouse controls are fully supported. Since Dirt Town is in Early Access, the development team continues optimizing performance, so frame rates and stability may improve in future updates. Check your current hardware against these specs before purchasing to ensure smooth gameplay during the early phase."
+      ]
+    },
+    {
+      "id": "multiplayer-co-op-and-steam-features",
+      "heading": "Multiplayer, Co-op, and Steam Features",
+      "intro": "Dirt Town supports online co-op for up to four players, allowing you to shape terrain and complete missions together in a shared sandbox. An internet connection is required for multiplayer sessions. The game includes Steam Cloud for save synchronization across devices and supports Steam Family Sharing, letting family members access the title from your library.",
+      "paragraphs": [
+        "Partial controller support is available alongside keyboard and mouse controls. While gamepad input is optional, the Early Access build continues to refine input methods and performance. Check the in-game settings or Steam controller configuration page for the latest binding options."
+      ]
+    },
+    {
+      "id": "demo-availability-and-how-to-access-dirt-town",
+      "heading": "Demo Availability and How to Access Dirt Town",
+      "intro": "Dirt Town does not currently offer a playable demo. The game is listed on Steam as Coming Soon with a December 4, 2026 release date and will launch directly into Early Access.",
+      "paragraphs": [
+        "To access Dirt Town once it releases, visit the official Steam store page and add it to your wishlist to receive a notification on launch day. After December 4, 2026, you can purchase the game directly through Steam and download it to your PC. An active internet connection is required for online co-op play."
+      ],
+      "steps": [
+        {
+          "heading": "Check Current Dirt Town Requirements",
+          "description": "Review the active mechanics and prerequisites inside Dirt Town before committing resources."
+        },
+        {
+          "heading": "Complete the Core Progression Loop",
+          "description": "Follow the primary objective sequence to unlock the next multiplier, zone, or equipment slot."
+        },
+        {
+          "heading": "Verify Post-Update Changes",
+          "description": "Re-check the comparison table and official Dirt Town patch notes whenever a new update drops."
+        }
+      ]
+    },
+    {
+      "id": "approved-player-needs",
+      "eyebrow": "Guides & Wiki",
+      "heading": "Explore Dirt Town Guides & Resources",
+      "intro": "Browse our dedicated Dirt Town guides covering active redeem codes, beginner progression, tier lists, and core gameplay mechanics.",
+      "links": [
+        {
+          "label": "Dirt Town Ps5",
+          "slug": "ps5",
+          "description": "Searching for Dirt Town on PS5? Check verified platform availability, how to find official release news, and alternatives for playing the game on supported."
+        },
+        {
+          "label": "Dirt Town Xbox",
+          "slug": "xbox",
+          "description": "Looking for Dirt Town on Xbox? Find verified platform availability, where to check official release news, and how to access the game on supported systems."
+        },
+        {
+          "label": "Dirt Town Book",
+          "slug": "book",
+          "description": "Trying to find a book about Dirt Town or an in-game book? See what the search term could mean, how to verify official resources, and where to find game guides."
+        },
+        {
+          "label": "Dirt Town Builds",
+          "slug": "builds",
+          "description": "Find practical Dirt Town build guidance for PC setup and gameplay planning, with clear distinctions between confirmed game systems and community strategy."
+        },
+        {
+          "label": "Dirt Town Controls",
+          "slug": "controls",
+          "description": "Learn Dirt Town control basics for precise grading, machine roles, slope and drainage planning, and practice. Check current in-game bindings before each."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What kind of game is Dirt Town on Steam?",
+      "answer": "Dirt Town is an indie physics sandbox simulation where you drive heavy machinery to push dirt, fell trees, move rocks, haul gravel, and dig for resources. You earn money by completing missions and harvesting materials, then buy additional machines. The game supports single-player and online co-op for up to four players."
+    },
+    {
+      "question": "Is there a Dirt Town demo, and how do I access it?",
+      "answer": "The official Steam page does not list a publicly available demo at this time. The game is scheduled for Early Access release on December 4, 2026. You can wishlist Dirt Town on Steam to receive notifications when it launches or if a demo becomes available before release."
+    },
+    {
+      "question": "What are Dirt Town's PC system requirements?",
+      "answer": "Minimum specs require Windows 10 64-bit (version 1809 or later), a 6-core 64-bit CPU with AVX2 at 3.5 GHz or faster, 16 GB RAM, and a DirectX 12 GPU with Shader Model 6.2 such as NVIDIA RTX 3060 or AMD RX 6600 or newer. You need 500 MB of storage and an internet connection for online co-op. Performance is still being optimized in Early Access."
+    },
+    {
+      "question": "Does Dirt Town support controllers or multiplayer co-op?",
+      "answer": "Yes, Dirt Town offers partial controller support for gamepad users and online co-op for up to four players. An internet connection is required for multiplayer sessions. The game also supports Steam Cloud saves and Family Sharing."
+    }
+  ],
+  "screenshots": [],
+  "sources": [
+    {
+      "url": "https://store.steampowered.com/app/5275590/",
+      "title": "Dirt Town",
+      "sourceType": "official"
+    },
+    {
+      "url": "https://dirttown.wiki/",
+      "title": "Dirt Town Wiki - Demo, Vehicles, Multiplayer &amp; Release",
+      "sourceType": "guide"
+    },
+    {
+      "url": "https://store.steampowered.com/app/5275590/",
+      "title": "Dirt Town Official Mechanics & Early-Bird Reference",
+      "sourceType": "guide"
+    }
+  ],
+  "lastReviewed": "2026-11-16"
+}
