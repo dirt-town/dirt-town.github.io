@@ -119,7 +119,12 @@
       "xbox",
       "book",
       "builds",
-      "controls"
+      "controls",
+      "console",
+      "mods",
+      "dirttown",
+      "android",
+      "secrets"
     ],
     "lastReviewed": "2026-11-16"
   },
@@ -263,7 +268,12 @@
       "ps5",
       "book",
       "builds",
-      "controls"
+      "controls",
+      "console",
+      "mods",
+      "dirttown",
+      "android",
+      "secrets"
     ],
     "lastReviewed": "2026-11-16"
   },
@@ -379,7 +389,11 @@
       "ps5",
       "xbox",
       "builds",
-      "controls"
+      "controls",
+      "console",
+      "dirttown",
+      "android",
+      "secrets"
     ],
     "lastReviewed": "2026-11-16"
   },
@@ -513,7 +527,8 @@
       "ps5",
       "xbox",
       "book",
-      "controls"
+      "controls",
+      "mods"
     ],
     "lastReviewed": "2026-11-16"
   },
@@ -655,5 +670,503 @@
       "builds"
     ],
     "lastReviewed": "2026-11-16"
+  },
+  {
+    "enabled": true,
+    "slug": "console",
+    "pageType": "guide",
+    "navLabel": "Console",
+    "title": "Is Dirt Town On Console Guide (2026) – How It Works & Tips",
+    "description": "Is Dirt Town On Console explained on PC and Steam: how it works, what it affects, the best way to use it and mistakes to avoid. Includes full tables and tips.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Is Dirt Town On Console Guide: How It Works & Best Tips",
+      "lead": "Is Dirt Town on console? No console edition is confirmed: Skyturns lists Dirt Town as coming to Steam Early Access for Windows PC on December 4, 2026, with no announced Xbox or PS5 release date. Steam lists partial controller support, which means you can plan to try a gamepad on PC, not that the game runs on a console. If you only play on Xbox or PlayStation, wait for an announcement that names your platform. The table and checks below explain what’s listed, what you’ll need on PC, and what to look for in future release news.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "is-dirt-town-coming-to-xbox-or-ps5",
+        "heading": "Is Dirt Town Coming to Xbox or PS5?",
+        "intro": "The Windows PC release is the only one listed. That does not mean Dirt Town has been ruled out for consoles; it means neither Xbox nor PS5 players have an announced release to plan around.",
+        "paragraphs": [
+          "The Windows PC release is the only one listed. That does not mean Dirt Town has been ruled out for consoles; it means neither Xbox nor PS5 players have an announced release to plan around."
+        ],
+        "table": {
+          "caption": "Is Dirt Town On Console at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Is Dirt Town Coming to Xbox or PS5?",
+              "The Windows PC release is the only one listed."
+            ],
+            [
+              "What the Steam Early Access Listing Confirms",
+              "Steam lists Dirt Town for Windows PC Early Access on December 4, 2026."
+            ],
+            [
+              "What Partial Controller Support Means on PC",
+              "A gamepad is optional for Dirt Town on PC."
+            ],
+            [
+              "How to Check for a Console Release Without Mistaking a Rumor for a Launch",
+              "If a headline says Dirt Town is coming to console, look for the original announcement from Skyturns before you make plans to play."
+            ]
+          ]
+        },
+        "bullets": [
+          "Windows PC is listed for an upcoming Early Access release on Steam.",
+          "Xbox has no announced edition or release date. See the Dirt Town Xbox guide for Xbox-specific availability.",
+          "PS5 has no announced edition or release date. See the Dirt Town PS5 guide for PlayStation-specific availability."
+        ]
+      },
+      {
+        "id": "what-the-steam-early-access-listing-confirms",
+        "heading": "What the Steam Early Access Listing Confirms",
+        "intro": "Steam lists Dirt Town for Windows PC Early Access on December 4, 2026. That is the listed date for the PC release, not a date for Xbox or PlayStation, and an upcoming listing does not mean the game is already available to play. The store page also describes the game as an Early Access project, so its performance is still being optimized.",
+        "paragraphs": [
+          "The listed activities center on reshaping terrain with heavy machinery: players can clear trees, move rocks, haul gravel, dig, and build roads or other projects such as a dirt-bike track. Missions and harvesting resources provide ways to earn money, which can be spent on more machines. The listing supports single-player and multiplayer, with co-op for up to four players. That player limit is the stated maximum, not a promise that every activity requires a group.",
+          "Before considering the PC version, compare your system with the published minimum requirements. The listing calls for Windows 10 64-bit, version 1809 or later; a 64-bit, six-core CPU with AVX2 running at 3.5 GHz or faster; 16 GB of RAM; and a DirectX 12 graphics card with Shader Model 6.2, such as an NVIDIA RTX 3060 or AMD RX 6600, or newer. It also lists DirectX 12 and 500 MB of available storage. A gamepad is optional, and online play requires an internet connection.",
+          "These are minimum specifications, not a guarantee of smooth performance on every system; the listing notes that optimization is ongoing. For component-by-component setup help and machine-planning guidance, see the Dirt Town builds guide. If your main question is gamepad input rather than PC requirements, the controls guide covers that separately."
+        ]
+      },
+      {
+        "id": "what-partial-controller-support-means-on-pc",
+        "heading": "What Partial Controller Support Means on PC",
+        "intro": "A gamepad is optional for Dirt Town on PC. Steam’s partial controller support label describes how you can control the Windows version, not which platforms can run the game. If you prefer a controller, keep a keyboard and mouse within reach rather than assuming you can play without them.",
+        "paragraphs": [
+          "When you first start the game, look at the in-game bindings to see which actions are mapped to your gamepad. Then try driving, operating equipment, and navigating menus separately. Being able to steer with a stick doesn’t tell you whether you can use the equipment or change settings without switching inputs.",
+          "If you find a control you can’t comfortably use on the gamepad, check its keyboard or mouse binding before you need it mid-task. See the Dirt Town controls guide for more help with input setup."
+        ],
+        "bullets": [
+          "For driving, test whether you can steer, accelerate, and stop using the gamepad.",
+          "For equipment, check the bindings for the actions you use while operating a machine, not just the inputs that move it.",
+          "For menus, try opening a screen, moving between options, selecting one, and backing out without reaching for the mouse."
+        ]
+      },
+      {
+        "id": "how-to-check-for-a-console-release-without-mistaking-a-rumor-for-a-lau",
+        "heading": "How to Check for a Console Release Without Mistaking a Rumor for a Launch",
+        "intro": "If a headline says Dirt Town is coming to console, look for the original announcement from Skyturns before you make plans to play. Check who posted it, which console it names, and whether it gives a future release date or says the game is available now.",
+        "paragraphs": [
+          "Use the official Steam listing to check the status of the Windows PC release. A change to that listing, such as a new date or a switch from Coming Soon to available, is a PC update. If Windows is an option for you, follow the Steam listing. If you only play on console, wait for news that names your system."
+        ],
+        "bullets": [
+          "Find the original post from Skyturns. If a video or repost quotes the developer, read the full announcement rather than relying on the caption or a cropped screenshot.",
+          "Check the exact platform named in the announcement. A mention of PlayStation does not automatically tell you which models are supported, and an Xbox announcement would not confirm a PlayStation release.",
+          "Read the release status before you buy. An announced port, a future release date, or a wishlist page does not mean you can play today. If a post says the game is out now, check your console's store for a playable listing that matches your system."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How does console work in Dirt Town?",
+        "answer": "Here, “console” refers to a gaming platform, not a tool you use to progress in Dirt Town. The announced edition is for Windows PC through Steam. If you were asking how to use a controller instead, the PC listing describes that support as partial."
+      },
+      {
+        "question": "Is console worth it in Dirt Town?",
+        "answer": "If a gamepad is what makes the PC version appealing, it’s worth trying one you already own once the game is available. Don’t buy a new controller on the assumption that it can handle every action: check the bindings, and keep a keyboard and mouse available if needed."
+      },
+      {
+        "question": "What is the best console strategy in Dirt Town?",
+        "answer": "If Xbox or PS5 is your only way to play, wait for a release announcement that names your system before making plans. The December 4, 2026 date can help you track the Windows launch, but it does not tell you when a console build will be available."
+      }
+    ],
+    "relatedSlugs": [
+      "xbox",
+      "ps5",
+      "book"
+    ],
+    "lastReviewed": "2026-11-25",
+    "parentSlug": "",
+    "screenshots": []
+  },
+  {
+    "enabled": true,
+    "slug": "mods",
+    "pageType": "guide",
+    "navLabel": "Mods",
+    "title": "Dirt Town Mods Explained (2026) – Mechanics & Best Tips",
+    "description": "Mods in Dirt Town on PC and Steam: how it works, step-by-step tips and what experienced players do differently. Includes updated tables and progression tips.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Dirt Town Mods Explained: Mechanics, Tips & Mistakes",
+      "lead": "The available Dirt Town information does not identify a supported mod system, downloadable mods, installation steps, or mod-related progression. The official feature description instead highlights physics-based terrain work, missions, resource gathering, and buying additional machines. Treat “Dirt Town mods” as an unconfirmed feature rather than a progression strategy: check the game’s official Steam listing and announcements for any future mod support, and avoid installing files advertised as mods unless their source and compatibility are clear. The sections below separate confirmed gameplay from what players should verify before trying third-party modifications.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "what-dirt-town-s-confirmed-gameplay-includes",
+        "heading": "What Dirt Town’s Confirmed Gameplay Includes",
+        "intro": "In Dirt Town, you drive heavy machinery to reshape the landscape. A road project can involve cutting down trees and shifting rocks out of the way, pushing soil to shape the route, digging ditches, and hauling gravel. The terrain responds to what you move and where you put it. Changing the layout of the ground this way is part of the game’s physics-based sandbox, not a mod.",
+        "paragraphs": [
+          "Missions and resource harvesting are two ways to earn money. Digging a pit is one way to reach resources, while the money you earn can go toward buying more machines. That’s the progression loop: take on work or dig for resources, get paid, and spend the proceeds on equipment for future jobs. Buying another machine is an in-game purchase, not the same thing as installing a third-party vehicle.",
+          "Roads aren’t the only thing you can build. You can shape the terrain into a race track for the dirt bike, an example of a sandbox project where the goal is to make something you can ride rather than to complete a road. You can play solo or work on terrain projects in online co-op with up to four players."
+        ],
+        "table": {
+          "caption": "Dirt Town Mods at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "What Dirt Town’s Confirmed Gameplay Includes",
+              "In Dirt Town, you drive heavy machinery to reshape the landscape."
+            ],
+            [
+              "Keep Progression Advice Separate From Mod Advice",
+              "Dirt Town’s builds guide is the relevant place to compare machine choices and plan project order."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "keep-progression-advice-separate-from-mod-advice",
+        "heading": "Keep Progression Advice Separate From Mod Advice",
+        "intro": "Dirt Town’s builds guide is the relevant place to compare machine choices and plan project order. In this game, “build” refers to how you approach the sandbox, not a character loadout or a downloadable modification. Use that guide for gameplay planning; it does not confirm that Dirt Town supports mods.",
+        "paragraphs": [
+          "The available information does not establish a mod installation method or mod-related progression system. Before treating a third-party file as a Dirt Town mod, check whether the developer has announced support and whether the file’s source and compatibility are clear. Until then, keep machine and project decisions grounded in the game’s confirmed systems, and do not assume a mod is required to progress."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Does Dirt Town currently support mods?",
+        "answer": "The supplied game information does not confirm built-in mod support, a mod browser, or an official installation process. Check the official Steam listing and developer announcements for current support details before treating a third-party mod claim as reliable."
+      },
+      {
+        "question": "Can mods change Dirt Town progression?",
+        "answer": "No confirmed mod feature or mod-based progression change is described in the available game information. The listed progression involves earning money through missions and resource gathering, then buying more machines; the separate builds guide covers machine choices and project planning."
+      },
+      {
+        "question": "Where can I find Dirt Town build and progression advice?",
+        "answer": "Use the Dirt Town builds guide for its coverage of machine choices, terrain workflow, and project order. That advice concerns the game’s confirmed sandbox activities; it should not be mistaken for instructions to install or use mods."
+      }
+    ],
+    "relatedSlugs": [
+      "builds",
+      "ps5",
+      "xbox"
+    ],
+    "lastReviewed": "2026-11-25",
+    "parentSlug": "",
+    "screenshots": []
+  },
+  {
+    "enabled": true,
+    "slug": "dirttown",
+    "pageType": "guide",
+    "navLabel": "Dirttown",
+    "title": "Dirt Town Dirttown (2026) – Tips & Strategy | Complete Guide",
+    "description": "Get more out of dirttown in Dirt Town on PC and Steam: the mechanics that matter, a simple strategy to follow and the traps to avoid. Updated for Steam players.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Dirt Town Dirttown: Strategy, Key Mechanics & What to Avoid",
+      "lead": "The official Dirt Town description does not identify a feature or system called “dirttown.” It describes a physics-based sandbox where you use heavy machinery to shape terrain, complete missions, harvest resources, and earn money for more machines. Those listed activities are the reliable basis for planning your play; the available information does not establish separate dirttown-specific rules, numbers, or strategies. The sections below explain the confirmed gameplay loop, the tasks and progression it includes, and how to approach those activities without treating unlisted mechanics as facts.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "how-dirt-town-s-confirmed-gameplay-loop-works",
+        "heading": "How Dirt Town’s Confirmed Gameplay Loop Works",
+        "intro": "In Dirt Town, you operate heavy machinery directly to reshape the landscape. Building a road, for example, means changing the ground the road will run over. Digging for resources gives that same terrain work a different purpose: what you take out of the ground matters as much as the hole you leave behind.",
+        "paragraphs": [
+          "Completing missions and harvesting resources are both ways to earn money. A mission gives you an objective to finish, while digging for resources is another way to bring in cash. Not every terrain project is presented as a paying job: building a dirt-bike track is an example of what you can make in the sandbox, not a stated source of income.",
+          "You can spend the money you earn on more machines. That purchase brings you back to the terrain with more equipment to work with: operate what you have, earn through missions or resource harvesting, then put that money toward another machine."
+        ],
+        "table": {
+          "caption": "Dirt Town Dirttown at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "How Dirt Town’s Confirmed Gameplay Loop Works",
+              "In Dirt Town, you operate heavy machinery directly to reshape the landscape."
+            ],
+            [
+              "Terrain Tasks Listed for Dirt Town",
+              "Dirt Town’s confirmed terrain work covers several distinct jobs: pushing dirt, felling trees, moving rocks, and hauling gravel to create roads."
+            ],
+            [
+              "What the Available Information Says About Dirttown Strategy",
+              "The confirmed description does not define a separate “dirttown” strategy system, optimization route, or ranking of machines."
+            ],
+            [
+              "Avoid Treating Unlisted Details as Game Rules",
+              "Dirt Town’s official description lists road-building activities, but it doesn’t prescribe an exact task order, name a best machine, or give specific…"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "terrain-tasks-listed-for-dirt-town",
+        "heading": "Terrain Tasks Listed for Dirt Town",
+        "intro": "Dirt Town’s confirmed terrain work covers several distinct jobs: pushing dirt, felling trees, moving rocks, and hauling gravel to create roads. The description also mentions digging pits for resources and building a race track for the dirt bike. These are listed activities, not a prescribed mission order or a machine-by-machine assignment.",
+        "paragraphs": [
+          "Road and terrain work focuses on changing the landscape. Players can push dirt and clear or move obstacles such as trees and rocks, while gravel hauling is another named part of road creation. The game description does not specify a required sequence for combining these tasks, so treat them as available project activities rather than fixed steps.",
+          "Resource pits and dirt-bike tracks extend the projects beyond roads. Digging a pit is associated with gathering resources, while the dirt-bike track is a separate construction goal. The description does not give exact build requirements or dimensions for either, so choose a project based on what you want to make rather than assuming a particular layout."
+        ],
+        "bullets": [
+          "Push dirt to reshape terrain and create roads.",
+          "Fell trees, move rocks, and haul gravel as part of road work.",
+          "Dig pits to access resources.",
+          "Build a race track for the dirt bike."
+        ]
+      },
+      {
+        "id": "what-the-available-information-says-about-dirttown-strategy",
+        "heading": "What the Available Information Says About Dirttown Strategy",
+        "intro": "The confirmed description does not define a separate “dirttown” strategy system, optimization route, or ranking of machines. It says players can use heavy machinery to shape terrain, complete missions and harvest resources, then earn money to buy more machines. That supports a straightforward planning choice: match a purchase to the kind of work you want to take on, rather than assuming one machine or route is best for every project.",
+        "paragraphs": [
+          "The description does not provide machine costs, task payouts, performance statistics, or a dirttown-specific progression order. Check the available machines and mission details in the game before committing money, and base your next purchase on the tasks you actually plan to tackle. For broader project and machine planning, see the Dirt Town builds guide."
+        ]
+      },
+      {
+        "id": "avoid-treating-unlisted-details-as-game-rules",
+        "heading": "Avoid Treating Unlisted Details as Game Rules",
+        "intro": "Dirt Town’s official description lists road-building activities, but it doesn’t prescribe an exact task order, name a best machine, or give specific payouts or machine performance figures.",
+        "paragraphs": [
+          "For broader advice on choosing equipment and organizing terrain projects, see the Dirt Town Builds guide."
+        ],
+        "bullets": [
+          "Don’t turn a project example into a mandatory checklist. The description mentions clearing trees and hauling gravel for road work, but that doesn’t mean every road project requires both jobs in that order. If you’re working on a mission, follow its stated objectives.",
+          "Don’t spend money based on a blanket machine ranking. If a tip calls one machine faster, check what job it’s comparing and whether the comparison applies to the work you want to do.",
+          "Don’t budget around a quoted payout without checking what it covers. A figure for one mission isn’t a promise for another, and a mission payment shouldn’t be treated as the value of harvested resources."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How does dirttown work in Dirt Town?",
+        "answer": "The game description presents Dirt Town as a physics-based terrain sandbox, not as a separate system named “dirttown.” Players use heavy machinery for activities such as moving dirt, clearing trees and rocks, and hauling gravel. Missions and resource harvesting earn money that can be used to buy more machines."
+      },
+      {
+        "question": "Is dirttown worth it in Dirt Town?",
+        "answer": "There is no listed feature or value measure called “dirttown” to assess separately. The confirmed activities include shaping terrain, digging for resources, and building a dirt-bike track, with money earned through missions and harvesting. Whether those sandbox activities suit you depends on the kind of play you want."
+      },
+      {
+        "question": "What is the best dirttown strategy in Dirt Town?",
+        "answer": "The available description does not name a best strategy, machine ranking, payout, or required task order. It confirms that players can complete missions and harvest resources to earn money for more machines. For equipment choices and project planning, see the site’s Dirt Town builds guide."
+      }
+    ],
+    "relatedSlugs": [
+      "ps5",
+      "xbox",
+      "book"
+    ],
+    "lastReviewed": "2026-11-25",
+    "parentSlug": "",
+    "screenshots": []
+  },
+  {
+    "enabled": true,
+    "slug": "android",
+    "pageType": "guide",
+    "navLabel": "Android",
+    "title": "Dirt Town Game Android Guide (2026) – How It Works & Tips",
+    "description": "Dirt Town Game Android explained on PC and Steam: how it works, what it affects, the best way to use it and mistakes to avoid. Includes full tables and tips.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Dirt Town Game Android Guide: How It Works & Best Tips",
+      "lead": "Dirt Town is not listed as an Android game: its official store listing identifies a Windows PC release on Steam, so Android is not a supported way to play it. The listing describes heavy-machinery terrain work, missions, resource gathering, and multiplayer, but none of those features establishes Android compatibility. Check the official Steam listing for supported platforms before downloading anything that claims to be a Dirt Town mobile version. The table and guidance below clarify the platform status, distinguish PC controller support from Android support, and show how to avoid misleading mobile downloads.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "dirt-town-is-listed-for-windows-pc-not-android",
+        "heading": "Dirt Town Is Listed for Windows PC, Not Android",
+        "intro": "Dirt Town is listed for Windows PC on Steam, not as an Android release. The Steam information identifies Windows 10 64-bit as the minimum operating system and does not list Android among the supported platforms. That means there is no confirmed native Android version in the supplied store details; a mobile download using the Dirt Town name should not be treated as official based on the name alone.",
+        "paragraphs": [
+          "The store listing describes Dirt Town as an Early Access game and gives a planned release date of December 4, 2026. Until an official listing identifies Android support, players looking for the game on a phone or tablet should not assume that an app, installer, or mobile gameplay video represents a supported version.",
+          "Platform status at a glance: the listed platform is Windows PC through Steam. The listing does not confirm an Android app, Android release date, or phone and tablet requirements. Its PC system requirements describe a desktop operating system and hardware, not a way to run the game natively on Android.",
+          "What the Steam listing confirms: Dirt Town is a PC game with single-player and multiplayer features, including online co-op. It also notes partial controller support and says a gamepad is optional. Those input options are associated with the listed PC version; they do not establish that the game runs on Android. For questions about using a controller with the PC release, see the Dirt Town controls guide.",
+          "Before installing anything on Android, look for a matching official store page that explicitly names Dirt Town and lists Android as a supported platform. If a download page does not provide that confirmation, do not rely on its compatibility claims. Check the official Steam listing for current platform information instead."
+        ],
+        "table": {
+          "caption": "Dirt Town Game Android at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Dirt Town Is Listed for Windows PC, Not Android",
+              "Dirt Town is listed for Windows PC on Steam, not as an Android release."
+            ],
+            [
+              "PC Controller Support Does Not Mean Android Compatibility",
+              "Dirt Town lists partial controller support as an input option for its PC version."
+            ],
+            [
+              "Check the Store Listing Before Installing a Mobile Version",
+              "Before installing an app that claims to be Dirt Town for Android, compare its claims with the official Steam listing."
+            ],
+            [
+              "Play Dirt Town on Its Listed Platform",
+              "If you have access to a Windows PC, compare its specs with Dirt Town's Steam minimums before planning to play."
+            ]
+          ]
+        },
+        "bullets": [
+          "Confirmed platform in the listing: Windows PC on Steam.",
+          "Android availability: not confirmed by the supplied official listing.",
+          "Controller note: optional gamepad and partial controller support are listed for the PC release."
+        ]
+      },
+      {
+        "id": "pc-controller-support-does-not-mean-android-compatibility",
+        "heading": "PC Controller Support Does Not Mean Android Compatibility",
+        "intro": "Dirt Town lists partial controller support as an input option for its PC version. That means a gamepad may be used with the listed PC release; it does not establish that the game has a native Android app or can be installed on an Android device.",
+        "paragraphs": [
+          "Controller bindings may change between Early Access builds, so check the in-game settings before playing rather than relying on an old button layout. For machine controls, grading, and input setup, see the Dirt Town controls guide. Android availability is a separate platform question: check the official store listing for current supported platforms before downloading a mobile version."
+        ]
+      },
+      {
+        "id": "check-the-store-listing-before-installing-a-mobile-version",
+        "heading": "Check the Store Listing Before Installing a Mobile Version",
+        "intro": "Before installing an app that claims to be Dirt Town for Android, compare its claims with the official Steam listing. That listing identifies a Windows PC release and says a gamepad is optional. Gamepad support describes an input option; it does not confirm an Android release. The listing provides no verified Android version or Android installation instructions.",
+        "paragraphs": [
+          "Use this quick check before downloading:",
+          "If a mobile app is not confirmed by an official Dirt Town listing or announcement, do not assume it is the same game. A download page’s use of the title alone is not proof of an official Android version. Check the listing itself rather than relying on search snippets or claims that a PC gamepad option means the game runs on a phone.",
+          "The confirmed listing does not provide Android-specific installation steps. For platform status, rely on the official store information; for PC input setup, see the Dirt Town controls guide."
+        ],
+        "bullets": [
+          "Open the official Steam listing and check its stated platform and system requirements.",
+          "Treat optional gamepad support as a PC input feature, not evidence of Android compatibility.",
+          "Look for an official Android listing or announcement before installing a mobile version.",
+          "If the source of an Android download cannot be confirmed as official, avoid treating it as a verified Dirt Town release."
+        ]
+      },
+      {
+        "id": "play-dirt-town-on-its-listed-platform",
+        "heading": "Play Dirt Town on Its Listed Platform",
+        "intro": "If you have access to a Windows PC, compare its specs with Dirt Town's Steam minimums before planning to play. Start in Windows Settings under System > About to check your Windows version, processor model, and installed RAM. Check your exact graphics card model separately: DirectX 12 support alone does not tell you whether the card meets the listed graphics requirements.",
+        "paragraphs": [
+          "For help preparing to play on PC, see the Dirt Town PC setup guide. If you have a console instead, see the Dirt Town console availability guide."
+        ],
+        "bullets": [
+          "The listed operating system minimum is 64-bit Windows 10, version 1809 or later.",
+          "The CPU minimum is a 64-bit, six-core processor with AVX2 support running at 3.5 GHz or faster, paired with at least 16 GB of RAM.",
+          "The graphics minimum is a DirectX 12 card with Shader Model 6.2 support, such as an NVIDIA RTX 3060 or AMD RX 6600.",
+          "Set aside at least 500 MB of free storage and plan on an internet connection for online play."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How does Android work in Dirt Town?",
+        "answer": "There is no Android version identified in the official store information. Dirt Town is listed for Windows PC on Steam, so Android-specific progression or controls cannot be described as supported game features."
+      },
+      {
+        "question": "Is Dirt Town worth playing on Android?",
+        "answer": "The official listing does not identify an Android edition, so there is no confirmed Android version to evaluate. Check the Steam listing for the supported platform information rather than relying on a mobile download page that does not point to an official release."
+      },
+      {
+        "question": "Does Dirt Town’s controller support mean it works on Android?",
+        "answer": "No. The listing’s optional gamepad note concerns input support and does not establish an Android release. The listed game platform is Windows PC; controller setup details belong in the Dirt Town controls guide."
+      }
+    ],
+    "relatedSlugs": [
+      "ps5",
+      "xbox",
+      "book"
+    ],
+    "lastReviewed": "2026-11-25",
+    "parentSlug": "",
+    "screenshots": []
+  },
+  {
+    "enabled": true,
+    "slug": "secrets",
+    "pageType": "guide",
+    "navLabel": "Secrets",
+    "title": "Dirt Town Demo Live – Hunting The Secret Vehicle & Jumping",
+    "description": "Dirt Town secrets guide on PC and Steam: where to find each one, what you need first, step-by-step strategy and the rewards you get. Updated for Steam players.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Dirt Town Demo Live – Hunting The Secret Vehicle & Jumping ... Guide: Locations, Requirements & Rewards",
+      "lead": "If you searched for “Dirt Town Demo Live – Hunting the Secret Vehicle & Jumping ...,” the title points to a vehicle hunt but doesn’t tell you where to start, what you need, or what you get. The dirt-bike track is a separate activity described on Steam. If you’re following the footage, look for a landmark before the approach and watch what happens when the driver reaches the vehicle. Seeing it on screen isn’t the same as seeing it unlocked or awarded.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "what-you-need-before-attempting-a-secret",
+        "heading": "What You Need Before Attempting a Secret",
+        "intro": "No documented secret route currently provides a confirmed entry requirement, unlock condition, or required machine. Treat the equipment and terrain shown in any demonstration as part of that attempt’s setup, not proof that every player must unlock or bring the same tools.",
+        "paragraphs": [
+          "Dirt Town’s confirmed sandbox systems include heavy machinery, terrain shaping, resource work, and a player-built dirt-bike track. Those systems may help create an approach for a jump or vehicle hunt, but they do not establish a secret-specific requirement. Before attempting a route, check whether the footage clearly shows the starting landmark, the machine used to reach it, the terrain preparation, and the result after the approach. If one of those steps is missing, the setup should be treated as unconfirmed rather than promoted to a mandatory checklist.",
+          "For now, players should separate three things: access to the relevant area, equipment selected for the attempt, and any demonstrated unlock condition. Only the first two are visible gameplay choices in the available description; no secret vehicle requirement or completion trigger is documented here."
+        ],
+        "table": {
+          "caption": "Dirt Town Demo Live – Hunting The Secret Vehicle & Jumping ... at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "What You Need Before Attempting a Secret",
+              "No documented secret route currently provides a confirmed entry requirement, unlock condition, or required machine."
+            ],
+            [
+              "Dirt-Bike Track Building and Secret Hunt Jumps",
+              "Dirt Town’s Steam description confirms that players can build a race track for the dirt bike by shaping terrain."
+            ],
+            [
+              "What Completing a Secret Gives You",
+              "A secret vehicle should not be treated as a confirmed reward unless the attempt clearly shows what changes afterward."
+            ]
+          ]
+        },
+        "bullets": [
+          "Do not assume a machine shown in a demonstration is a permanent unlock requirement.",
+          "Do not treat a player-built dirt-bike track as proof that a secret route requires one.",
+          "Look for a confirmed landmark, approach, and post-attempt change before calling a setup necessary."
+        ]
+      },
+      {
+        "id": "dirt-bike-track-building-and-secret-hunt-jumps",
+        "heading": "Dirt-Bike Track Building and Secret Hunt Jumps",
+        "intro": "Dirt Town’s Steam description confirms that players can build a race track for the dirt bike by shaping terrain. That establishes track building as an activity, but it does not show that a jump is part of a secret-vehicle route.",
+        "paragraphs": [
+          "A track-building description is not enough to identify a secret jump or explain how to complete one. No documented route here shows the approach, takeoff, landing, or an outcome that advances a vehicle hunt, so there is no walkthrough to give."
+        ],
+        "bullets": [
+          "Treat building a dirt-bike track and completing a secret-vehicle jump as separate activities unless a documented attempt connects them.",
+          "The confirmed track-building activity involves shaping terrain; a specific jump location, required setup, and effect on a secret hunt are not established."
+        ]
+      },
+      {
+        "id": "what-completing-a-secret-gives-you",
+        "heading": "What Completing a Secret Gives You",
+        "intro": "A secret vehicle should not be treated as a confirmed reward unless the attempt clearly shows what changes afterward. Finding a vehicle in footage can establish its location, but it does not by itself prove that the vehicle becomes driveable, enters your collection, remains available after leaving the area, or pays out money. Those are separate outcomes, and this guide does not present any of them as guaranteed for the secret route.",
+        "paragraphs": [
+          "The confirmed progression loop in Dirt Town is broader than secret hunting. The Steam description says players earn money by completing missions and harvesting resources, then use that money to buy more machines. That makes mission income and equipment purchases part of the documented progression, but it does not identify a special reward for discovering a hidden vehicle. Treat the secret as an optional detour until the game visibly connects it to a usable machine, a payment, an unlock, or another persistent change.",
+          "When checking a suspected completion, look for a clear before-and-after result: the vehicle can be entered or operated, a new machine appears in the available equipment, a payment or unlock notification is shown, or the world state remains changed after returning to normal play. If the footage ends at the discovery, record the route as a find rather than promising a reward. The same distinction matters for jumps: reaching a hidden vehicle is not proof that the jump itself grants anything.",
+          "For now, the practical benefit of the hunt is locating the vehicle and testing whether the game gives it a lasting function. Keep normal mission and resource work as the reliable route for earning money and expanding your machinery."
+        ],
+        "bullets": [
+          "A vehicle sighting proves discovery, not ownership or permanent access.",
+          "Mission and resource income are the documented ways to earn money.",
+          "Do not recommend a secret route for a specific reward unless the post-completion change is shown.",
+          "Check whether the vehicle becomes usable, unlocks equipment, or produces a persistent payment before treating it as a reward."
+        ]
+      }
+    ],
+    "faq": [],
+    "relatedSlugs": [
+      "ps5",
+      "xbox",
+      "book"
+    ],
+    "lastReviewed": "2026-11-25",
+    "parentSlug": "",
+    "screenshots": []
   }
 ]
