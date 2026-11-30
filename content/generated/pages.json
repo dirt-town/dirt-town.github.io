@@ -124,7 +124,12 @@
       "mods",
       "dirttown",
       "android",
-      "secrets"
+      "secrets",
+      "release-date",
+      "ps4",
+      "playstation",
+      "requirement",
+      "enter-vehicle"
     ],
     "lastReviewed": "2026-11-16"
   },
@@ -273,7 +278,11 @@
       "mods",
       "dirttown",
       "android",
-      "secrets"
+      "secrets",
+      "release-date",
+      "ps4",
+      "playstation",
+      "requirement"
     ],
     "lastReviewed": "2026-11-16"
   },
@@ -393,7 +402,9 @@
       "console",
       "dirttown",
       "android",
-      "secrets"
+      "secrets",
+      "ps4",
+      "playstation"
     ],
     "lastReviewed": "2026-11-16"
   },
@@ -528,7 +539,8 @@
       "xbox",
       "book",
       "controls",
-      "mods"
+      "mods",
+      "requirement"
     ],
     "lastReviewed": "2026-11-16"
   },
@@ -667,7 +679,8 @@
       "ps5",
       "xbox",
       "book",
-      "builds"
+      "builds",
+      "enter-vehicle"
     ],
     "lastReviewed": "2026-11-16"
   },
@@ -1075,7 +1088,8 @@
     "relatedSlugs": [
       "ps5",
       "xbox",
-      "book"
+      "book",
+      "release-date"
     ],
     "lastReviewed": "2026-11-25",
     "parentSlug": "",
@@ -1163,9 +1177,583 @@
     "relatedSlugs": [
       "ps5",
       "xbox",
-      "book"
+      "book",
+      "enter-vehicle"
     ],
     "lastReviewed": "2026-11-25",
+    "parentSlug": "",
+    "screenshots": []
+  },
+  {
+    "enabled": true,
+    "slug": "release-date",
+    "pageType": "guide",
+    "navLabel": "Release Date",
+    "title": "Dirt Town Game Release Date Guide (2026) – How It Works",
+    "description": "Dirt Town Game Release Date explained on PC and Steam: how it works, what it affects, the best way to use it and mistakes to avoid. Updated for Steam players.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Dirt Town Game Release Date Guide: How It Works & Best Tips",
+      "lead": "The Dirt Town game release date listed on Steam is December 4, 2026, for Windows PC Early Access. The store marks the game Coming Soon, and that date is not a full-release date or a mobile launch date. Check the release date and availability label together before making plans to play. If you're preparing a PC, compare your hardware with Steam's minimum requirements before setting aside time for launch. The table and steps below explain which release the date applies to, what to check for other platforms, and how to get your PC ready.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "steam-lists-december-4-2026-for-windows-pc",
+        "heading": "Steam Lists December 4, 2026 for Windows PC",
+        "intro": "If you’re opening Steam to see whether you can play Dirt Town today, start with the availability label. Coming Soon means the listed release isn’t playable through that store page yet. The date tells you which day to pencil in; it doesn’t tell you that access has opened.",
+        "paragraphs": [
+          "If you’re setting aside time to play with friends, use December 4 as a tentative date. On the day, reopen the Dirt Town store page and look for an option to get the game before you start the session. If the page still says Coming Soon, don’t assume the game has unlocked just because it’s December 4. Steam’s listed date gives a day, not an exact unlock time."
+        ],
+        "table": {
+          "caption": "Dirt Town Game Release Date at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Steam Lists December 4, 2026 for Windows PC",
+              "If you’re opening Steam to see whether you can play Dirt Town today, start with the availability label."
+            ],
+            [
+              "December 4 Is for Early Access, Not the Full Release",
+              "The December 4 date is useful if you want to play Dirt Town during Early Access."
+            ],
+            [
+              "The Steam Date Does Not Apply to Mobile or Console",
+              "The Steam listing gives no launch date for Android, iOS, Xbox, or PlayStation."
+            ],
+            [
+              "Check Your PC Before the Steam Launch",
+              "Start with three of Dirt Town's listed minimums: a 6-core processor, 16 GB of RAM, and DirectX 12 support."
+            ]
+          ]
+        },
+        "bullets": [
+          "The scheduled release date is December 4, 2026.",
+          "The listed platform is Windows PC.",
+          "The storefront is Steam.",
+          "The store page marks the release as Coming Soon."
+        ]
+      },
+      {
+        "id": "december-4-is-for-early-access-not-the-full-release",
+        "heading": "December 4 Is for Early Access, Not the Full Release",
+        "intro": "The December 4 date is useful if you want to play Dirt Town during Early Access. If you’d rather wait for the full version, leave that date off your calendar: the Steam listing doesn’t give a separate full-release date.",
+        "paragraphs": [
+          "For the full launch, look for a separate announcement from Skyturns that explicitly gives a date for the full release or version 1.0. A post can say Dirt Town is “launching” and still be referring to Early Access, so read what the date is attached to before making plans."
+        ]
+      },
+      {
+        "id": "the-steam-date-does-not-apply-to-mobile-or-console",
+        "heading": "The Steam Date Does Not Apply to Mobile or Console",
+        "intro": "The Steam listing gives no launch date for Android, iOS, Xbox, or PlayStation. If you see a date for another platform, look for an official announcement from Skyturns or an official store listing that names Dirt Town, specifies the platform, and gives a release date for that edition. A post that names your platform but says only “coming soon” is not enough to plan around.",
+        "paragraphs": [
+          "Steam’s partial controller support refers to using a gamepad with the PC version. It does not indicate that an Xbox or PlayStation edition is on the way."
+        ],
+        "bullets": [
+          "On Android, look for an official listing on Google Play before installing anything advertised as Dirt Town. The Android guide covers what to check before downloading.",
+          "On iPhone or iPad, look for an official App Store listing that names your device as supported. An Android listing would not establish iOS availability.",
+          "On Xbox or PlayStation, check that the announcement names your specific console model or generation before making launch plans. The console guide covers where to look for platform news."
+        ]
+      },
+      {
+        "id": "check-your-pc-before-the-steam-launch",
+        "heading": "Check Your PC Before the Steam Launch",
+        "intro": "Start with three of Dirt Town's listed minimums: a 6-core processor, 16 GB of RAM, and DirectX 12 support. Use the checks below on the PC you plan to play on. They help you spot a shortfall before you compare the rest of your setup with Steam's full requirements.",
+        "paragraphs": [
+          "Meeting these checks doesn't tell you whether Dirt Town is available to play. Check the Steam store page for that separately. Before spending money on an upgrade, compare your exact processor and graphics card models with the full minimum requirements."
+        ],
+        "bullets": [
+          "Open Task Manager, select Performance, and choose CPU. Compare the Cores count with the six-core minimum. Use Cores rather than Logical processors, which can show a higher number.",
+          "On the same Performance tab, select Memory and check the installed total against 16 GB. Don't use the Available figure for this comparison: it changes depending on which apps are running.",
+          "Search Windows for dxdiag and open the DirectX Diagnostic Tool. Check the DirectX version on the System tab, then find your graphics card model on the Display tab. Seeing DirectX 12 on the System tab alone doesn't establish that your graphics card meets the game's minimum."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "When is the Dirt Town game release date?",
+        "answer": "December 4, 2026 is the date shown for the Windows PC edition on Steam. Treat it as the planned day to check back: while the store page still says Coming Soon, the calendar date tells you when the game is scheduled, not that you can play it now."
+      },
+      {
+        "question": "Is December 4, 2026 the Early Access date or the full release date?",
+        "answer": "It applies to the Steam Early Access edition. If you're waiting for the full version, look for an announcement that explicitly gives a full-release date or names a version 1.0 launch. The Early Access date does not tell you when that later milestone will happen."
+      },
+      {
+        "question": "Has a Dirt Town mobile release date been confirmed?",
+        "answer": "The Steam listing gives a date for Windows PC, not for Android or iOS. If you see December 4 attached to a mobile download, don't assume it shares the PC schedule. Look for a separate announcement that names your phone's platform and gives its own date."
+      }
+    ],
+    "relatedSlugs": [
+      "android",
+      "ps5",
+      "xbox"
+    ],
+    "lastReviewed": "2026-11-30",
+    "parentSlug": "",
+    "screenshots": []
+  },
+  {
+    "enabled": true,
+    "slug": "ps4",
+    "pageType": "guide",
+    "navLabel": "Ps4",
+    "title": "Dirt Town Ps4 Explained (2026) – Mechanics & Best Tips",
+    "description": "Ps4 in Dirt Town on PC and Steam: how it works, step-by-step tips and what experienced players do differently. Includes updated tables and progression tips.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Dirt Town Ps4 Explained: Mechanics, Tips & Mistakes",
+      "lead": "There’s no Dirt Town PS4 release listed. Skyturns lists the game for Windows PC on Steam, with Early Access dated December 4, 2026; that date is for PC, not PlayStation 4. Steam also lists partial controller support, which describes an input option on PC rather than a console edition. If you only play on PS4, look for a release announcement that names PlayStation 4 specifically. The table below separates the listed PC release from PS4 availability, and the steps show what to check if you see a PlayStation release claim.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "dirt-town-has-no-listed-ps4-release",
+        "heading": "Dirt Town Has No Listed PS4 Release",
+        "intro": "If PS4 is your only system, the Steam edition is not a way to play Dirt Town on your console. A native PS4 edition would be a separate release built to run on PlayStation 4.",
+        "paragraphs": [
+          "The absence of a PS4 listing does not mean a port was canceled, and it does not rule out a future release. For other systems, see the Dirt Town console guide."
+        ],
+        "table": {
+          "caption": "Dirt Town Ps4 at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Dirt Town Has No Listed PS4 Release",
+              "If PS4 is your only system, the Steam edition is not a way to play Dirt Town on your console."
+            ],
+            [
+              "The December 4 Steam Date Is for Windows PC",
+              "Steam shows December 4, 2026 as the scheduled start of Dirt Town’s Windows PC Early Access."
+            ],
+            [
+              "Steam Controller Support Does Not Mean PS4 Compatibility",
+              "A PlayStation controller and a PlayStation console answer two different compatibility questions."
+            ],
+            [
+              "How to Check Whether a PlayStation Listing Includes PS4",
+              "If you see a post claiming Dirt Town is coming to PlayStation, open the original announcement and read the platform list."
+            ]
+          ]
+        },
+        "bullets": [
+          "There is no official listing for a native PS4 edition.",
+          "No PS4 release date has been announced.",
+          "The edition listed on Steam is for Windows PC."
+        ]
+      },
+      {
+        "id": "the-december-4-steam-date-is-for-windows-pc",
+        "heading": "The December 4 Steam Date Is for Windows PC",
+        "intro": "Steam shows December 4, 2026 as the scheduled start of Dirt Town’s Windows PC Early Access. Read the date alongside the Coming Soon label: the date tells you when Early Access is planned to begin, while Coming Soon means the listed build isn’t available to download yet.",
+        "paragraphs": [
+          "If you’re checking on or after December 4, open the Steam store page again rather than relying on an older screenshot or a calendar reminder. A date can pass without a game becoming available. If the page still says Coming Soon, don’t assume the build has unlocked. Early Access is also a release stage, not a date for the finished game.",
+          "If you have a Windows PC and want to play when Early Access opens, use the Dirt Town PC requirements guide to compare your processor, memory, and graphics card with the listed minimums. It’s worth checking the individual components rather than assuming that running Windows is enough."
+        ]
+      },
+      {
+        "id": "steam-controller-support-does-not-mean-ps4-compatibility",
+        "heading": "Steam Controller Support Does Not Mean PS4 Compatibility",
+        "intro": "A PlayStation controller and a PlayStation console answer two different compatibility questions. The controller is what you hold; the platform is what runs the game. Even if a DualShock 4 responds when connected to a Windows PC, the PC is still running the Steam edition of Dirt Town. That test tells you about the controller, not whether the game can run on a PS4.",
+        "paragraphs": [
+          "Steam's Partial Controller Support label doesn't confirm that the DualShock 4 is supported or that every action has a gamepad binding. A controller responding in one screen is not enough to tell you whether you can play without a keyboard and mouse. Before buying a controller specifically for Dirt Town, check whether your exact model is supported instead of relying on the general gamepad label.",
+          "When you can try the PC build, the Dirt Town controls guide is the place to start for input setup."
+        ],
+        "bullets": [
+          "Check the current in-game bindings, then test the controller both in the menus and during play.",
+          "Keep a keyboard and mouse within reach while you check which actions you can perform with the gamepad alone.",
+          "Recheck the bindings after an Early Access update if a button no longer does what you expect."
+        ]
+      },
+      {
+        "id": "how-to-check-whether-a-playstation-listing-includes-ps4",
+        "heading": "How to Check Whether a PlayStation Listing Includes PS4",
+        "intro": "If you see a post claiming Dirt Town is coming to PlayStation, open the original announcement and read the platform list. For PS4 owners, the key detail is whether it names your console, not whether the headline or artwork uses the PlayStation brand.",
+        "paragraphs": [
+          "For example, imagine a future post that says only \"Coming to PlayStation.\" That wording doesn't tell you which console generation is included. If the full announcement names only PS5, don't assume a PS4 edition is part of the same release. If it explicitly names PS4, check the release status next: an announced edition is not necessarily one you can download today."
+        ],
+        "bullets": [
+          "Check who made the announcement. If you found the claim in a fan post, video caption, or screenshot, look for the original message from Skyturns or an official PlayStation announcement before treating it as confirmed.",
+          "Look for \"PS4\" or \"PlayStation 4\" in the platform details. If a store page shows more than one edition, check the label on the edition you intend to get rather than relying on the game title alone.",
+          "Check whether the PS4 edition is available now. A release date, wishlist button, or preorder option doesn't mean you can install the game today. Before paying, open the PlayStation Store on your PS4 and check whether the matching edition is available to buy or download in your region."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Is Dirt Town on PS4?",
+        "answer": "PlayStation 4 is not listed as a platform for Dirt Town. If a PS4 is the only system you use, wait for Skyturns to name that console before making plans to play. The Windows release gives PC players a separate option, not a way to install the game on PS4."
+      },
+      {
+        "question": "Does the Steam Early Access date apply to PlayStation?",
+        "answer": "The December 4, 2026 date appears on the Windows PC listing. It tells you when that edition is scheduled to enter Early Access, not when another platform will get the game. A future PlayStation announcement would need its own platform details and release timing."
+      },
+      {
+        "question": "Do I need a controller if I plan to play on PC instead?",
+        "answer": "A gamepad is optional for the Windows edition. You do not need to buy one just to meet the listed requirements. If you prefer a controller, check the input settings when you play rather than assuming Steam’s partial support label covers every action you want to perform."
+      }
+    ],
+    "relatedSlugs": [
+      "ps5",
+      "xbox",
+      "book"
+    ],
+    "lastReviewed": "2026-11-30",
+    "parentSlug": "",
+    "screenshots": []
+  },
+  {
+    "enabled": true,
+    "slug": "playstation",
+    "pageType": "guide",
+    "navLabel": "Playstation",
+    "title": "Dirt Town Playstation (2026) – Tips & Strategy – Steam Guide",
+    "description": "Get more out of playstation in Dirt Town on PC and Steam: the mechanics that matter, a simple strategy to follow and the traps to avoid. Updated for Steam.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Dirt Town Playstation: Strategy, Key Mechanics & What to Avoid",
+      "lead": "Dirt Town PlayStation availability is currently limited by the game’s listed PC release. Dirt Town is not available on PS5, and the announced version is coming to Steam for Windows PC as an Early Access title on December 4, 2026. Steam lists partial controller support for the PC version, but that does not make the game playable on a PlayStation console. Before planning around a console release, check the official Steam listing and announcements for a platform-specific update. The sections below cover the current platform status, PC requirements, controller distinction, announcement checks, and the gameplay available on the listed version.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "dirt-town-is-not-available-on-playstation",
+        "heading": "Dirt Town Is Not Available on PlayStation",
+        "intro": "There’s no PS5 edition of Dirt Town to download. The announced Early Access release is for Windows PCs through Steam. That release schedule applies to the PC edition, not to a later PlayStation version.",
+        "paragraphs": [
+          "If a PS5 is your only gaming system, there’s no Dirt Town release date to plan around for that console. If you also have a Windows PC, the Steam edition is the one to check for compatibility. See the Dirt Town PS5 availability guide for the console-specific breakdown."
+        ],
+        "table": {
+          "caption": "Dirt Town Playstation at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Dirt Town Is Not Available on PlayStation",
+              "There’s no PS5 edition of Dirt Town to download."
+            ],
+            [
+              "What You Need to Play Dirt Town on PC",
+              "To see whether your PC meets Dirt Town’s listed minimum requirements, start in Windows Settings under System > About."
+            ],
+            [
+              "Partial Controller Support Does Not Mean PlayStation Support",
+              "Steam’s “Partial Controller Support” label tells you how you can control Dirt Town on Windows, not what hardware can run the game."
+            ],
+            [
+              "How to Check for a Future PlayStation Announcement",
+              "Start with the news posted for Dirt Town on Steam or an announcement from the developer."
+            ],
+            [
+              "What You Can Do in Dirt Town on the Listed Version",
+              "Roadbuilding in Dirt Town involves more than laying gravel."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "what-you-need-to-play-dirt-town-on-pc",
+        "heading": "What You Need to Play Dirt Town on PC",
+        "intro": "To see whether your PC meets Dirt Town’s listed minimum requirements, start in Windows Settings under System > About. Check that your copy of Windows is 64-bit, then note the Windows version, processor model, and installed RAM. Look up the exact processor model to confirm its core count, clock speed, and AVX2 support. A six-core CPU alone does not meet the full processor requirement.",
+        "paragraphs": [
+          "Run dxdiag in Windows and open the Display tab to identify your graphics card. The DirectX version shown on the System tab does not tell you whether the card supports Shader Model 6.2, so check that separately in the GPU’s specifications. For a component-by-component checklist, see the Dirt Town PC Requirements Guide."
+        ],
+        "bullets": [
+          "Use 64-bit Windows 10, version 1809 or later, as the listed operating system baseline.",
+          "Check for a 64-bit processor with at least six cores, a clock speed of 3.5 GHz or higher, and AVX2 support.",
+          "Make sure the PC has at least 16 GB of RAM and 500 MB of free storage.",
+          "Check for DirectX 12 and a GPU that supports Shader Model 6.2. Steam lists the NVIDIA RTX 3060, AMD RX 6600, or newer."
+        ]
+      },
+      {
+        "id": "partial-controller-support-does-not-mean-playstation-support",
+        "heading": "Partial Controller Support Does Not Mean PlayStation Support",
+        "intro": "Steam’s “Partial Controller Support” label tells you how you can control Dirt Town on Windows, not what hardware can run the game. A gamepad is optional, so a compatible PC is the first requirement whether you prefer a controller or a keyboard and mouse.",
+        "paragraphs": [
+          "If you plan to use a gamepad on PC, try one you already own before buying another. The Steam label alone doesn’t tell you whether your exact controller model will work or whether you can use it for every menu and action. Check the in-game bindings when you start playing, and keep a keyboard and mouse handy for anything you can’t do with the pad.",
+          "If you only own a PlayStation or Xbox console, don’t use the controller label as a reason to buy the Steam version. Owning a console controller and having a device that can run the game are two different things. Wait for a release announcement that names the console you own."
+        ]
+      },
+      {
+        "id": "how-to-check-for-a-future-playstation-announcement",
+        "heading": "How to Check for a Future PlayStation Announcement",
+        "intro": "Start with the news posted for Dirt Town on Steam or an announcement from the developer. The current Steam listing covers the PC edition and does not announce a PlayStation release. When a headline or community post claims a console port is coming, open the original announcement and read the platform details in the post itself.",
+        "paragraphs": [
+          "An announcement that names PlayStation can establish a release plan without telling you which consoles are supported or when you can play. Check those details separately before making plans around the port."
+        ],
+        "bullets": [
+          "Look for your console model by name. A PS5 announcement would not confirm a PS4 version, and a post that only says 'console' does not confirm either one.",
+          "Make sure any release date is attached to the PlayStation edition. A date in a Steam Early Access announcement is not a PlayStation release date.",
+          "If a PlayStation Store page appears, check whether the game is available now or only listed as upcoming. A store page alone does not mean you can download and play it."
+        ]
+      },
+      {
+        "id": "what-you-can-do-in-dirt-town-on-the-listed-version",
+        "heading": "What You Can Do in Dirt Town on the Listed Version",
+        "intro": "Roadbuilding in Dirt Town involves more than laying gravel. Depending on the route you pick, you can use heavy machinery to clear trees, shift rocks out of the way, and dig ditches. If you would rather build something to ride on than a road, you can shape a track for the dirt bike.",
+        "paragraphs": [
+          "For a more directed session, take on a mission. You can also dig a pit to gather resources or spend your earnings on more machines. For more on choosing a project, see the main Dirt Town guide.",
+          "The PC version lists both single-player and online co-op for up to four players total. Count yourself when planning a group session: one player can play solo, or up to three friends can join you online."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How does playstation work in Dirt Town?",
+        "answer": "PlayStation is not currently a supported Dirt Town platform. The available release is listed for Steam on Windows PC, while the game is not available on PS5. Steam’s partial controller support applies to using a gamepad with the PC version and does not indicate that the game runs on a PlayStation console."
+      },
+      {
+        "question": "Is playstation worth it in Dirt Town?",
+        "answer": "There is no PlayStation version to use at present, so the decision depends on whether you have access to a compatible Windows PC. The listed PC release requires Windows 10 64-bit and specific minimum hardware. Players who only use PlayStation should wait for an announcement that names the platform directly."
+      },
+      {
+        "question": "What is the best playstation strategy in Dirt Town?",
+        "answer": "The practical strategy is to confirm the platform before buying accessories or searching for a console download. Check the official Steam listing for the Windows release, compare the PC with the listed requirements, and treat controller support as a PC input option. A PlayStation release would need its own named announcement."
+      }
+    ],
+    "relatedSlugs": [
+      "ps5",
+      "xbox",
+      "book"
+    ],
+    "lastReviewed": "2026-11-30",
+    "parentSlug": "",
+    "screenshots": []
+  },
+  {
+    "enabled": true,
+    "slug": "requirement",
+    "pageType": "guide",
+    "navLabel": "Requirement",
+    "title": "Dirt Town PC Requirements Guide (2026) – How It Works & Tips",
+    "description": "Dirt Town PC Requirements explained on PC and Steam: how it works, what it affects, the best way to use it and mistakes to avoid. Includes full tables and tips.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Dirt Town PC Requirements Guide: How It Works & Best Tips",
+      "lead": "Dirt Town PC requirements currently list a 64-bit Windows 10 system, a 6-core CPU with AVX2, 16 GB of RAM, a DirectX 12 graphics card, and 500 MB of available storage. The Steam listing gives minimum specifications for the upcoming Early Access release, not a separate recommended-spec tier. Check your processor, memory, graphics support, operating system, and free space against the table before installing. The sections below explain each listed requirement, how to compare it with a PC, and which details to recheck on Steam as release information changes.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "dirt-town-pc-requirements-at-a-glance",
+        "heading": "Dirt Town PC Requirements at a Glance",
+        "intro": "Two details are easy to miss in the Dirt Town PC requirements: Steam lists a specific Windows 10 version as the starting point, and the graphics requirement names a shader model as well as a DirectX version. The checklist below gives the full minimum specifications.",
+        "paragraphs": [
+          "Steam puts the gamepad and online connection notes outside the system specifications. A gamepad is optional, while an internet connection is required for online play. The minimum specs do not promise a particular frame rate or graphics preset."
+        ],
+        "table": {
+          "caption": "Dirt Town PC Requirements at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Dirt Town PC Requirements at a Glance",
+              "Two details are easy to miss in the Dirt Town PC requirements: Steam lists a specific Windows 10 version as the starting point, and the graphics…"
+            ],
+            [
+              "How to Compare Your PC With the Minimums",
+              "Check each hardware category against the Steam minimums separately."
+            ],
+            [
+              "What the Listing Says About Input and Online Play",
+              "The Steam listing says a gamepad is optional, so a controller is an input choice rather than a required part of the PC setup."
+            ],
+            [
+              "Recheck the Steam Listing Before Installing",
+              "As Dirt Town approaches Early Access, open its Steam store page and check the release status first."
+            ]
+          ]
+        },
+        "bullets": [
+          "Operating system: The listing specifies 64-bit Windows 10, version 1809 or later.",
+          "Processor: The minimum calls for a 64-bit CPU with six cores, AVX2 support, and a clock speed of 3.5 GHz or faster. AVX2 is a separate requirement from core count and clock speed.",
+          "Memory: The game lists 16 GB of system RAM. This figure is for system memory, not graphics card memory.",
+          "Graphics: The GPU must support DirectX 12 and Shader Model 6.2. Steam names the NVIDIA RTX 3060 and AMD RX 6600 as minimum GPU options and also lists newer cards.",
+          "DirectX: The separate DirectX entry specifies version 12. The graphics card must still meet the shader model requirement above.",
+          "Storage: The minimum is 500 MB of available space. This is the free space needed on the drive, not its total capacity."
+        ]
+      },
+      {
+        "id": "how-to-compare-your-pc-with-the-minimums",
+        "heading": "How to Compare Your PC With the Minimums",
+        "intro": "Check each hardware category against the Steam minimums separately. In Windows, find your processor model and confirm that it has six cores, supports AVX2, and meets the listed 3.5 GHz speed. Compare your installed memory with the 16 GB requirement, then check the graphics card model and confirm DirectX 12 and Shader Model 6.2 support. Also verify that your system runs 64-bit Windows 10 version 1809 or later and has at least 500 MB of free storage.",
+        "paragraphs": [
+          "The graphics listing names an NVIDIA RTX 3060 or AMD RX 6600, or newer, alongside the DirectX and Shader Model requirements. Use the card model and those feature requirements together when checking compatibility. A match in one category does not confirm that the others meet the minimums.",
+          "Treat every listed specification as a minimum baseline for the upcoming Early Access build. The listing does not provide a separate recommended tier or comparative benchmark results, so it cannot establish expected frame rates or performance at particular settings. If a component falls short, or its AVX2, DirectX, or Shader Model support is unclear, check the exact model’s specifications before installing. Steam notes that performance is still being optimized for Early Access, so revisit the listing as release information changes."
+        ]
+      },
+      {
+        "id": "what-the-listing-says-about-input-and-online-play",
+        "heading": "What the Listing Says About Input and Online Play",
+        "intro": "The Steam listing says a gamepad is optional, so a controller is an input choice rather than a required part of the PC setup. It lists partial controller support, which means support may vary by game function. Check the in-game controls to see which actions are available with your chosen input.",
+        "paragraphs": [
+          "Online play requires an internet connection. If you plan to play with others, make sure the PC can connect before starting an online session. These are play conditions listed separately from the processor, memory, graphics, operating system, and storage requirements."
+        ]
+      },
+      {
+        "id": "recheck-the-steam-listing-before-installing",
+        "heading": "Recheck the Steam Listing Before Installing",
+        "intro": "As Dirt Town approaches Early Access, open its Steam store page and check the release status first. If the page still says Coming Soon, the listed date is for planning, not a sign that you can install the game now.",
+        "paragraphs": [
+          "Before installing, scroll to System Requirements and compare the current entries with the ones you used to check your PC. If a requirement has changed, revisit that part of your setup first. For example, if the available-space figure has increased, check the drive you intend to install on rather than relying on the free space you had when you first looked.",
+          "Steam notes that Early Access performance is still being optimized. Use the minimum specs to check whether your PC meets the listed requirements, not to predict a frame rate or choose graphics settings. If Steam adds a Recommended section, read it separately rather than treating the Minimum column as an upgrade target.",
+          "Once you've checked compatibility, see the Dirt Town builds guide for broader PC setup and help planning your first projects."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What operating system does Dirt Town require?",
+        "answer": "The listed minimum is Windows 10 64-bit, version 1809 or later. The same listing also requires a 64-bit processor and operating system, so check both the Windows edition and system type on the PC you plan to use."
+      },
+      {
+        "question": "How much RAM and storage does Dirt Town list?",
+        "answer": "The minimum specification lists 16 GB of RAM and 500 MB of available storage. These are separate checks: confirm installed memory against the RAM requirement, then make sure the drive used for installation has the stated free space."
+      },
+      {
+        "question": "Does Dirt Town require a gamepad or an internet connection?",
+        "answer": "A gamepad is optional according to the listing. An internet connection is needed for online play, while the listed features also include single-player. The listing does not state that a gamepad is required to meet the PC hardware minimums."
+      }
+    ],
+    "relatedSlugs": [
+      "builds",
+      "ps5",
+      "xbox"
+    ],
+    "lastReviewed": "2026-11-30",
+    "parentSlug": "",
+    "screenshots": []
+  },
+  {
+    "enabled": true,
+    "slug": "enter-vehicle",
+    "pageType": "guide",
+    "navLabel": "Enter Vehicle",
+    "title": "How To Enter A Vehicle In Dirt Town (2026) – Complete Guide",
+    "description": "How To Enter A Vehicle In Dirt Town on PC and Steam: the quickest method step by step, what you need first, faster alternatives and fixes if it does not work.",
+    "navVisible": true,
+    "hero": {
+      "heading": "How To Enter A Vehicle In Dirt Town: Step-by-Step Guide",
+      "lead": "The Dirt Town information provided does not confirm a key or interaction for entering a vehicle, so there is no verified quickest method to give yet. The game is described as a vehicle and heavy-machinery sandbox, but the available details do not explain how players get into a vehicle or what must be unlocked first. Before trying an approach, check the current in-game prompts and controls, which may change between Early Access builds. The steps and checks below show how to verify the control in your build and what to check if an interaction does not respond.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "check-the-current-vehicle-entry-control",
+        "heading": "Check the Current Vehicle Entry Control",
+        "intro": "Dirt Town’s keyboard, mouse, and partial controller bindings can change between Early Access builds. Check the in-game settings before testing vehicle entry so you use the control currently shown for your setup instead of relying on a key or button from an older guide.",
+        "paragraphs": [
+          "Open the game’s input settings and review the displayed bindings. The available information does not identify a specific vehicle-entry command or confirm a dedicated menu path, so use the controls shown in your current build and avoid assuming that a particular key, button, prompt, or proximity rule applies."
+        ],
+        "table": {
+          "caption": "How To Enter A Vehicle In Dirt Town at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Check the Current Vehicle Entry Control",
+              "Dirt Town’s keyboard, mouse, and partial controller bindings can change between Early Access builds."
+            ],
+            [
+              "What to Have Ready Before Testing a Vehicle",
+              "Before testing vehicle entry in Dirt Town, choose the input device you plan to use and check its current bindings in the game."
+            ],
+            [
+              "Try the Control and Confirm the Result",
+              "If the in-game settings show a vehicle-entry action, note its assigned input and return to gameplay to test it."
+            ],
+            [
+              "Input Options and Faster Ways to Check Them",
+              "Dirt Town supports keyboard and mouse, and its Steam listing marks controller support as partial."
+            ],
+            [
+              "Troubleshoot an Unresponsive Vehicle Interaction",
+              "If nothing happens, compare the key or button you pressed with the binding shown in your current settings."
+            ]
+          ]
+        },
+        "bullets": [
+          "Check the keyboard and mouse bindings if you are playing with those inputs.",
+          "If you use a gamepad, review its listed bindings; Dirt Town has partial controller support, so available inputs may differ.",
+          "Use the current in-game binding as the basis for your vehicle-entry test, then recheck settings if the action does not respond."
+        ]
+      },
+      {
+        "id": "what-to-have-ready-before-testing-a-vehicle",
+        "heading": "What to Have Ready Before Testing a Vehicle",
+        "intro": "Before testing vehicle entry in Dirt Town, choose the input device you plan to use and check its current bindings in the game. Steam lists partial controller support and describes a gamepad as optional, so a controller is an option rather than a requirement. Support may vary by action; check the displayed controls for your chosen setup before trying to enter a vehicle.",
+        "paragraphs": [
+          "No confirmed vehicle-entry unlock requirement is available. The game’s description mentions earning money and buying more machines, but it does not establish that vehicle entry requires a mission, purchase, or progression milestone. Start with a vehicle you can access in your current build, then use the entry control shown in settings when you follow the next steps."
+        ],
+        "bullets": [
+          "Have your chosen input device connected before checking its bindings.",
+          "Treat a gamepad as optional; confirm the relevant action appears in the current control settings.",
+          "Do not assume that buying a machine or completing a mission unlocks vehicle entry."
+        ]
+      },
+      {
+        "id": "try-the-control-and-confirm-the-result",
+        "heading": "Try the Control and Confirm the Result",
+        "intro": "If the in-game settings show a vehicle-entry action, note its assigned input and return to gameplay to test it. Follow any instructions displayed with that action, including a hold requirement only if the game explicitly shows one. Keep the binding visible in a screenshot or a short note if you need to refer to it during the test.",
+        "paragraphs": [
+          "Use the displayed input, then observe the response before trying another action. Look for an explicit indication that you are controlling the vehicle, such as an on-screen control description if one appears. The exact entry animation, camera behavior, and confirmation message are unknown.",
+          "Dirt Town includes machinery operations such as pushing dirt, felling trees, and hauling gravel. After an apparent successful entry, check the displayed machinery controls before attempting a task. A response to an individual machinery command can help you establish which action you have activated.",
+          "If the entry attempt produces no clear response, return to the binding you noted and compare it with the action listed in settings. If you cannot identify a vehicle-entry action there, pause the test until you find an in-game instruction for it."
+        ],
+        "bullets": [
+          "Test the displayed entry input once and observe what changes.",
+          "Record any message the game displays so you can follow its instructions accurately."
+        ]
+      },
+      {
+        "id": "input-options-and-faster-ways-to-check-them",
+        "heading": "Input Options and Faster Ways to Check Them",
+        "intro": "Dirt Town supports keyboard and mouse, and its Steam listing marks controller support as partial. A gamepad is optional, so you can check the current bindings with the input device you plan to use instead of assuming every action has a controller equivalent. Bindings may change between Early Access builds, making the in-game settings the quickest place to confirm what your current setup recognizes.",
+        "paragraphs": [
+          "Open the controls or input settings and review the listed bindings before testing vehicle entry. If you use a gamepad, check whether the relevant action has a displayed controller binding. If the screen does not show one, switch to the keyboard-and-mouse binding that is listed and test that input. The available details do not confirm a specific vehicle-entry key or whether the action works with every controller.",
+          "For broader input setup help, use the Dirt Town controls guide, which covers adjusting input settings alongside grading and machine controls. Recheck the in-game binding after an update or when changing devices, since the displayed control in your current build is the practical reference."
+        ]
+      },
+      {
+        "id": "troubleshoot-an-unresponsive-vehicle-interaction",
+        "heading": "Troubleshoot an Unresponsive Vehicle Interaction",
+        "intro": "If nothing happens, compare the key or button you pressed with the binding shown in your current settings. If you recently changed your controls, check what the game shows now rather than relying on the old assignment. If there’s no vehicle-entry binding listed, don’t assume an unrelated action doubles as the entry control.",
+        "paragraphs": [
+          "If the problem occurs on a gamepad, check whether the settings show a binding for that action on the controller. Dirt Town lists partial controller support, so a keyboard binding doesn’t establish that the same action has a gamepad equivalent. If you see a keyboard binding, try it on the same vehicle without changing anything else. A response on the keyboard gives you a working input for that attempt, but it doesn’t tell you why the controller didn’t respond."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What is the fastest way to enter a vehicle in Dirt Town?",
+        "answer": "The available game information does not establish a vehicle-entry key or interaction. Check the current in-game input settings, then test the binding shown there. Dirt Town's controls can change between Early Access builds, so an older key guide may not match your current setup."
+      },
+      {
+        "question": "Do you need to unlock a vehicle before entering it?",
+        "answer": "No entry requirement or unlock condition is established in the available game details. Check any prompts or requirements shown in your current build before assuming that a vehicle needs to be unlocked, purchased, or approached in a particular way."
+      },
+      {
+        "question": "Why might the vehicle control not work?",
+        "answer": "A binding may differ from what an older guide shows, because the controls can change between Early Access builds. Review the current in-game settings and make sure you are testing with the input method selected for your setup. The game lists partial controller support."
+      }
+    ],
+    "relatedSlugs": [
+      "controls",
+      "secrets",
+      "ps5"
+    ],
+    "lastReviewed": "2026-11-30",
     "parentSlug": "",
     "screenshots": []
   }
