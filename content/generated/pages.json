@@ -129,7 +129,10 @@
       "ps4",
       "playstation",
       "requirement",
-      "enter-vehicle"
+      "enter-vehicle",
+      "co-op",
+      "updates",
+      "release"
     ],
     "lastReviewed": "2026-11-16"
   },
@@ -282,7 +285,10 @@
       "release-date",
       "ps4",
       "playstation",
-      "requirement"
+      "requirement",
+      "co-op",
+      "updates",
+      "release"
     ],
     "lastReviewed": "2026-11-16"
   },
@@ -863,7 +869,8 @@
     "relatedSlugs": [
       "builds",
       "ps5",
-      "xbox"
+      "xbox",
+      "co-op"
     ],
     "lastReviewed": "2026-11-25",
     "parentSlug": "",
@@ -1289,7 +1296,9 @@
     "relatedSlugs": [
       "android",
       "ps5",
-      "xbox"
+      "xbox",
+      "updates",
+      "release"
     ],
     "lastReviewed": "2026-11-30",
     "parentSlug": "",
@@ -1754,6 +1763,334 @@
       "ps5"
     ],
     "lastReviewed": "2026-11-30",
+    "parentSlug": "",
+    "screenshots": []
+  },
+  {
+    "enabled": true,
+    "slug": "co-op",
+    "pageType": "guide",
+    "navLabel": "Co-op",
+    "title": "Dirt Town Multiplayer Mod Guide (2026) – How It Works & Tips",
+    "description": "Dirt Town Multiplayer Mod explained on PC and Steam: how it works, what it affects, the best way to use it and mistakes to avoid. Includes full tables and tips.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Dirt Town Multiplayer Mod Guide: How It Works & Best Tips",
+      "lead": "If you’re looking for a Dirt Town multiplayer mod, you don’t need one to play with friends: Steam lists built-in online co-op for up to four players. Online play requires an internet connection. For a first group project, agree on one stretch of road and decide who will clear the route and who will haul gravel. Before committing to a long mission, try a short one and have each player check what changed in their own game. The table and steps below cover the player limit, how to split the work, and what to check before counting on shared progress.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "dirt-town-has-built-in-online-co-op-for-up-to-four-players",
+        "heading": "Dirt Town Has Built-In Online Co-op for Up to Four Players",
+        "intro": "Dirt Town includes online co-op, so you do not need a separate multiplayer mod just to play with friends. The listed limit is four players in one group, and online play requires an internet connection. If more than four people want to play, the listed mode does not accommodate everyone in the same session.",
+        "paragraphs": [
+          "Before you start, count the players, make sure each person can get online, and check the multiplayer options in your copy of the game. The Steam feature list confirms online co-op but does not describe menu labels, invitations, or hosting rules, so follow the options shown in-game rather than relying on assumed steps."
+        ],
+        "table": {
+          "caption": "Dirt Town Multiplayer Mod at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Dirt Town Has Built-In Online Co-op for Up to Four Players",
+              "Dirt Town includes online co-op, so you do not need a separate multiplayer mod just to play with friends."
+            ],
+            [
+              "Split Road Work by Task, Not Just by Headcount",
+              "Tree clearing, rock removal, and gravel hauling give your group distinct jobs to coordinate."
+            ],
+            [
+              "Check Mission Credit Before Planning Group Purchases",
+              "Dirt Town describes missions and resource gathering as ways to earn money for additional machines, but the available game information does not…"
+            ],
+            [
+              "Use Built-In Co-op Before Trying a Third-Party Download",
+              "If your only goal is to play Dirt Town with friends, use the game's own online mode and skip the download."
+            ]
+          ]
+        },
+        "bullets": [
+          "Mode: online co-op.",
+          "Player limit: up to four players.",
+          "Connection: an internet connection is required.",
+          "Pre-session check: confirm the group is within the limit, check that everyone can connect, and locate the multiplayer options in-game."
+        ]
+      },
+      {
+        "id": "split-road-work-by-task-not-just-by-headcount",
+        "heading": "Split Road Work by Task, Not Just by Headcount",
+        "intro": "Tree clearing, rock removal, and gravel hauling give your group distinct jobs to coordinate. Before moving equipment, choose a visible start and end for the work area, then agree on which obstructions each person will handle. Keep assignments specific enough that everyone can describe where their task ends and the next player's work begins.",
+        "paragraphs": [
+          "For two players, try a simple handoff on a short road segment. The first player handles trees and rocks along the agreed route. The second prepares to bring gravel and asks where it should go before approaching. Once the clearing player calls the segment ready, the hauling player moves in. Use this as a session plan you can adjust to the terrain and the work you encounter.",
+          "With a third or fourth player, assign another obstruction or a separate segment. Someone could handle a rock farther along the planned route while the original pair finishes the first area. Give that player a clear boundary so their assignment stays separate from the active gravel delivery. If the available work area feels crowded, pause and redistribute tasks before sending another machine into it.",
+          "These suggested assignments are flexible. Swap responsibilities when someone wants a different job, and agree on a fresh handoff whenever your plan changes. For equipment choices, consult the Dirt Town builds guide."
+        ],
+        "bullets": [
+          "Name the obstruction or segment when assigning work. Saying which tree, rock, or section needs attention makes the handoff easier to follow.",
+          "Confirm the destination before each gravel delivery. Ask the player preparing the area to identify where they want the next load.",
+          "Reassess assignments when a task ends. Let the group choose the next job before several players converge on the same unfinished spot."
+        ]
+      },
+      {
+        "id": "check-mission-credit-before-planning-group-purchases",
+        "heading": "Check Mission Credit Before Planning Group Purchases",
+        "intro": "Dirt Town describes missions and resource gathering as ways to earn money for additional machines, but the available game information does not explain how online mission credit, balances, or saved progress are handled for each player. Check those details in your own game before the group plans purchases around shared work.",
+        "paragraphs": [
+          "For a first check, have every player note their starting balance and mission status. Complete one short mission together, then compare each player’s on-screen balance and mission status with those notes. This shows what changed for that session without assuming every mission or group activity is handled the same way.",
+          "If progress persistence matters, check each player’s status again after leaving and rejoining before committing to a longer project. Use the result as a practical guide for your group’s next session, while treating it as an observation about that mission rather than a rule for all co-op progress."
+        ],
+        "bullets": [
+          "Before starting, each player records their balance and the status of the mission you plan to attempt.",
+          "After completing the mission, compare the displayed balance and mission status on every player’s screen.",
+          "If you need to know whether progress persists, check again after rejoining before relying on it for a larger purchase."
+        ]
+      },
+      {
+        "id": "use-built-in-co-op-before-trying-a-third-party-download",
+        "heading": "Use Built-In Co-op Before Trying a Third-Party Download",
+        "intro": "If your only goal is to play Dirt Town with friends, use the game's own online mode and skip the download. A file advertised as a multiplayer add-on is separate from the co-op feature listed on Steam. If it promises something beyond ordinary co-op, check these details before anyone in your group installs it:",
+        "paragraphs": [
+          "If your only goal is to play Dirt Town with friends, use the game's own online mode and skip the download. A file advertised as a multiplayer add-on is separate from the co-op feature listed on Steam. If it promises something beyond ordinary co-op, check these details before anyone in your group installs it:"
+        ],
+        "bullets": [
+          "Read the feature description and look for a specific change you actually want. A label like “multiplayer mod” doesn't tell you what the file adds.",
+          "Look for the creator's original release post rather than relying on an attachment or a reupload.",
+          "Compare the game version named in the release notes with the version you play. If you can't tell who published the file or which version it supports, skip it."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Do I have to play co-op to get started in Dirt Town?",
+        "answer": "No. Dirt Town lists single-player separately from online co-op, so you can start on your own instead of waiting for friends. A solo session is a good time to get comfortable with the controls before coordinating a job with someone else."
+      },
+      {
+        "question": "Is co-op worth trying if my group just wants to build something?",
+        "answer": "Yes, if everyone wants to work toward the same visible goal. Dirt Town lists building a dirt-bike track as a sandbox activity, so you could agree on a short course layout and use it as your first group project. That gives the session a clear finish without relying on a particular payout."
+      },
+      {
+        "question": "Does everyone need a controller for online co-op?",
+        "answer": "No. A gamepad is optional, and Steam lists partial rather than full controller support. If someone wants to use a gamepad, have them try the actions they expect to use before the group starts a job. Don’t assume that every action will be available on the controller."
+      }
+    ],
+    "relatedSlugs": [
+      "mods",
+      "ps5",
+      "xbox"
+    ],
+    "lastReviewed": "2026-12-06",
+    "parentSlug": "",
+    "screenshots": []
+  },
+  {
+    "enabled": true,
+    "slug": "updates",
+    "pageType": "updates",
+    "navLabel": "Updates",
+    "title": "Dirt Town Roadmap (2026) – Patch Notes & What's New",
+    "description": "Latest Dirt Town update on PC and Steam: patch notes, new content, balance changes and fixes, plus when to expect the next update. Updated for Steam players.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Dirt Town Roadmap: Latest Patch Notes & What's New",
+      "lead": "The Dirt Town roadmap starts with the Steam Early Access date: December 4, 2026 is the listed release date, not a patch date. The Steam store description lists features but does not say what a later build added, removed, or fixed. To check a reported change, look for a dated post from Skyturns that identifies the build and describes what changed. If you’re returning to an existing project, look for a note about whether the change applies to existing saves. The table and checks below separate the Early Access milestone from patches and future plans.",
+      "eyebrow": "Updates"
+    },
+    "sections": [
+      {
+        "id": "december-4-is-the-steam-early-access-date",
+        "heading": "December 4 Is the Steam Early Access Date",
+        "intro": "Steam lists Dirt Town for Windows PC Early Access on December 4, 2026. Treat that date as the release milestone, not as a patch date: it does not identify a build or describe any changes to the game. The store description gives a baseline of listed features, including building a dirt-bike track, but it does not show when those features were added. Patch history needs a dated update announcement that describes the change.",
+        "paragraphs": [
+          "Steam lists Dirt Town for Windows PC Early Access on December 4, 2026. Treat that date as the release milestone, not as a patch date: it does not identify a build or describe any changes to the game. The store description gives a baseline of listed features, including building a dirt-bike track, but it does not show when those features were added. Patch history needs a dated update announcement that describes the change."
+        ],
+        "table": {
+          "caption": "Dirt Town Roadmap at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "December 4 Is the Steam Early Access Date",
+              "Steam lists Dirt Town for Windows PC Early Access on December 4, 2026."
+            ],
+            [
+              "Store-Listed Features Are Not Patch Additions",
+              "Dirt Town’s Steam description lists building a race track for the dirt bike as an activity, but it doesn’t identify which build introduced it."
+            ]
+          ]
+        },
+        "bullets": [
+          "December 4, 2026 — Windows PC Early Access release, as listed on the official Dirt Town Steam store page. This is a release milestone, not a patch entry."
+        ]
+      },
+      {
+        "id": "store-listed-features-are-not-patch-additions",
+        "heading": "Store-Listed Features Are Not Patch Additions",
+        "intro": "Dirt Town’s Steam description lists building a race track for the dirt bike as an activity, but it doesn’t identify which build introduced it. If track building is why you’re following the Dirt Town roadmap, treat the store listing as a feature overview, not a record of when the activity became playable.",
+        "paragraphs": [
+          "When reading a dated patch note, pay attention to what the change applies to. For example, if a future note says a patch fixed a problem with track building, that would count as a fix, not as the introduction of the track itself. Use these distinctions to tell what a patch actually changed:"
+        ],
+        "bullets": [
+          "Count track building as added only if the notes explicitly say that the build introduces the activity. A change to one part of track building is not an addition of the whole activity.",
+          "Count track building as removed only if the notes explicitly say it was taken out. If a post doesn’t mention the track, it tells you neither that the activity was removed nor that it stayed unchanged."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "When was the last Dirt Town update?",
+        "answer": "December 4, 2026 is the date Steam lists for Early Access. It does not establish when the last patch went live. If you see that date presented as an update, check whether the post describes changes to an earlier build or simply announces the Early Access release."
+      },
+      {
+        "question": "Where are Dirt Town patch notes posted?",
+        "answer": "Start with the Dirt Town news feed on Steam and look for a post from Skyturns, the developer. The store description is a separate page for features, requirements, and release information. For a patch, look for a dated announcement that describes changes to a particular build."
+      },
+      {
+        "question": "Do Dirt Town updates reset progress?",
+        "answer": "Steam lists Steam Cloud support, but that feature does not tell you whether a particular build can load an older save. Look for a save compatibility note for the specific update before assuming your existing project will carry over or that you need to start again."
+      }
+    ],
+    "relatedSlugs": [
+      "release-date",
+      "ps5",
+      "xbox"
+    ],
+    "lastReviewed": "2026-12-06",
+    "parentSlug": "",
+    "screenshots": []
+  },
+  {
+    "enabled": true,
+    "slug": "release",
+    "pageType": "guide",
+    "navLabel": "Release",
+    "title": "Dirt Town Release Guide (2026) – How It Works & Tips",
+    "description": "Dirt Town Release explained on PC and Steam: how it works, what it affects, the best way to use it and mistakes to avoid. Updated with full tables and tips.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Dirt Town Release Guide: How It Works & Best Tips",
+      "lead": "The Dirt Town release is scheduled for December 4, 2026, on Steam for Windows PC as an Early Access launch. Steam lists the game as a physics-based sandbox where you operate heavy machinery, shape terrain, build roads, dig resource pits, and earn money for additional machines. A specific release time is not listed in the available Steam details, so players should check the store page on launch day. The sections below cover the launch status, PC readiness, release-time expectations, practical preparation, and common mistakes.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "how-release-works-in-dirt-town",
+        "heading": "How Release Works in Dirt Town",
+        "intro": "December 4, 2026, is the scheduled date for Dirt Town to enter Early Access on Steam for Windows PC, not a date for the finished version. Steam lists the day but does not give a specific unlock time. If you're deciding whether to jump in at launch, bear in mind that the Early Access build is still being optimized for performance.",
+        "paragraphs": [
+          "A road project shows how the sandbox works: clear trees and rocks from the route, then move soil, dig ditches, or haul gravel depending on what you want to build. The terrain is something you reshape with your equipment, not just something you drive across. You can also take on a project of your own, such as shaping a track to ride on the dirt bike.",
+          "Completing missions and harvesting resources are two ways to make money for more machines. If you want to expand your fleet first, start with paid work or dig a pit to gather resources. When you have money to spend, use your next project to guide the purchase: think about whether you need equipment for excavation, clearing a route, or moving material.",
+          "You can work on projects solo or bring friends into online co-op, which supports up to four players total. If you're planning a group road project, a simple way to divide the work is to have one player clear the route while another hauls gravel."
+        ],
+        "table": {
+          "caption": "Dirt Town Release at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "How Release Works in Dirt Town",
+              "December 4, 2026, is the scheduled date for Dirt Town to enter Early Access on Steam for Windows PC, not a date for the finished version."
+            ],
+            [
+              "Key Release Details and PC Availability",
+              "Dirt Town is listed for Steam on Windows PC as an Early Access game."
+            ],
+            [
+              "Best Way to Prepare for the Dirt Town Release",
+              "Before the Dirt Town release, compare the PC you plan to play on with Steam’s minimum requirements."
+            ],
+            [
+              "What to Do When the Release Window Opens",
+              "Open the Dirt Town store page in Steam and check whether the Early Access build is available to buy."
+            ],
+            [
+              "Common Dirt Town Release Mistakes to Avoid",
+              "Don't use the Dirt Town Steam Early Access date to make plans for Xbox or PlayStation."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "key-release-details-and-pc-availability",
+        "heading": "Key Release Details and PC Availability",
+        "intro": "Dirt Town is listed for Steam on Windows PC as an Early Access game. That is the confirmed platform and release format to use when checking whether the game is available for your setup. The listing does not announce a console version, so a Steam PC release should not be taken as confirmation of Xbox or PlayStation availability.",
+        "paragraphs": [
+          "For the full scheduled date and platform context, see the Dirt Town release-date guide. This section focuses on where the current listing places the game and what that means for players choosing a platform."
+        ],
+        "bullets": [
+          "Storefront: Steam.",
+          "Listed platform: Windows PC.",
+          "Release format: Early Access.",
+          "Console status: no official console version has been announced. Steam availability does not confirm an Xbox or PlayStation edition."
+        ]
+      },
+      {
+        "id": "best-way-to-prepare-for-the-dirt-town-release",
+        "heading": "Best Way to Prepare for the Dirt Town Release",
+        "intro": "Before the Dirt Town release, compare the PC you plan to play on with Steam’s minimum requirements. Start with the processor, memory, and graphics: the listing calls for a six-core CPU, 16 GB of RAM, and a graphics card that supports DirectX 12. Check each requirement separately; enough memory does not make up for a graphics card that falls below the minimum.",
+        "paragraphs": [
+          "Use the Dirt Town PC Requirements guide for the full hardware table. If a component falls short, identify which one before spending money on an upgrade. On release day, check whether Steam still lists the same minimums before you buy or install the Early Access build."
+        ],
+        "bullets": [
+          "Open Settings, then System and About, to check your Windows version, system type, processor model, and installed RAM.",
+          "Look up your exact processor model to check its core count and compare it with the listed processor requirements.",
+          "Find your graphics card model in Task Manager’s Performance tab and compare it with Steam’s graphics requirements. The DirectX version shown by Windows is not enough to confirm that the card meets the minimum.",
+          "Check free space on the drive where you intend to install the game, not just the free space on your Windows drive."
+        ]
+      },
+      {
+        "id": "what-to-do-when-the-release-window-opens",
+        "heading": "What to Do When the Release Window Opens",
+        "intro": "Open the Dirt Town store page in Steam and check whether the Early Access build is available to buy. If the page still shows the game as upcoming, check back on the listing rather than assuming it has unlocked. Once the purchase option appears, review the current Early Access notes before buying so you know what to expect from the build on offer.",
+        "paragraphs": [
+          "Use the system requirements on that same page for your final compatibility check. Even if you checked your PC before launch, compare it with the minimums shown when you're ready to buy. If you're unsure about a requirement, check the exact component model or Windows version on your PC before proceeding.",
+          "Steam's Partial Controller Support label applies to the Windows PC version, not to Xbox or PlayStation availability. If you plan to use a gamepad, keep your keyboard and mouse handy for the first session. Try the controller once the game is running and check which menus and actions you can use with it before relying on it alone."
+        ]
+      },
+      {
+        "id": "common-dirt-town-release-mistakes-to-avoid",
+        "heading": "Common Dirt Town Release Mistakes to Avoid",
+        "intro": "Don't use the Dirt Town Steam Early Access date to make plans for Xbox or PlayStation. The scheduled release is for Windows PC. If you only play on console, wait for an announcement that names your platform. Steam's partial controller support refers to using a gamepad with the PC version; it doesn't mean there's a separate console edition.",
+        "paragraphs": [
+          "Skip unofficial downloads advertised as Dirt Town for Android. The official Steam listing identifies a Windows PC release, not a mobile version. If a download page uses the same name or screenshots, that alone doesn't make it an official release. Wait for the developer to announce Android support before installing a file that claims to be the game.",
+          "Don't assume the game unlocks at midnight in your time zone. Steam gives a calendar date but doesn't list a specific unlock hour, so check whether the game is available before arranging a session with friends. See the Dirt Town release-date guide for more on what the scheduled date covers."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What should players know about Dirt Town release time?",
+        "answer": "The available Steam information gives Dirt Town's release date as December 4, 2026, but it does not provide a specific launch hour or time zone. Players who need the exact activation time should check the Steam store page and its current release status as the date approaches."
+      },
+      {
+        "question": "How does release work in Dirt Town?",
+        "answer": "The launch is presented as a Windows PC release through Steam Early Access. The playable structure centers on operating heavy machinery, reshaping terrain, completing missions, gathering resources, earning money, and buying more machines. The listing describes the release status, while future changes may depend on the Early Access development process."
+      },
+      {
+        "question": "Is release worth it in Dirt Town?",
+        "answer": "The release gives PC players access to the Early Access version of a physics-based terrain sandbox. Its appeal depends on whether you want to create roads, move dirt and other materials, dig resource pits, build a dirt-bike track, and work in multiplayer. The listed features do not establish a separate release-based reward."
+      },
+      {
+        "question": "What is the best release strategy in Dirt Town?",
+        "answer": "Start by confirming that your Windows PC meets the listed requirements, then use the official Steam page to check the current launch status. Once available, begin with the confirmed terrain, mission, and resource activities. The available information does not identify a best machine order, exact payout route, or guaranteed opening strategy."
+      },
+      {
+        "question": "When should you focus on release in Dirt Town?",
+        "answer": "Focus on the release details before purchasing or planning your first session. The key checks are the December 4, 2026 Steam date, the Windows PC platform, the Early Access label, and your system's compatibility. A separate console or mobile schedule is not listed, so those platforms require a future official announcement."
+      }
+    ],
+    "relatedSlugs": [
+      "release-date",
+      "ps5",
+      "xbox"
+    ],
+    "lastReviewed": "2026-12-06",
     "parentSlug": "",
     "screenshots": []
   }
