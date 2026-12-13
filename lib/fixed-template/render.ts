@@ -9,18 +9,29 @@ export interface FixedTemplateInput {
   skin: TemplateSkin | string; page: "home" | "inner"; accentColorId?: string | null; gameName: string;
   nav: TemplateLink[]; currentSlug?: string | null; homeHref: string; logoUrl?: string | null; bannerUrl?: string | null;
   heading?: string | null; lead?: string | null; articleHtml?: string | null; entries?: TemplateEntry[] | null; supplementHtml?: string | null;
+  /** Pages under the header's "More" menu (after the main row). With any, narrow screens get a Menu button instead of the wrapped row. */
+  moreNav?: TemplateLink[];
 }
 
 export function esc(value: string): string { return value.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
 function safeAttr(value: string) { return esc(value).replace(/'/g,"&#39;"); }
 function slugOnly(value: string) { return value.replace(/^\/+|\/+$/g, ""); }
 
-export function templateNavLinks(nav: TemplateLink[], page: "home" | "inner", currentSlug?: string | null): string {
-  return nav.filter((item)=>slugOnly(item.slug)).map((item)=>{
+export function templateNavLinks(nav: TemplateLink[], page: "home" | "inner", currentSlug?: string | null, more: TemplateLink[] = []): string {
+  const link = (item: TemplateLink) => {
     const active = page === "inner" && currentSlug && slugOnly(item.slug) === slugOnly(currentSlug);
     return `<a class="nav-link${active ? " active" : ""}" data-nav href="${safeAttr(item.href)}">${esc(item.label)}</a>`;
-  }).join("");
+  };
+  const main = nav.filter((item)=>slugOnly(item.slug)).map(link).join("");
+  const extra = more.filter((item)=>slugOnly(item.slug));
+  if (!extra.length) return main;
+  const inMore = page === "inner" && extra.some((item)=>slugOnly(item.slug) === slugOnly(currentSlug || ""));
+  // <details> opens on click / tap with no script, so the menu also works on touch screens.
+  return `${main}<details class="nav-more"><summary aria-label="More pages"><a class="nav-link nav-more-label${inMore ? " active" : ""}">More</a></summary><div class="nav-more-menu">${extra.map(link).join("")}</div></details>`;
 }
+
+/** Narrow screens: a Menu button (checkbox + label, no script) opens the nav as a panel under the header. */
+const NAV_TOGGLE = `<input type="checkbox" id="site-nav-toggle" class="nav-toggle-input" aria-label="Open menu"><label for="site-nav-toggle" class="nav-toggle" aria-hidden="true"><span class="nav-toggle-open">&#9776; Menu</span><span class="nav-toggle-close">&#10005; Close</span></label>`;
 
 function firstLetter(gameName: string) { return esc((gameName.trim()[0] || "G").toUpperCase()); }
 function logoMarkup(input: FixedTemplateInput) {
@@ -43,7 +54,7 @@ function replaceBrand(html: string, input: FixedTemplateInput): string {
   return next;
 }
 
-function replaceNav(html: string, links: string): string {
+function replaceNav(html: string, links: string, before = ""): string {
   const patterns = [
     /<nav class="([^"]*site-nav[^"]*)"[^>]*>[\s\S]*?<\/nav>/,
     /<nav class="(nav)"[^>]*>[\s\S]*?<\/nav>/,
@@ -54,7 +65,7 @@ function replaceNav(html: string, links: string): string {
     return html.replace(pattern, (full, cls: string) => (
       full.startsWith("<div")
         ? `<div class="${cls}">${links}</div>`
-        : `<nav class="${cls}">${links}</nav>`
+        : `${before}<nav class="${cls}">${links}</nav>`
     ));
   }
   return html;
@@ -165,7 +176,7 @@ export function renderFixedTemplate(input:FixedTemplateInput):string{
   let html=source;
   html=replaceBrand(html,input);
   html=html.replaceAll('href="home.html"',`href="${safeAttr(input.homeHref)}"`);
-  html=replaceNav(html,templateNavLinks(input.nav,input.page,input.currentSlug));
+  html=replaceNav(html,templateNavLinks(input.nav,input.page,input.currentSlug,input.moreNav),input.moreNav?.length?NAV_TOGGLE:"");
   html=replaceCrumbs(html,input.homeHref,currentLabel);
   html=html.replace(/href="inner\.html#([^"]+)"/g,(_m: string, id: string)=>{const linked=input.nav.find(x=>slugOnly(x.slug)===id);return`href="${safeAttr(linked?.href||`#${id}`)}"`});
   html=injectTemplateAssets(html,input);
@@ -241,6 +252,26 @@ export function scopedTemplateCss(skin:string,accentColorId?:string|null):string
     `#main-content th,#main-content td{border:1px solid ${borderCol};padding:10px 12px;text-align:left;vertical-align:top}`,
     `#main-content th{background:${thBg};font-weight:700}`,
     `@media(max-width:860px){.site-nav,.nav,.template-inner-row .site-nav{display:flex!important;flex-wrap:wrap!important;gap:6px!important;width:100%!important;margin-top:8px!important}}`,
+    // Header with a "More" menu (see templateNavLinks / NAV_TOGGLE). Wide screens: the main row wraps onto a second line
+    // inside a taller header; narrow screens: a Menu button opens every link as a panel under the header.
+    `.nav-toggle,.nav-toggle-input{display:none}`,
+    `.nav-more{position:relative;display:inline-flex;align-items:center}`,
+    `.nav-more>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center}`,
+    `.nav-more>summary::-webkit-details-marker{display:none}`,
+    `.nav-more-label::after{content:"";display:inline-block;margin-left:6px;border-left:4px solid transparent;border-right:4px solid transparent;border-top:5px solid currentColor;vertical-align:middle;opacity:.75}`,
+    `.nav-more[open] .nav-more-label::after{transform:rotate(180deg)}`,
+    `.nav-more-menu{position:absolute;top:100%;right:0;z-index:90;min-width:200px;max-height:70vh;overflow-y:auto;display:flex;flex-direction:column;gap:2px;padding:6px;background:${pack.background};border:1px solid ${borderCol};border-radius:8px;box-shadow:0 14px 34px rgba(0,0,0,.35)}`,
+    `.nav-more-menu .nav-link{display:block;padding:9px 12px!important;border:0!important;border-radius:6px;white-space:nowrap;text-align:left}`,
+    `.nav-more-menu .nav-link:hover,.nav-more-menu .nav-link.active{background:${thBg}}`,
+    `@media(min-width:1024px){*:has(>.nav-toggle-input){height:auto!important;min-height:70px;padding-top:6px;padding-bottom:6px}.nav-toggle-input~.site-nav{flex-wrap:wrap!important;justify-content:flex-end;row-gap:0!important}.nav-toggle-input~.site-nav .nav-link{padding-top:12px!important;padding-bottom:10px!important}}`,
+    `@media(max-width:1023px){*:has(>.nav-toggle-input){position:relative;flex-wrap:nowrap!important}`+
+      `.nav-toggle{display:inline-flex;align-items:center;margin-left:auto;padding:9px 14px;border:1px solid ${borderCol};border-radius:8px;cursor:pointer;font-weight:700;font-size:13px;letter-spacing:.04em;white-space:nowrap;user-select:none}`+
+      `.nav-toggle-close,.nav-toggle-input:checked+.nav-toggle .nav-toggle-open{display:none}.nav-toggle-input:checked+.nav-toggle .nav-toggle-close{display:inline}`+
+      `.nav-toggle-input{display:block;position:absolute;width:1px;height:1px;margin:0;opacity:0;pointer-events:none}.nav-toggle-input:focus-visible+.nav-toggle{outline:2px solid currentColor;outline-offset:2px}`+
+      `.nav-toggle-input~.site-nav{display:none!important}`+
+      `.nav-toggle-input:checked~.site-nav{display:flex!important;position:absolute;top:100%;left:0;right:0;z-index:95;width:auto!important;margin-top:0!important;flex-direction:column;align-items:stretch!important;flex-wrap:nowrap!important;gap:0!important;max-height:calc(100vh - 80px);max-height:calc(100dvh - 80px);overflow-y:auto;padding:8px;background:${pack.background};border:1px solid ${borderCol};border-top:0;border-radius:0 0 10px 10px;box-shadow:0 18px 40px rgba(0,0,0,.4)}`+
+      `.nav-toggle-input~.site-nav .nav-link{display:block;text-align:left!important;padding:12px 14px!important;border:0!important;border-left:3px solid transparent!important;font-size:13px!important}.nav-toggle-input~.site-nav .nav-link.active{border-left-color:currentColor!important}`+
+      `.nav-toggle-input~.site-nav .nav-more{display:block;margin-top:6px;padding-top:6px;border-top:1px solid ${borderCol}}.nav-toggle-input~.site-nav .nav-more-menu{position:static;min-width:0;max-height:none;padding:0 0 0 10px;border:0;box-shadow:none;background:transparent}}`,
   ].join("\n");
   const raw=extractStyle(home)+"\n"+extractStyle(inner)+"\n"+accentOverrideCss(pack.skin,paint)+"\n"+surfaceGuard;
   return scopeTemplateCss(raw,`body[data-fixed-template="${pack.skin}"]`);
