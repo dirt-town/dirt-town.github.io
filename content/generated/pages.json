@@ -132,7 +132,16 @@
       "enter-vehicle",
       "co-op",
       "updates",
-      "release"
+      "release",
+      "developer",
+      "genre",
+      "dirttowngame",
+      "geforce-now",
+      "gioco",
+      "save",
+      "price",
+      "spel",
+      "offline"
     ],
     "lastReviewed": "2026-11-16"
   },
@@ -288,7 +297,16 @@
       "requirement",
       "co-op",
       "updates",
-      "release"
+      "release",
+      "developer",
+      "genre",
+      "dirttowngame",
+      "geforce-now",
+      "gioco",
+      "save",
+      "price",
+      "spel",
+      "offline"
     ],
     "lastReviewed": "2026-11-16"
   },
@@ -410,7 +428,16 @@
       "android",
       "secrets",
       "ps4",
-      "playstation"
+      "playstation",
+      "developer",
+      "genre",
+      "dirttowngame",
+      "geforce-now",
+      "gioco",
+      "save",
+      "price",
+      "spel",
+      "offline"
     ],
     "lastReviewed": "2026-11-16"
   },
@@ -2091,6 +2118,956 @@
       "xbox"
     ],
     "lastReviewed": "2026-12-06",
+    "parentSlug": "",
+    "screenshots": []
+  },
+  {
+    "enabled": true,
+    "slug": "developer",
+    "pageType": "guide",
+    "navLabel": "Developer",
+    "title": "Dirt Town Developers Guide (2026) – What to Know (Steam)",
+    "description": "Dirt Town Developers on PC and Steam: what it is, where it comes up in Dirt Town and the details players ask about most. Updated with full tables and tips.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Dirt Town Developers: What You Need to Know",
+      "lead": "Dirt Town developers refers to Skyturns, the developer credited for the game. The available game information identifies Skyturns but does not describe “Developer” as an in-game feature, menu, character, or progression system. The developer credit is relevant when identifying who made Dirt Town and checking information about the game. The facts and sections below distinguish the named developer from gameplay terminology and point out what players can reasonably take from that credit.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "who-developed-dirt-town",
+        "heading": "Who Developed Dirt Town?",
+        "intro": "Dirt Town was developed by Skyturns. Skyturns is the developer credited for the game, so players searching for the Dirt Town developer are looking for the studio name rather than an in-game character, machine, or feature.",
+        "paragraphs": [
+          "The developer credit identifies who made Dirt Town, while the game itself focuses on operating heavy machinery in a physics-based terrain sandbox. Players push dirt, fell trees, move rocks, haul gravel, and earn money to purchase additional equipment. Those activities describe the game’s playable content and should not be treated as separate responsibilities officially assigned to Skyturns beyond its developer credit.",
+          "Dirt Town is scheduled to launch on Steam Early Access on December 4, 2026. When checking information about the game, use Skyturns as the credited developer name and keep that credit separate from gameplay terms such as machines, terrain work, projects, or builds."
+        ],
+        "table": {
+          "caption": "Dirt Town Developers at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Who Developed Dirt Town?",
+              "Dirt Town was developed by Skyturns."
+            ],
+            [
+              "What the Developer Credit Tells Players",
+              "The developer credit identifies Skyturns as the studio behind Dirt Town."
+            ],
+            [
+              "Developer Is Not a Listed Gameplay System",
+              "The available Dirt Town description does not identify a feature, menu, character, or progression system called “Developer.” It names Skyturns as the…"
+            ],
+            [
+              "How to Read Dirt Town Developer Information",
+              "Read “Skyturns” as the developer credit associated with Dirt Town."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "what-the-developer-credit-tells-players",
+        "heading": "What the Developer Credit Tells Players",
+        "intro": "The developer credit identifies Skyturns as the studio behind Dirt Town. For players, that name is a useful way to recognize the game’s creator when looking at the game’s official information or deciding whether a page or announcement refers to the same title.",
+        "paragraphs": [
+          "A developer credit alone does not explain who handles every part of a game’s operation, what future features are planned, or how support requests are managed. The available information does not give those details for Skyturns, so the credit should be read as identification of the developer rather than a promise about updates, platforms, or specific gameplay systems.",
+          "When checking a claim about Dirt Town, compare its wording with information that names both the game and Skyturns. Treat the developer name as context for identifying the title, then look for a specific statement before drawing conclusions about a release, feature, or change."
+        ]
+      },
+      {
+        "id": "developer-is-not-a-listed-gameplay-system",
+        "heading": "Developer Is Not a Listed Gameplay System",
+        "intro": "The available Dirt Town description does not identify a feature, menu, character, or progression system called “Developer.” It names Skyturns as the developer, which is a credit about who made the game rather than an in-game activity.",
+        "paragraphs": [
+          "That distinction matters when searching for instructions. The developer credit does not tell you where to find a gameplay option or how to unlock a feature. No in-game location or steps for something called “Developer” are established by the available description.",
+          "Use Skyturns when you need to identify Dirt Town’s credited developer. For gameplay questions, look for a named activity or system in the game’s own menus and descriptions, and do not assume the word “Developer” refers to a mechanic without specific supporting details."
+        ]
+      },
+      {
+        "id": "how-to-read-dirt-town-developer-information",
+        "heading": "How to Read Dirt Town Developer Information",
+        "intro": "Read “Skyturns” as the developer credit associated with Dirt Town. That identifies the name connected to making the game, but the credit alone does not establish which people handled particular features, how the studio is organized, or what future plans it has.",
+        "paragraphs": [
+          "Keep developer information separate from gameplay terminology. The supplied game details do not describe an in-game role, menu, character, or progression system called “Developer,” so the word should not be treated as an instruction for what to do in the game.",
+          "When checking a claim about Dirt Town, first identify whether it concerns the developer or a playable feature. A developer credit can help identify the game, while claims about mechanics, updates, or plans need their own supporting details. The available information does not give further studio history or a way to contact Skyturns."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Who developed Dirt Town?",
+        "answer": "Skyturns is identified as the developer of Dirt Town. That answers the developer-name search directly, while the available information does not provide further details about individual team members or development history."
+      },
+      {
+        "question": "Is Developer a gameplay feature in Dirt Town?",
+        "answer": "The available description names Skyturns as the developer and describes operating heavy machinery, shaping terrain, completing missions, and earning money for more equipment. It does not identify a gameplay feature named Developer."
+      },
+      {
+        "question": "Does the developer information identify who made Dirt Town?",
+        "answer": "Yes. The game information credits Skyturns as the developer. It does not name specific people or provide a fuller account of the studio’s role, so the supported answer is the credited developer name."
+      }
+    ],
+    "relatedSlugs": [
+      "ps5",
+      "xbox",
+      "book"
+    ],
+    "lastReviewed": "2026-12-13",
+    "parentSlug": "",
+    "screenshots": []
+  },
+  {
+    "enabled": true,
+    "slug": "genre",
+    "pageType": "guide",
+    "navLabel": "Genre",
+    "title": "Dirt Town Genres (2026) – Key Facts & Details – Steam Guide",
+    "description": "Everything about genre in Dirt Town on PC and Steam: the key facts, where it appears and what players should know. Includes updated tables and progression tips.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Dirt Town Genres Guide: Key Facts & Details",
+      "lead": "Dirt Town genres are best described by the game’s listed activities: it is a physics-based terrain sandbox where players operate heavy machinery to reshape landscapes. The available description also mentions missions and co-op for up to four players. It does not provide a separate official genre label or explain genre-specific systems. The sections below distinguish the confirmed sandbox activities from details the description does not establish, show how those activities fit together, and point to the site’s guides for machine planning and controls.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "what-kind-of-game-dirt-town-is",
+        "heading": "What Kind of Game Dirt Town Is",
+        "intro": "The terrain sandbox description puts landscape modification at the center of Dirt Town. You operate heavy machinery directly, using it to change the ground around you. Physics-based terrain work describes both the setting for those machines and the activity you perform with them, making it the clearest way to understand the game’s genre.",
+        "paragraphs": [
+          "The machinery gives that description a concrete focus. Driving equipment and reshaping the landscape are connected parts of play, with the terrain itself serving as the material you work on. If operating machines and changing an environment are what interest you, those are the features to consider when deciding whether Dirt Town suits your tastes.",
+          "Missions add objectives to the sandbox, while co-op supports groups of up to four players. These features describe additional aspects of the experience alongside the terrain work. For someone choosing a game to play with friends, the stated group size provides a practical starting point. For someone interested in directed tasks, missions are part of the advertised activities. Together, machinery operation, landscape shaping, missions, and cooperative play give a more specific picture of Dirt Town than a genre name alone."
+        ],
+        "table": {
+          "caption": "Dirt Town Genres at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "What Kind of Game Dirt Town Is",
+              "The terrain sandbox description puts landscape modification at the center of Dirt Town."
+            ],
+            [
+              "Confirmed Activities Behind the Sandbox Description",
+              "Terrain shaping, missions, resource harvesting, and earning money for additional machines are the named activities behind Dirt Town’s sandbox…"
+            ],
+            [
+              "How to Use the Genre Description When Planning Play",
+              "Start with an activity that interests you, such as completing a mission or gathering resources, and use it to decide what to learn first."
+            ],
+            [
+              "What the Available Description Does Not Establish",
+              "Dirt Town’s available description establishes a direct machinery-based activity."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "confirmed-activities-behind-the-sandbox-description",
+        "heading": "Confirmed Activities Behind the Sandbox Description",
+        "intro": "Terrain shaping, missions, resource harvesting, and earning money for additional machines are the named activities behind Dirt Town’s sandbox description. Each highlights a different part of play, from changing the landscape to working toward another equipment purchase.",
+        "paragraphs": [
+          "Landscape work includes pushing dirt, felling trees, moving rocks, and hauling gravel. These examples give terrain shaping a concrete meaning and help you judge whether the activities match your interests. Players interested in moving material and changing the ground have specific tasks to look for in the description.",
+          "The other named activities add objectives, gathering, and equipment purchases to that terrain work. Mission requirements, resource types, and machine prices remain unspecified."
+        ],
+        "bullets": [
+          "Terrain shaping covers machinery-based changes to the landscape, with dirt, trees, rocks, and gravel among the named materials and obstacles.",
+          "Missions provide tasks to complete. The description identifies their presence without detailing individual assignments or completion conditions.",
+          "Resource harvesting is a listed activity. It gives players interested in gathering another feature to consider alongside landscape work.",
+          "Earning money provides a way to acquire more machines. Equipment purchases are the stated use of that money, while individual costs and purchase requirements remain unknown."
+        ]
+      },
+      {
+        "id": "how-to-use-the-genre-description-when-planning-play",
+        "heading": "How to Use the Genre Description When Planning Play",
+        "intro": "Start with an activity that interests you, such as completing a mission or gathering resources, and use it to decide what to learn first. If a mission is what draws you in, start with the result you want to achieve. If you mainly want to get comfortable with the machinery, pick one terrain task to practice rather than trying to plan a whole project around the sandbox label.",
+        "paragraphs": [
+          "For example, if your goal is to level a patch of ground, separate equipment choice from operation. Choosing which machine suits the job is a builds question. Learning how to make small adjustments as you work toward a level surface is a controls question. If you already know which machine you want to use, skip straight to the inputs rather than starting over with equipment planning."
+        ],
+        "bullets": [
+          "Use the Dirt Town builds guide to match machine roles to the work you want to do and decide which part of a project to tackle first.",
+          "Use the Dirt Town controls guide when you know what you want the machine to do but need help with grading or input setup. Check the current bindings in the game settings before you practice."
+        ]
+      },
+      {
+        "id": "what-the-available-description-does-not-establish",
+        "heading": "What the Available Description Does Not Establish",
+        "intro": "Dirt Town’s available description establishes a direct machinery-based activity. Players operate heavy machinery to reshape the landscape, which supports describing the game as a terrain sandbox. That practical description explains what players do in the world without assigning a separate official genre label.",
+        "paragraphs": [
+          "Reading the Game’s Description\nThe safest way to understand Dirt Town genres is to start with the activities the description names. Terrain work is the clearest reference point because it connects the player’s equipment with the changing landscape. The description also presents the game through its sandbox format, where machinery-based work is central to the experience. These details describe the play style in practical terms and give players a grounded way to interpret the game.",
+          "Avoiding Assumptions About Genre Systems\nThe available description does not establish a distinct genre taxonomy for Dirt Town. It does not define genre-specific rules, formal categories, or systems that would change how the terrain work functions. It also does not provide details such as class-based roles, character progression tied to a genre, or special mechanics associated with a named category. Players can therefore use the physics-based terrain sandbox description as their main reference when planning what to expect. For machine choices and terrain workflow, the related builds guide covers that separate planning topic, while the controls guide focuses on operating equipment precisely. Those guides provide task-specific help without treating an unlisted genre system as part of the game."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What kind of game is Dirt Town?",
+        "answer": "Dirt Town is described as a physics-based terrain sandbox. Its listed activities include operating heavy machinery to reshape the landscape, completing missions, and playing co-op with up to four players. Those activities provide a clearer description than an unsupported narrower genre label."
+      },
+      {
+        "question": "What activities are included in Dirt Town’s sandbox?",
+        "answer": "The game description identifies heavy-machinery terrain work, missions, resource gathering, and multiplayer. These are the named activities players can use to understand the sandbox. The description does not establish additional genre-specific rules or systems."
+      },
+      {
+        "question": "Does Dirt Town have a separate genre-specific system?",
+        "answer": "The available description presents Dirt Town as a terrain sandbox built around operating machinery to reshape the landscape. It does not identify a separate system tied to its genre, so the listed activities are the supported basis for describing the game."
+      }
+    ],
+    "relatedSlugs": [
+      "ps5",
+      "xbox",
+      "book"
+    ],
+    "lastReviewed": "2026-12-13",
+    "parentSlug": "",
+    "screenshots": []
+  },
+  {
+    "enabled": true,
+    "slug": "dirttowngame",
+    "pageType": "guide",
+    "navLabel": "Dirttowngame",
+    "title": "Dirt Town Dirttowngame Guide (2026) – What to Know",
+    "description": "Dirt Town Dirttowngame on PC and Steam: what it is, where it comes up in Dirt Town and the details players ask about most. Updated with full tables and tips.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Dirt Town Dirttowngame: What You Need to Know",
+      "lead": "“dirt town dirttowngame” does not name a separate feature or system in the available Dirt Town description. That description presents Dirt Town as a physics-based sandbox where players operate heavy machinery to reshape terrain. It lists missions, resource gathering, and earning money for additional machines as part of the game. For the full gameplay loop, see the Dirt Town gameplay guide. The sections below clarify what the search term does and does not identify, how it relates to the game description, and how to assess claims about it.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "dirt-town-dirttowngame-overview",
+        "heading": "dirt town dirttowngame Overview",
+        "intro": "Dirt Town is described as a physics-based sandbox built around operating heavy machinery and changing terrain. The listed activities include completing missions, harvesting resources, and earning money to buy more machines. These details give players a practical picture of the game without assigning any extra meaning to the search phrase.",
+        "paragraphs": [
+          "The machinery is used directly to reshape the landscape. The description does not establish special dirttowngame rules, numbers, or strategies, so plan around the documented activities rather than assuming a separate progression system. For the complete gameplay loop and more detail on how these activities fit together, continue to the Dirt Town gameplay guide."
+        ],
+        "table": {
+          "caption": "Dirt Town Dirttowngame at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "dirt town dirttowngame Overview",
+              "Dirt Town is described as a physics-based sandbox built around operating heavy machinery and changing terrain."
+            ],
+            [
+              "Does Dirttowngame Name a Separate Feature?",
+              "The term “dirttowngame” does not identify a separate feature or system in the available Dirt Town description."
+            ],
+            [
+              "How to Check a Dirttowngame Claim",
+              "When a guide, post, or video makes a dirttowngame claim, identify the exact instruction it gives."
+            ]
+          ]
+        },
+        "bullets": [
+          "Operate heavy machinery to reshape terrain.",
+          "Complete missions and harvest resources.",
+          "Earn money toward additional machines."
+        ]
+      },
+      {
+        "id": "does-dirttowngame-name-a-separate-feature",
+        "heading": "Does Dirttowngame Name a Separate Feature?",
+        "intro": "The term “dirttowngame” does not identify a separate feature or system in the available Dirt Town description. The description instead names activities within the game: using heavy machinery to shape terrain, completing missions, harvesting resources, and earning money for more machines. Those activities are the clearest basis for understanding what players can do.",
+        "paragraphs": [
+          "When you encounter “dirttowngame” in a search result or discussion, read it as a reference to Dirt Town unless the claim points to a specific feature described in the game itself. The term alone does not establish special rules, statistics, or strategies. For the broader activity and progression details, see the Dirt Town gameplay guide.",
+          "A practical check is to compare any claim against the named activities: does it describe terrain work, missions, resource gathering, or buying machinery? If it introduces a separate system or precise rule, look for that detail in the game before relying on it. The available description does not establish additional dirttown-specific mechanics."
+        ]
+      },
+      {
+        "id": "how-to-check-a-dirttowngame-claim",
+        "heading": "How to Check a Dirttowngame Claim",
+        "intro": "When a guide, post, or video makes a dirttowngame claim, identify the exact instruction it gives. Look for the named activity, any required condition, and the promised result. Then compare those details with the game's description. A claim about terrain work may relate to a listed activity, while its proposed method, cost, or reward still needs a separate check.",
+        "paragraphs": [
+          "Keep each part of the claim separate when checking it. For example, a statement about earning money can match the description, but a precise payout or a required mission order adds details that the description alone cannot establish. Check the wording closely enough to distinguish a broad activity from instructions about how to complete it."
+        ],
+        "bullets": [
+          "Find the relevant passage in the game description. Check whether it actually supports the action being recommended, including any conditions attached to it.",
+          "For a claimed unlock, look for an explicit requirement and the resulting machine or feature in the game's own information before planning around it.",
+          "For a quoted price, payout, or resource amount, check the corresponding in-game display before committing time or money.",
+          "For a suggested strategy, identify the author's recommendation and check which steps you can confirm during play. Keep the recommendation's assumptions in mind when deciding whether to follow it.",
+          "If the claim depends on a special dirttowngame rule, ask for the exact wording that establishes that rule before using it to guide progression."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What does “dirttowngame” refer to in Dirt Town?",
+        "answer": "The available Dirt Town description does not identify “dirttowngame” as a named feature or system. It describes a machinery-based terrain sandbox. Treat the phrase as a search term unless an in-game label or official announcement gives it a specific meaning."
+      },
+      {
+        "question": "What activities does the Dirt Town description list?",
+        "answer": "The description identifies operating heavy machinery to reshape terrain, alongside missions, resource gathering, and earning money for additional machines. The dedicated Dirt Town gameplay guide covers the overall loop and progression in more detail."
+      },
+      {
+        "question": "Does the description give dirttowngame-specific rules or strategies?",
+        "answer": "No separate dirttowngame rules, numbers, or strategies are established in the available description. The listed activities provide the grounded context. Check whether any specific claim is tied to a named activity or official game information before relying on it."
+      }
+    ],
+    "relatedSlugs": [
+      "ps5",
+      "xbox",
+      "book"
+    ],
+    "lastReviewed": "2026-12-13",
+    "parentSlug": "",
+    "screenshots": []
+  },
+  {
+    "enabled": true,
+    "slug": "geforce-now",
+    "pageType": "guide",
+    "navLabel": "Geforce Now",
+    "title": "Dirt Town Geforce Now (2026) – Key Facts & Details",
+    "description": "Everything about geforce now in Dirt Town on PC and Steam: the key facts, where it appears and what players should know. Updated with full tables and tips.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Dirt Town Geforce Now Guide: Key Facts & Details",
+      "lead": "Dirt Town GeForce Now availability is not established by the game information available here. Dirt Town is listed as a Windows PC game on Steam, but that listing alone does not confirm that it can be streamed through GeForce NOW. Check the current GeForce NOW game catalog and the Dirt Town Steam listing before relying on cloud access; a Windows PC release does not by itself establish support on a streaming service. The sections below separate confirmed platform details from the checks players can use to assess access and avoid confusing PC availability with cloud compatibility.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "what-the-dirt-town-platform-listing-confirms",
+        "heading": "What the Dirt Town Platform Listing Confirms",
+        "intro": "Dirt Town is listed for Windows PC through Steam, with December 4, 2026 given as its Early Access release date. These details identify the storefront, operating-system platform, and release format players should look for when assessing the game's availability.",
+        "paragraphs": [
+          "Early Access is the release format named for that Steam version. Keep that designation attached to the release date when discussing availability, since the listed date refers specifically to the Early Access launch. The platform information also states that no official console version has been announced.",
+          "GeForce NOW support remains unconfirmed. The Steam release details provide no separate announcement of availability through that service, so players planning to stream Dirt Town still need a service-specific availability confirmation before making a purchase for cloud play."
+        ],
+        "table": {
+          "caption": "Dirt Town Geforce Now at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "What the Dirt Town Platform Listing Confirms",
+              "Dirt Town is listed for Windows PC through Steam, with December 4, 2026 given as its Early Access release date."
+            ],
+            [
+              "How to Check GeForce NOW Availability",
+              "Search the current GeForce NOW game catalog for Dirt Town, using the title as two separate words."
+            ],
+            [
+              "Why Windows PC Availability Does Not Confirm Cloud Access",
+              "A Windows PC release identifies where Dirt Town is published and what kind of local platform the game targets."
+            ],
+            [
+              "Check Your PC Requirements if You Play Locally",
+              "For a local installation of Dirt Town, start by comparing your computer with the listed hardware requirements."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "how-to-check-geforce-now-availability",
+        "heading": "How to Check GeForce NOW Availability",
+        "intro": "Search the current GeForce NOW game catalog for Dirt Town, using the title as two separate words. Open any matching entry and read its game and store details. If the search returns several similar titles, compare each candidate with the Dirt Town Steam page before deciding which result applies.",
+        "paragraphs": [
+          "Next, open Dirt Town’s current Steam listing and compare the title, developer name, and available store information with the catalog entry. Steam is the listed PC storefront for Dirt Town, so check whether any GeForce NOW result explicitly includes that store. Keep any edition or release details shown on both pages in view while making the comparison.",
+          "If you cannot find a matching entry, leave cloud access unconfirmed and check again when planning to play. For future announcements, look for wording that explicitly names Dirt Town and GeForce NOW. Before purchasing specifically for streaming, complete the catalog and store comparison so your decision reflects the access details currently displayed."
+        ],
+        "bullets": [
+          "Search for the exact title Dirt Town in the current GeForce NOW catalog.",
+          "Read the matching entry’s supported store information and compare it with the Steam listing.",
+          "Check official game announcements for a statement naming GeForce NOW if the catalog result remains unclear."
+        ]
+      },
+      {
+        "id": "why-windows-pc-availability-does-not-confirm-cloud-access",
+        "heading": "Why Windows PC Availability Does Not Confirm Cloud Access",
+        "intro": "A Windows PC release identifies where Dirt Town is published and what kind of local platform the game targets. The available listing describes Dirt Town as a Steam Early Access title for Windows 10 64-bit systems, with its PC release dated December 2026. That information establishes the game’s release format and operating-system target. It does not establish that the title has been added to GeForce NOW.",
+        "paragraphs": [
+          "Cloud availability is a separate service listing decision. A game can have a Windows version while its name is absent from a particular streaming catalog, so the Steam platform label cannot answer the GeForce NOW question by itself. Treat the two checks as separate when planning how to play. First identify the exact Dirt Town entry in the current GeForce NOW catalog. Then compare its title with the current Steam listing so that similarly named results or unrelated pages do not create a false match.",
+          "This distinction matters because a player who owns or can run the Windows version may still need to confirm whether the cloud service lists that specific game. If no matching catalog entry appears, the available platform information still supports checking Dirt Town on a compatible Windows PC. The listing’s PC requirements include a 6-core CPU, 16 GB of RAM, and DirectX 12 support, while fuller local-play guidance belongs on the PC requirements page."
+        ]
+      },
+      {
+        "id": "check-your-pc-requirements-if-you-play-locally",
+        "heading": "Check Your PC Requirements if You Play Locally",
+        "intro": "For a local installation of Dirt Town, start by comparing your computer with the listed hardware requirements. The provided PC details call for a six-core CPU, 16 GB of RAM, and DirectX 12 support. Check each component before deciding whether your existing machine is suitable.",
+        "paragraphs": [
+          "Compare your processor's core count, installed memory, and DirectX support separately. A match on one item leaves the other checks to complete. If you are choosing a computer for the game, keep all three details together when reviewing its specifications.",
+          "The complete graphics-card, storage, and performance requirements are unknown here. Check the current system requirements on the game's Steam listing before buying hardware or planning an installation.",
+          "For fuller guidance on comparing your system with the game's requirements, see the Dirt Town PC Requirements guide. Keep your processor model, RAM capacity, and graphics details handy so you can work through that comparison with your own machine's specifications."
+        ],
+        "bullets": [
+          "Processor requirement includes a six-core CPU.",
+          "Memory requirement is 16 GB of RAM.",
+          "DirectX 12 support is required."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Does the available information confirm Dirt Town on GeForce NOW?",
+        "answer": "The available game details identify a Steam release for Windows PC, but do not establish whether Dirt Town is in the GeForce NOW catalog. Check the service’s current catalog for the exact title before planning to play through cloud streaming."
+      },
+      {
+        "question": "Where is Dirt Town listed for PC?",
+        "answer": "Dirt Town is listed on Steam for Windows PC as an Early Access title. That identifies the game’s listed PC release; it does not by itself confirm support through a separate cloud gaming service."
+      },
+      {
+        "question": "What does Dirt Town require for local PC play?",
+        "answer": "The provided PC details call for a 6-core CPU, 16 GB of RAM, and DirectX 12 support. For the complete set of listed system requirements and guidance on checking a computer, see the Dirt Town PC requirements guide."
+      }
+    ],
+    "relatedSlugs": [
+      "ps5",
+      "xbox",
+      "book"
+    ],
+    "lastReviewed": "2026-12-13",
+    "parentSlug": "",
+    "screenshots": []
+  },
+  {
+    "enabled": true,
+    "slug": "gioco",
+    "pageType": "guide",
+    "navLabel": "Gioco",
+    "title": "Dirt Town Gioco Guide (2026) – What to Know | Steam Wiki",
+    "description": "Dirt Town Gioco on PC and Steam: what it is, where it comes up in Dirt Town and the details players ask about most. Updated with full tables and tips.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Dirt Town Gioco: What You Need to Know",
+      "lead": "“Dirt Town gioco” does not identify a confirmed item, mode, or mechanic in the available game details. Dirt Town is described as a physics-based terrain sandbox, but no supplied fact connects the word “gioco” to a specific feature or location. To check a claim, compare its exact wording with the game’s current menus and official description, and look for a clear in-game example. The guide below separates what the term establishes from what players can verify and how to assess claims about it.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "what-gioco-means-in-the-available-dirt-town-information",
+        "heading": "What Gioco Means in the Available Dirt Town Information",
+        "intro": "“Gioco” is not identified as a named feature, system, item, or location in the available Dirt Town information. The supplied description presents Dirt Town as a physics-based sandbox and lists its main activities, but it does not connect the word “gioco” to a separate mechanic that players can unlock or use.",
+        "paragraphs": [
+          "That makes the phrase best treated as a search term until the game shows a more specific meaning. It may appear in a title, description, post, or translation, but those contexts do not establish an in-game feature by themselves. A claim becomes more useful when it points to something observable, such as a named menu entry, a location label, or an activity that appears in the current game.",
+          "The established description gives players a practical comparison point. Dirt Town involves operating heavy machinery, shaping terrain, completing missions, harvesting resources, and earning money for additional machines. Those activities are the confirmed basis for understanding the game while the meaning of “gioco” remains undefined.",
+          "When reading a page or video that uses the term, keep the exact spelling and the surrounding words. Check whether the claim identifies a specific part of Dirt Town or simply uses “gioco” as a general word for the game. The distinction matters because a general label cannot confirm a new rule, reward, ranking, or gameplay system."
+        ],
+        "table": {
+          "caption": "Dirt Town Gioco at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "What Gioco Means in the Available Dirt Town Information",
+              "“Gioco” is not identified as a named feature, system, item, or location in the available Dirt Town information."
+            ],
+            [
+              "What the Game Description Actually Confirms",
+              "Dirt Town is described as a physics-based sandbox built around hands-on terrain work."
+            ],
+            [
+              "How to Check Where a Gioco Claim Appears",
+              "Start with the exact sentence where “gioco” appears."
+            ],
+            [
+              "How to Judge Advice About Gioco",
+              "Judge a Gioco tip by what it actually shows, not what the title calls it."
+            ]
+          ]
+        },
+        "bullets": [
+          "A named Dirt Town feature should appear in the game’s menus, description, or another clear in-game context.",
+          "The available description confirms terrain work, missions, resource harvesting, and machine progression.",
+          "A claim using “gioco” alone does not establish a separate mechanic or location."
+        ]
+      },
+      {
+        "id": "what-the-game-description-actually-confirms",
+        "heading": "What the Game Description Actually Confirms",
+        "intro": "Dirt Town is described as a physics-based sandbox built around hands-on terrain work. Players use heavy machinery to reshape the landscape, complete missions, harvest resources, and earn money that can be used to obtain more machines. These activities provide the clearest comparison point when a “gioco” claim describes what players can do in Dirt Town.",
+        "paragraphs": [
+          "When a tip matches one of those activities, you can assess it against the game’s visible focus. A statement about moving terrain, operating equipment, completing a mission, gathering resources, or earning money fits the confirmed description. A separate rule, numerical advantage, reward condition, or strategy needs a clear in-game basis before it should guide your decisions.",
+          "The available description does not establish separate Dirt Town rules, statistics, or strategies connected with the term “gioco.” For broader guidance about machine roles, terrain workflows, and progression planning, use the Dirt Town builds guide. Keep this page focused on identifying whether a claim describes the activities the game actually presents."
+        ],
+        "bullets": [
+          "Compare claims with the listed activities of shaping terrain, completing missions, harvesting resources, and buying more machines.",
+          "Treat unlisted rules, numbers, rewards, and strategies as claims that require direct confirmation in the current game.",
+          "Use the builds guide when your question concerns machine choices, project order, or broader sandbox planning."
+        ]
+      },
+      {
+        "id": "how-to-check-where-a-gioco-claim-appears",
+        "heading": "How to Check Where a Gioco Claim Appears",
+        "intro": "Start with the exact sentence where “gioco” appears. Keep the spelling, surrounding words, and any image or clip together, since context may show whether the claim refers to a menu, a place, or an activity.",
+        "paragraphs": [
+          "Next, identify what the claim says you should be able to find or do. A named menu or location should be visible in the game, while an activity should match something the game actually describes or shows. Dirt Town’s listed activities include shaping terrain with heavy machinery, completing missions, harvesting resources, and earning money for more machines.",
+          "Check the relevant part of the current game interface or description for that specific reference. Record what is visibly named or happening, and avoid treating a video title or an unexplained label as proof of a separate feature. If the wording does not point to anything you can locate or observe, the claim’s in-game reference remains unclear."
+        ]
+      },
+      {
+        "id": "how-to-judge-advice-about-gioco",
+        "heading": "How to Judge Advice About Gioco",
+        "intro": "Judge a Gioco tip by what it actually shows, not what the title calls it. If a clip shows a player using heavy machinery to reshape a patch of ground, it demonstrates a way to do that terrain job. It does not, by itself, show that the technique is required, earns a special reward, or works better than another approach.",
+        "paragraphs": [
+          "A tip can be useful without being a game rule. If someone recommends a particular machine, ask what makes it a good fit for the task shown. You can borrow the technique without accepting a claim that the machine is the best choice for every job."
+        ],
+        "bullets": [
+          "For a claimed requirement, look for a game instruction that says the step is mandatory. A player choosing to do it is not the same as the game requiring it.",
+          "For a claimed reward, look for the moment the game grants it and what triggered it. A clip that ends after the terrain changes does not show a payout.",
+          "For a ranking or fastest-method claim, check whether the comparison uses the same task, similar terrain, and the same measure of success.",
+          "If the tip is really about choosing equipment or planning terrain work, use the Dirt Town builds guide."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What is gioco in Dirt Town?",
+        "answer": "The available Dirt Town description does not identify “gioco” as an item, mode, location, or mechanic. Treat it as an unexplained search term unless the current game itself shows a clearly named feature."
+      },
+      {
+        "question": "Where do you find gioco in Dirt Town?",
+        "answer": "No location or menu for “gioco” is identified in the available details. Check the exact spelling and context where you encountered it, then look for a matching label in the current game rather than relying on an unsupported location claim."
+      },
+      {
+        "question": "Why does gioco matter in Dirt Town?",
+        "answer": "The supplied description does not establish a gameplay effect or purpose for “gioco.” The reliable comparison point is the game’s listed terrain work, missions, resource gathering, and machine progression; a claim about additional effects needs a clear in-game reference."
+      }
+    ],
+    "relatedSlugs": [
+      "ps5",
+      "xbox",
+      "book"
+    ],
+    "lastReviewed": "2026-12-13",
+    "parentSlug": "",
+    "screenshots": []
+  },
+  {
+    "enabled": true,
+    "slug": "save",
+    "pageType": "guide",
+    "navLabel": "Save",
+    "title": "Dirt Town Save (2026) – Key Facts & Details | Complete Guide",
+    "description": "Everything about save in Dirt Town on PC and Steam: the key facts, where it appears and what players should know. Includes updated tables and progression tips.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Dirt Town Save Guide: Key Facts & Details",
+      "lead": "Dirt Town save details are not identified in the current published game information. Dirt Town is described as a physics-based terrain sandbox for Steam Early Access, where players operate heavy machinery, shape landscapes, complete missions, gather resources, and earn money for additional machines. The available details do not provide a confirmed save button, autosave rule, save location, or save-management workflow. Because the game is an Early Access release, players should use the current Steam listing and developer announcements for changes to supported systems and gameplay details. The sections below separate confirmed game information from save-related details that still require an official explanation.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "what-the-current-dirt-town-description-actually-confirms",
+        "heading": "What the Current Dirt Town Description Actually Confirms",
+        "intro": "The published Dirt Town description presents a physics-based terrain sandbox built around heavy machinery and work on the landscape. Players operate equipment directly to reshape terrain, while missions and resource gathering provide additional activities. These are the confirmed gameplay elements; the description does not assign a save function to any particular task.",
+        "paragraphs": [
+          "Terrain work is the central hands-on activity. The game description says players use machinery to change the landscape, and it also lists harvesting resources as part of play. It does not provide specific machine names, task requirements, or detailed instructions for completing individual jobs, so those details should be checked in the current game.",
+          "Missions give players another documented activity alongside terrain work and gathering resources. The published information does not explain how mission completion is recorded or whether progress persists after leaving a session. Treat mission activity and save behavior as separate questions until the game or developer explicitly connects them.",
+          "The description also says players earn money to obtain additional machines. That establishes a progression link between in-game earnings and equipment, but it does not explain when purchases are recorded or how a player’s equipment is restored after loading. Those save-related details remain separate from the confirmed progression activities."
+        ],
+        "table": {
+          "caption": "Dirt Town Save at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "What the Current Dirt Town Description Actually Confirms",
+              "The published Dirt Town description presents a physics-based terrain sandbox built around heavy machinery and work on the landscape."
+            ],
+            [
+              "Which Dirt Town Save Details Are Still Unlisted",
+              "The published Dirt Town description gives players a clear picture of the sandbox activities, including operating heavy machinery, reshaping terrain…"
+            ],
+            [
+              "Where to Check for Official Save Information",
+              "Steam Listing and Developer Announcements."
+            ],
+            [
+              "What Early Access Players Should Record Before Leaving",
+              "Before leaving a Dirt Town session, copy the exact wording of any save, load, checkpoint, or exit prompt you see."
+            ],
+            [
+              "How Save Questions Connect to Dirt Town Progression",
+              "Missions, resource gathering, and buying additional machines are confirmed parts of Dirt Town’s progression."
+            ]
+          ]
+        },
+        "bullets": [
+          "Confirmed activities include reshaping terrain with heavy machinery, completing missions, and harvesting resources.",
+          "The published description connects earned money with obtaining more machines.",
+          "No specific save or loading behavior is established by these gameplay details."
+        ]
+      },
+      {
+        "id": "which-dirt-town-save-details-are-still-unlisted",
+        "heading": "Which Dirt Town Save Details Are Still Unlisted",
+        "intro": "The published Dirt Town description gives players a clear picture of the sandbox activities, including operating heavy machinery, reshaping terrain, completing missions, harvesting resources, and earning money for additional machines. It does not establish separate Dirt Town rules for saving progress. Those activities should not be treated as proof that a particular action creates a save point or preserves a specific state.",
+        "paragraphs": [
+          "The available description does not identify a manual-save control or explain whether progress is saved automatically. It also leaves the save interval, save-file location, load menu, number of save slots, and deletion process unlisted. That information gap does not establish that Dirt Town has no save system. It means that players need an explicit in-game label or a developer announcement before treating any save workflow as confirmed.",
+          "When checking the game, look for clear wording attached to menus or exit prompts. A label such as save, load, checkpoint, or continue can help identify the intended workflow, while an activity name alone does not explain how progress is stored. Keep the wording of any relevant prompt available when comparing it with later game information, especially while Dirt Town remains an Early Access title.",
+          "The confirmed gameplay description covers terrain work, missions, resources, and machine purchases. It does not explain how those activities are written to a save, restored after loading, or handled across different save slots."
+        ],
+        "bullets": [
+          "Manual-save instructions are not identified in the published description.",
+          "An autosave interval or trigger is not identified.",
+          "A save-file location, slot limit, load menu, and deletion procedure are not identified.",
+          "Use an explicit in-game save label or a developer announcement before relying on a specific workflow."
+        ]
+      },
+      {
+        "id": "where-to-check-for-official-save-information",
+        "heading": "Where to Check for Official Save Information",
+        "intro": "Steam Listing and Developer Announcements. Dirt Town is listed for Windows PC on Steam as an Early Access title. That makes the official Steam listing the first place to check when a new save feature, changed progression rule, or updated player instruction is announced. The listing can establish the supported platform and release status, while the developer’s announcements can explain changes introduced in later Early Access builds.",
+        "paragraphs": [
+          "A new save-related claim should include a specific instruction tied to Dirt Town. Look for clear wording about saving, loading, checkpoints, exiting, save locations, or progression recovery. A platform announcement can confirm that the game is available on PC, but it does not by itself confirm how player progress is stored. Treat a save workflow as established only when it appears in an in-game prompt, current settings or menu, or a direct developer announcement.",
+          "When checking an announcement, compare its wording with the current game build and note whether it describes a feature, a planned change, or a general platform update. Early Access information can change as development continues, so an older guide may describe a menu or control that no longer matches the present release. The official Steam listing and developer announcements remain the appropriate places to check for newly documented save behavior."
+        ]
+      },
+      {
+        "id": "what-early-access-players-should-record-before-leaving",
+        "heading": "What Early Access Players Should Record Before Leaving",
+        "intro": "Before leaving a Dirt Town session, copy the exact wording of any save, load, checkpoint, or exit prompt you see. A screenshot is useful if the message has several choices. Read the whole prompt before confirming: a message that only asks whether you want to quit is not a save confirmation.",
+        "paragraphs": [
+          "Before leaving a Dirt Town session, copy the exact wording of any save, load, checkpoint, or exit prompt you see. A screenshot is useful if the message has several choices. Read the whole prompt before confirming: a message that only asks whether you want to quit is not a save confirmation."
+        ],
+        "bullets": [
+          "Note where the prompt appeared and what you did just before it appeared. If you chose an option and saw a follow-up message, record that wording separately so you can distinguish what you selected from what the game reported.",
+          "If you're following an older guide, check the current in-game settings before using its shortcut. Early Access builds can change bindings, so use the key or button shown for your current input device rather than assuming the old one still applies.",
+          "After an update, compare your note with the current prompt and any developer announcement that describes a change to saving or exiting. If the wording differs, reread the current prompt before repeating the same steps."
+        ]
+      },
+      {
+        "id": "how-save-questions-connect-to-dirt-town-progression",
+        "heading": "How Save Questions Connect to Dirt Town Progression",
+        "intro": "Missions, resource gathering, and buying additional machines are confirmed parts of Dirt Town’s progression. The published information does not explain whether mission completion, collected resources, or machine purchases are saved automatically, restored after loading, or tied to a particular save slot.",
+        "paragraphs": [
+          "That distinction matters when deciding whether to stop playing after a major task or purchase: the activity itself is documented, but its persistence after leaving the game is not. Check for an explicit save or exit prompt in the current build, and look for a developer announcement that describes what carries over before relying on a specific save behavior.",
+          "Co-op save sharing is also not established in the available game details. Do not assume that mission progress, gathered resources, or purchased machines transfer between players or sessions without a clear in-game explanation. For the documented activities and progression context, see the Dirt Town gameplay and progression guides."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What is save in Dirt Town?",
+        "answer": "The current published Dirt Town information does not define a named save feature or explain whether progress is stored manually, automatically, or through another system. It does confirm missions, resource gathering, terrain work, and machine purchases as gameplay activities, but it does not connect those activities to a specific save rule."
+      },
+      {
+        "question": "Where do you find save in Dirt Town?",
+        "answer": "No confirmed menu location, button, file path, or save-slot screen is identified in the available details. Players should check the current in-game menus and the official Steam listing or developer announcements for a documented location, especially because controls and other instructions may change between Early Access builds."
+      },
+      {
+        "question": "Why does save matter in Dirt Town?",
+        "answer": "Save behavior matters because Dirt Town includes missions, resource gathering, terrain projects, and money used to obtain additional machines. The available information does not explain how those activities persist between sessions, so players should confirm the current save and load behavior before relying on a particular workflow."
+      }
+    ],
+    "relatedSlugs": [
+      "ps5",
+      "xbox",
+      "book"
+    ],
+    "lastReviewed": "2026-12-13",
+    "parentSlug": "",
+    "screenshots": []
+  },
+  {
+    "enabled": true,
+    "slug": "price",
+    "pageType": "guide",
+    "navLabel": "Price",
+    "title": "Dirt Town Price (2026) – Sales, Editions & Demo | Steam Wiki",
+    "description": "How much Dirt Town costs on PC and Steam: the current price, how often it goes on sale, which edition to buy and whether there is a demo. Updated for Steam.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Dirt Town Price: Sales History, Editions & What You Get",
+      "lead": "Check the dirt town price on its Steam listing before making a purchase decision. The current purchase amount, discount history, edition contents, and demo availability remain unconfirmed. Dirt Town is listed for Windows PC through Steam Early Access, so check the offer for that version when comparing your options. Before paying, read the purchase description and compare your computer with the listed requirements. The checks below cover the purchase offer, sale claims, edition and demo details, and the gameplay features to consider when deciding whether to buy.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "check-the-current-steam-offer-before-buying",
+        "heading": "Check the Current Steam Offer Before Buying",
+        "intro": "Open Dirt Town’s Steam listing and read the purchase offer attached to the game. Check both the amount displayed and the product name before proceeding to checkout. The current Dirt Town price is unconfirmed, so use the live offer when setting your budget.",
+        "paragraphs": [
+          "Dirt Town’s listed release format is Windows PC through Steam Early Access. Read the Early Access information alongside the purchase offer to understand the version being sold. If your decision depends on the game’s release timing, consult the Dirt Town release-date guide.",
+          "When comparing a sale claim with the store offer, keep the purchase amount, any displayed discount, and the comparison date together. A percentage alone does not tell you how much you will pay. Any claim about the lowest previous price also needs a dated price history before it can help you decide whether to buy now."
+        ],
+        "table": {
+          "caption": "Dirt Town Price at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Check the Current Steam Offer Before Buying",
+              "Open Dirt Town’s Steam listing and read the purchase offer attached to the game."
+            ],
+            [
+              "Check Edition Contents and Demo Access Separately",
+              "Read the description attached to the purchase option you intend to select."
+            ],
+            [
+              "Which Gameplay Features Matter to Your Purchase Decision?",
+              "Dirt Town’s listed features center on physics-based terrain work with heavy machinery."
+            ]
+          ]
+        },
+        "bullets": [
+          "Read the full product name beside the purchase button and confirm that it identifies the Dirt Town purchase you intend to make.",
+          "Note the displayed amount and currency so that you can compare offers on the same basis.",
+          "If a discount appears, check its stated end time before planning to return later.",
+          "Review the product name and final amount again at checkout, especially if you viewed several offers while deciding."
+        ]
+      },
+      {
+        "id": "check-edition-contents-and-demo-access-separately",
+        "heading": "Check Edition Contents and Demo Access Separately",
+        "intro": "Read the description attached to the purchase option you intend to select. Match its exact product or edition name to the contents it explicitly includes. If several options appear, compare their item lists before deciding which one covers what you want to buy. Edition names, DLC, and extras need to be checked individually in the current offer.",
+        "paragraphs": [
+          "For any demo or free-weekend claim, check whether the current Steam listing provides a way to install or launch that playable version. Read any accompanying access conditions, including an end date if one is displayed. If trying Dirt Town first is part of your buying decision, complete this check before purchasing.",
+          "The footage titled “Dirt Town Demo Live – Hunting the Secret Vehicle & Jumping ...” references a vehicle hunt. Its title alone leaves current demo access, included activities, and any vehicle reward unresolved. See the Dirt Town secrets guide for the discussion of that footage."
+        ],
+        "bullets": [
+          "Record the exact name of the purchase option so you can match it to the contents described beside it.",
+          "Check whether each advertised extra appears in the included-item list or has a separate purchase description.",
+          "If an option lists DLC, read its requirements and whether the base game is included.",
+          "For playable access, look for an installation or launch option and read the terms attached to it."
+        ]
+      },
+      {
+        "id": "which-gameplay-features-matter-to-your-purchase-decision",
+        "heading": "Which Gameplay Features Matter to Your Purchase Decision?",
+        "intro": "Dirt Town’s listed features center on physics-based terrain work with heavy machinery. You shape landscapes, complete missions, gather resources, and earn money to buy additional machines. Whether those activities suit you is a more useful buying question than a promised playtime or value score, neither of which is established here.",
+        "paragraphs": [
+          "Consider whether you enjoy working with terrain and machinery as the main focus. Would shaping a landscape and handling mission objectives keep you interested? Does gathering resources and using earned money toward more equipment fit the kind of progression you want? If those activities are the reason you are considering the game, compare them with the current Steam purchase offer before deciding.",
+          "The Builds guide covers machine choices, terrain workflow, and project order in more detail. Use it to see how those decisions fit into planning and progression, while keeping your purchase decision grounded in the activities described for the game."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Is the listed Dirt Town release an Early Access version?",
+        "answer": "Dirt Town is listed for Steam Early Access on Windows PC. If you are deciding whether to purchase that version, check the current offer and read its description before paying. The release guide covers the release format in more detail, while your purchase decision should use the product currently offered."
+      },
+      {
+        "question": "What activities should I consider when deciding whether to buy?",
+        "answer": "The listed activities include hands-on terrain shaping with heavy machinery, missions, resource gathering, and earning money for additional equipment. Consider which of those activities you want to spend time doing. The builds guide provides further context for machine choices and project planning if those features interest you."
+      },
+      {
+        "question": "Does the demo-titled video establish that I can download a demo now?",
+        "answer": "The title “Dirt Town Demo Live – Hunting the Secret Vehicle & Jumping” identifies footage associated with a vehicle hunt. It supplies no current download offer or access conditions. Check the game’s current Steam listing for playable demo access, and use the secrets guide for the footage-related questions."
+      }
+    ],
+    "relatedSlugs": [
+      "ps5",
+      "xbox",
+      "book"
+    ],
+    "lastReviewed": "2026-12-13",
+    "parentSlug": "",
+    "screenshots": []
+  },
+  {
+    "enabled": true,
+    "slug": "spel",
+    "pageType": "guide",
+    "navLabel": "Spel",
+    "title": "Dirt Town Spel (2026) – What Players Ask – Full Steam Guide",
+    "description": "Quick answers about spel in Dirt Town on PC and Steam first, then the details: what it is, why it matters and related tips. Updated with full tables and tips.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Dirt Town Spel: The Details Players Ask About",
+      "lead": "For dirt town spel, an in-game meaning, location, and unlock requirement remain unconfirmed. Dirt Town’s described activities include terrain shaping, missions, resource gathering, and purchasing additional machinery. To check a reference you encountered, keep its exact wording and compare it with the labels shown in the game. If it comes from footage, look for the relevant on-screen text and the action being demonstrated. The sections below outline the established gameplay, PC platform details, input options, and hardware checks that can help you identify what the reference concerns.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "dirt-town-s-gameplay-centers-on-terrain-work-and-machinery",
+        "heading": "Dirt Town’s Gameplay Centers on Terrain Work and Machinery",
+        "intro": "Dirt Town’s listed activities are a useful reference point when you encounter the word “spel” in a video, post, or in-game context. The game is described as a physics-based sandbox where you operate heavy machinery to shape terrain, complete missions, harvest resources, and earn money to buy more machines. These activities are confirmed, but no separate feature or system called “spel” is identified.",
+        "paragraphs": [
+          "Use the surrounding action to narrow down what a reference might mean. If it shows terrain being moved, machinery at work, a mission, or resource gathering, compare that scene with those established activities. Keep the exact wording of the reference and check whether the game itself displays a matching label. No “spel”-specific rules, numbers, or strategies are established, so the term alone does not identify a particular task or mechanic."
+        ],
+        "table": {
+          "caption": "Dirt Town Spel at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Dirt Town’s Gameplay Centers on Terrain Work and Machinery",
+              "Dirt Town’s listed activities are a useful reference point when you encounter the word “spel” in a video, post, or in-game context."
+            ],
+            [
+              "Check the Windows PC Listing When Identifying the Game",
+              "Dirt Town is listed for Steam on Windows PC."
+            ],
+            [
+              "Use Current Input Settings to Check an Action Reference",
+              "Dirt Town supports keyboard and mouse, along with partial controller support."
+            ],
+            [
+              "Compare Your PC With the Listed Hardware Requirements",
+              "The listed requirements give three checks for a PC you plan to use for Dirt Town: the processor, installed memory, and DirectX support."
+            ]
+          ]
+        },
+        "bullets": [
+          "Terrain shaping, missions, resource gathering, and purchasing additional machinery are the listed gameplay activities.",
+          "A reference to “spel” does not by itself confirm a named feature or unlock requirement."
+        ]
+      },
+      {
+        "id": "check-the-windows-pc-listing-when-identifying-the-game",
+        "heading": "Check the Windows PC Listing When Identifying the Game",
+        "intro": "Dirt Town is listed for Steam on Windows PC. If “Spel” appears in a video, post, or other reference, compare the game title and platform shown there with the listing: a matching title and Windows PC platform point to the game described on this page, while the word alone does not confirm an in-game feature.",
+        "paragraphs": [
+          "No console edition is confirmed. Steam’s partial controller support refers to trying a gamepad on PC; it does not indicate that Dirt Town is available on Xbox or PlayStation. For platform-specific availability details, see the Dirt Town console guide."
+        ],
+        "bullets": [
+          "Listed platform: Windows PC.",
+          "Store: Steam.",
+          "Console edition: none confirmed."
+        ]
+      },
+      {
+        "id": "use-current-input-settings-to-check-an-action-reference",
+        "heading": "Use Current Input Settings to Check an Action Reference",
+        "intro": "Dirt Town supports keyboard and mouse, along with partial controller support. Because bindings can change between Early Access builds, check the current in-game settings before relying on an action shown in a guide or video.",
+        "paragraphs": [
+          "To compare an unfamiliar reference with your setup, identify the action being demonstrated, then check its current binding in the game’s settings. If you use a controller, confirm that the action is available with your current controller setup; support is partial, so not every input is guaranteed to work the same way.",
+          "The available information does not identify an action called “Spel” or give a specific key or button for it. For detailed input guidance, see the Dirt Town controls guide."
+        ]
+      },
+      {
+        "id": "compare-your-pc-with-the-listed-hardware-requirements",
+        "heading": "Compare Your PC With the Listed Hardware Requirements",
+        "intro": "The listed requirements give three checks for a PC you plan to use for Dirt Town: the processor, installed memory, and DirectX support. Compare each item with your system information before deciding whether your computer matches the stated baseline.",
+        "paragraphs": [
+          "A match on these three points is a useful first compatibility check, but it does not provide a full comparison of every PC component. For a complete requirements breakdown, see the PC requirements guide."
+        ],
+        "bullets": [
+          "Processor: a six-core CPU.",
+          "Memory: 16 GB of RAM.",
+          "Graphics API support: DirectX 12."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What activities does Dirt Town describe?",
+        "answer": "The described work includes pushing dirt, felling trees, moving rocks, and hauling gravel. Players earn money to purchase more equipment. Those concrete activities give you something to compare with a clip or instruction when its title uses an unfamiliar term."
+      },
+      {
+        "question": "Where should I check the controls for an unfamiliar action?",
+        "answer": "Open the in-game settings and read the bindings for your chosen input device. Dirt Town supports keyboard and mouse alongside partial controller support, and bindings can change during Early Access. The controls guide covers input setup in more detail if you need help interpreting those options."
+      },
+      {
+        "question": "What should I check before planning to play on PC?",
+        "answer": "Compare your computer with the listed requirements, including a six-core processor, 16 GB of RAM, and DirectX 12 support. Check each of those categories individually. The PC requirements guide provides the relevant next step for a fuller compatibility check before installation."
+      }
+    ],
+    "relatedSlugs": [
+      "ps5",
+      "xbox",
+      "book"
+    ],
+    "lastReviewed": "2026-12-13",
+    "parentSlug": "",
+    "screenshots": []
+  },
+  {
+    "enabled": true,
+    "slug": "offline",
+    "pageType": "guide",
+    "navLabel": "Offline",
+    "title": "Dirt Town Offline Guide (2026) – What to Know | Steam Wiki",
+    "description": "Dirt Town Offline on PC and Steam: what it is, where it comes up in Dirt Town and the details players ask about most. Updated with full tables and tips.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Dirt Town Offline: What You Need to Know",
+      "lead": "Dirt Town offline play remains unconfirmed, so check for an explicit statement about playing without an internet connection before relying on it for a disconnected session. The Windows PC listing and co-op description leave that question unanswered. Check the current Steam description and developer announcements for connection requirements that apply specifically to solo play. If you already have access to the game, check its current instructions for any connection, startup, or session requirements. The checklist below explains what to look for and which existing features leave offline availability unresolved.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "check-for-explicit-offline-support-before-planning-a-session",
+        "heading": "Check for Explicit Offline Support Before Planning a Session",
+        "intro": "Offline availability remains unconfirmed. Before planning to play without internet access, check the current Steam description, developer announcements, and any instructions available with the game for a direct statement about connection requirements.",
+        "paragraphs": [
+          "Check startup and session requirements separately. A game may handle launching and continuing a session differently, so look for information that addresses both stages. Also check whether the requirements apply to solo play or only to multiplayer. If the wording does not answer those points, it does not confirm that a disconnected solo session will work."
+        ],
+        "table": {
+          "caption": "Dirt Town Offline at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Check for Explicit Offline Support Before Planning a Session",
+              "Offline availability remains unconfirmed."
+            ],
+            [
+              "PC Availability and Co-op Leave Offline Access Unresolved",
+              "Dirt Town is listed for Windows PC, with co-op described for groups of up to four players."
+            ]
+          ]
+        },
+        "bullets": [
+          "Look for an explicit statement about whether an internet connection is required to start the game.",
+          "Check whether a solo session can begin and continue while disconnected.",
+          "Look for any separate connection requirement that applies during play or when loading a session.",
+          "Recheck the current listing, announcements, or in-game instructions before relying on offline access."
+        ]
+      },
+      {
+        "id": "pc-availability-and-co-op-leave-offline-access-unresolved",
+        "heading": "PC Availability and Co-op Leave Offline Access Unresolved",
+        "intro": "Dirt Town is listed for Windows PC, with co-op described for groups of up to four players. Those details identify where the game is intended to run and how many people can share a multiplayer session, but they do not answer whether the game can start or continue without an internet connection.",
+        "paragraphs": [
+          "Read platform and connection requirements separately. A Windows listing confirms the supported PC environment, while a co-op feature confirms multiplayer capacity. Neither detail establishes whether solo play works offline, whether Steam must remain connected during startup, or whether a connection is needed only when joining other players.",
+          "The available descriptions leave offline access unresolved. Before planning a disconnected session, check the current Steam page, developer announcements, and any instructions shown when launching the game for a direct statement about solo connection requirements.",
+          "Platform availability and multiplayer details are covered more fully in the Dirt Town platform and co-op guides. For this question, their practical value is limited to confirming that PC access and four-player co-op are separate facts from offline support."
+        ],
+        "bullets": [
+          "Windows PC is the listed platform, with the site describing the game as exclusive to Windows 10 64-bit systems.",
+          "Co-op supports up to four players according to the available game description.",
+          "The player still needs to check whether a solo session can launch without an internet connection.",
+          "Look for separate wording about Steam startup, ongoing connection requirements, and multiplayer access before relying on offline play."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Does Dirt Town’s Steam PC listing confirm offline play?",
+        "answer": "The listed platform is Windows PC through Steam. Offline availability requires an additional detail about whether the game can start and remain playable without an internet connection. Check for wording that addresses those conditions before making plans to play somewhere with no connection."
+      },
+      {
+        "question": "Does four-player co-op establish whether I can play alone offline?",
+        "answer": "Dirt Town’s description includes co-op for up to four players. That establishes a group-play feature, while disconnected solo access remains unresolved. When checking the current feature description, look for a statement about solo connection requirements as well as the information describing how players join a group."
+      },
+      {
+        "question": "Does controller support help determine whether Dirt Town works offline?",
+        "answer": "Partial controller support describes an input option for the PC version. Keyboard, mouse, and controller details help you choose how to operate the game. To determine whether a disconnected session is possible, check the connection requirements separately from the input options and current control bindings."
+      }
+    ],
+    "relatedSlugs": [
+      "ps5",
+      "xbox",
+      "book"
+    ],
+    "lastReviewed": "2026-12-13",
     "parentSlug": "",
     "screenshots": []
   }
